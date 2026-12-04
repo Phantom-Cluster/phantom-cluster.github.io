@@ -86,7 +86,6 @@
 </script>
 
 <svelte:head>
-	<title>Discord Redesign | Hitanshu Sahu</title>
 </svelte:head>
 
 <LightboxModal bind:modalImg />
@@ -101,49 +100,49 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Concept — Discord New Features &amp; Changes</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — Discord New Features &amp; Changes</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
-					<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#5865F2]/40 bg-[#5865F2]/5 text-[9px] font-mono tracking-widest text-[#818cf8] uppercase hover:border-[#5865F2]/70 hover:bg-[#5865F2]/10 transition-colors">Behance ↗</a>
-					<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">2020</span>
+					<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#5865F2]/40 bg-[#5865F2]/5 text-label font-mono tracking-widest text-[#818cf8] uppercase hover:border-[#5865F2]/70 hover:bg-[#5865F2]/10 transition-colors">Behance ↗</a>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2020</span>
 				</div>
 			</div>
 
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Discord</p>
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Discord</p>
 					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						Built for<br/>
 						<span class="text-neutral-300">the</span>&nbsp;Community.
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
 				</div>
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">Desktop App</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
 						<span class="text-sm font-semibold text-neutral-800">Figma</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
 						<span class="text-sm font-semibold text-neutral-800">Concept / New Features</span>
 					</div>
 					<div class="pt-5 border-t border-neutral-100">
 						<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-[#5865F2] hover:underline">
-							<span class="text-[9px] font-mono tracking-widest uppercase">View on Behance</span>
+							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
 						</a>
 					</div>
@@ -152,21 +151,21 @@
 
 			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">3</span>
 						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Key Flows</span>
 					</div>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">New Features</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">New Features</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">6+</span>
 						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Additions</span>
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">2020</span>
 						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Concept</span>
@@ -192,7 +191,7 @@
 					<div class="lg:col-span-8 sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 lg:p-14 border border-white/5 flex flex-col justify-between min-h-[260px]">
-							<p class="text-[11px] font-mono tracking-widest text-[#5865F2]/70 uppercase mb-8">{project.role} · Platform Features Concept · 2020</p>
+							<p class="text-label font-mono tracking-widest text-[#5865F2]/70 uppercase mb-8">{project.role} · Platform Features Concept · 2020</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								<span class="text-shimmer-white">Accessibility and clarity</span> — are the same problem. Colored users. Grouped channels. Context that stays.
 							</h2>
@@ -202,16 +201,16 @@
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5 flex flex-col justify-between min-h-[260px]">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
 								<span class="text-4xl font-black tracking-tighter text-white">Discord</span>
 							</div>
 							<div class="space-y-3">
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
 									<span class="text-sm font-semibold text-neutral-300">Concept · Published on Behance</span>
 								</div>
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Outcome</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Outcome</span>
 									<span class="text-sm font-semibold text-neutral-300">Features later shipped by Discord</span>
 								</div>
 							</div>
@@ -223,7 +222,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">New Features</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">New Features</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">6+</span>
 							</div>
@@ -233,7 +232,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Key Screens</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Key Screens</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">3</span>
 							</div>
@@ -243,7 +242,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Platform Caught Up</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Platform Caught Up</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-3xl font-black tracking-tight text-white leading-tight">Already<br/>shipped.</span>
 							</div>
@@ -260,9 +259,9 @@
 	<section class="bg-black py-24 px-6 border-t border-white/5">
 		<div class="max-w-7xl mx-auto">
 			<div class="flex items-center gap-4 mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">Design Craft</span>
+				<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Design Craft</span>
 				<div class="h-px flex-1 bg-white/5"></div>
-				<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">Figma Walkthrough</span>
+				<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Figma Walkthrough</span>
 			</div>
 
 			<div class="dc-video-card group cs-fade-up" bind:this={wrapperEl}>
@@ -283,16 +282,16 @@
 
 					<div class="absolute bottom-4 inset-x-4 flex flex-col gap-3 px-4 py-3.5 rounded-2xl bg-black/60 backdrop-blur-xl border border-white/10 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 ease-out">
 						<div class="flex items-center gap-3 w-full">
-							<span class="text-white/70 text-[10px] font-mono w-8 text-right">{formatTime(currentTime)}</span>
+							<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime)}</span>
 							<input type="range" aria-label="Seek" min="0" max={duration || 100} step="0.01" bind:value={currentTime}
 								class="flex-1 h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer" />
-							<span class="text-white/70 text-[10px] font-mono w-8">{formatTime(duration)}</span>
+							<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration)}</span>
 						</div>
 						<div class="flex items-center justify-between w-full">
 							<div class="flex items-center gap-5">
 								<button aria-label="Skip back 5 seconds" onclick={skipBack} class="text-white/80 hover:text-white transition-colors flex items-center gap-1">
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-									<span class="text-[10px] font-mono tracking-widest mt-1">-5s</span>
+									<span class="text-label font-mono tracking-widest mt-1">-5s</span>
 								</button>
 								<button aria-label={isPaused ? 'Play' : 'Pause'} onclick={togglePlay} class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 									{#if isPaused}
@@ -302,7 +301,7 @@
 									{/if}
 								</button>
 								<button aria-label="Skip forward 10 seconds" onclick={skipFwd} class="text-white/80 hover:text-white transition-colors flex items-center gap-1">
-									<span class="text-[10px] font-mono tracking-widest mt-1">+10s</span>
+									<span class="text-label font-mono tracking-widest mt-1">+10s</span>
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 								</button>
 							</div>
@@ -314,11 +313,11 @@
 
 					<div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-black/55 backdrop-blur-sm rounded-full px-2.5 py-1.5 group-hover:opacity-0 transition-opacity duration-200 pointer-events-none">
 						<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-						<span class="text-[9px] text-white/60 font-mono tracking-wider">Hover to control</span>
+						<span class="text-label text-white/60 font-mono tracking-wider">Hover to control</span>
 					</div>
 				</div>
 				<div class="px-5 py-4 border-t border-white/5">
-					<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Figma File Walkthrough</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Figma File Walkthrough</p>
 					<p class="text-sm text-neutral-400 leading-relaxed">Full walkthrough of the Figma file — covers DM view with the right panel, Server channel grouping, and the Screen Share layout.</p>
 				</div>
 			</div>
@@ -330,7 +329,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Direct Messages</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Direct Messages</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Your DM is a<br/>workspace now.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The DM view gains a dedicated right sidebar panel — three sections that give you persistent context about your conversation partner. Active Now shows what they're currently doing (Ronald playing Valorant for 1h, Esther listening to Spotify) with a platform icon badge. Below that, a shared To-Do list lets both people track tasks collaboratively without leaving Discord — checkboxes, task names, one of which is already in-progress. At the bottom, Shared Media surfaces every image exchanged in the DM as a thumbnail grid so nothing gets buried in scroll history. The chat itself introduces colored usernames — each person gets a distinct color, making fast multi-person group chats immediately readable.</p>
 				</div>
@@ -348,11 +347,11 @@
 				</ul>
 			</div>
 			<div class="bg-neutral-950 rounded-3xl p-4 lg:p-5">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">DM View — Right Panel + Colored Usernames</p>
+				<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">DM View — Right Panel + Colored Usernames</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/discord/DM.webp', 'Discord DM View')} aria-label="View Discord DM redesign">
 					<img src="/images/projects/discord/thumbs/DM.webp" alt="Discord DM View" class="w-full block" loading="lazy" decoding="async" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -363,7 +362,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Server View</span>
+					<span class="text-label font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Server View</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-white tracking-tight leading-[0.93] mb-5">A server you can<br/>actually navigate.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The server channel list is reorganised into collapsible named category groups — Announcements | Read Only, Voice & Live, and Chat — with clear icons distinguishing channel types (# text, 📅 event, 🔊 voice). Unread badges show exactly how many messages are waiting in each channel (News: 20, Upcoming Event: 10, Challenge Suggestion: 5, Design Features: 10). Active voice channels show who's currently inside — the Feedback channel has Albert and Jasmine, Project Discuss has Albert with a LIVE badge, Wade Warren, and Robert Fox. The right member list is categorized: Mentor - 1 (Ronald, Happiness Engineer) and Onlines - 130, each member showing their role subtitle so you always know context before you @ someone.</p>
 				</div>
@@ -381,11 +380,11 @@
 				</ul>
 			</div>
 			<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5 border border-white/5">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Server View — Channel Categories + Member Roles</p>
+				<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Server View — Channel Categories + Member Roles</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/discord/Server%20Preview%20.webp', 'Discord Server View')} aria-label="View Discord server redesign">
 					<img src="/images/projects/discord/thumbs/Server%20Preview%20.webp" alt="Discord Server View" class="w-full block" loading="lazy" decoding="async" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -396,7 +395,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Screen Share &amp; Voice</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Screen Share &amp; Voice</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Everyone visible.<br/>Presenter prominent.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The screen share layout is redesigned around a clear visual hierarchy: the presenter's shared screen takes the top center with a red LIVE badge, while two participant tiles sit beneath — Phantom Cluster with a teal background, Jasmine with a brown background and a muted-mic icon. Name labels run on every tile. The sidebar shows the voice connection context clearly — "Voice Connected — Feedback / Adobe Server" as a persistent status bar, with Video and Screen toggle buttons immediately available without entering any settings. The bottom control bar provides camera, screen share, mic mute, hang up (red), fullscreen, and pop-out — all primary actions within one thumb reach.</p>
 				</div>
@@ -414,11 +413,11 @@
 				</ul>
 			</div>
 			<div class="bg-neutral-950 rounded-3xl p-4 lg:p-5">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Screen Share + Voice — Participant Layout</p>
+				<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Screen Share + Voice — Participant Layout</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/discord/Screen%20share%20.webp', 'Discord Screen Share View')} aria-label="View Discord screen share redesign">
 					<img src="/images/projects/discord/thumbs/Screen%20share%20.webp" alt="Discord Screen Share View" class="w-full block" loading="lazy" decoding="async" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -432,9 +431,9 @@
 				<!-- 01 — Problem -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Problem</h2>
@@ -448,7 +447,7 @@
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>
-								<span class="text-[9px] font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
+								<span class="text-label font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
 								<span class="text-xs text-neutral-400 mt-1 block">{s.sub}</span>
 							</div>
 						{/each}
@@ -458,9 +457,9 @@
 				<!-- 02 — Process -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">Process<br/>&amp;&nbsp;Approach</h2>
@@ -473,7 +472,7 @@
 							{ n: '03', title: 'Extend Without Breaking', desc: 'Added features that fit the existing mental model: a DM right panel that slots where whitespace already existed, voice status that mirrors the sidebar pattern, screen share tiles that follow existing grid logic.' },
 						] as s}
 							<div class="border border-neutral-100 rounded-2xl p-5 flex gap-5 hover:border-neutral-300 transition-colors">
-								<span class="text-[11px] font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 mb-2">{s.title}</p>
 									<p class="text-sm text-neutral-500 leading-relaxed">{s.desc}</p>
@@ -486,9 +485,9 @@
 				<!-- 03 — Design -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Design</h2>
@@ -496,9 +495,9 @@
 					</div>
 					<div class="border border-neutral-200 rounded-2xl overflow-hidden">
 						<div class="grid grid-cols-[1fr_180px_220px] border-b border-neutral-200 bg-neutral-50 px-6 py-3">
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Before</span>
-							<span class="text-[9px] font-mono tracking-widest text-neutral-500 uppercase">After</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Before</span>
+							<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">After</span>
 						</div>
 						{#each [
 							{ decision: 'Username display', before: 'White only — anonymous in fast chats', after: 'Color-coded — instant user ID' },
@@ -522,9 +521,9 @@
 					<div class="bg-neutral-950 rounded-3xl overflow-hidden">
 						<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 							<div class="flex items-center gap-3 mb-8">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
 								<div class="h-px flex-1 bg-white/5"></div>
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 							</div>
 							<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-tight">
 								Where it <span class="text-shimmer-white">Led.</span>
@@ -534,7 +533,7 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-[#5865F2] shrink-0 animate-pulse"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-[#5865F2]/70 uppercase">The Moment</span>
+									<span class="text-label font-mono tracking-[0.3em] text-[#5865F2]/70 uppercase">The Moment</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">The platform shipped what was proposed here — in 2020.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">{project.outcome}</p>
@@ -542,12 +541,12 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
+									<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">Accessibility and clarity are the same problem.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">Colored usernames weren't an aesthetic choice — they were a functional one. Making users identifiable in a fast chat and making channels scannable in a large server are both the same underlying need: reduce the cognitive load of figuring out who or what you're looking at. The platform eventually agreed.</p>
 								<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="mt-6 flex items-center gap-2 text-[#5865F2]/60 hover:text-[#818cf8] transition-colors">
-									<span class="text-[9px] font-mono tracking-widest uppercase">View full project on Behance ↗</span>
+									<span class="text-label font-mono tracking-widest uppercase">View full project on Behance ↗</span>
 								</a>
 							</div>
 						</div>
@@ -557,7 +556,7 @@
 				<!-- Key Design Decisions -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
 					</div>
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

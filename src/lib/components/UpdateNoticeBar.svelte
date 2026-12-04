@@ -16,7 +16,15 @@
 		if (!ENABLED) return;
 		const raw = localStorage.getItem(STORAGE_KEY);
 		if (!raw || Date.now() - parseInt(raw) > DISMISS_MS) {
-			setTimeout(() => { visible = true; }, 600);
+			// Wait until the visitor scrolls past the hero so the banner never
+			// covers the main call-to-action on first view.
+			const reveal = () => {
+				if (window.scrollY < window.innerHeight * 0.8) return;
+				visible = true;
+				window.removeEventListener('scroll', reveal);
+			};
+			window.addEventListener('scroll', reveal, { passive: true });
+			return () => window.removeEventListener('scroll', reveal);
 		}
 	});
 
@@ -51,7 +59,7 @@
 				<p class="notice-sub">
 					All case studies, concepts, and live projects are collected in this portfolio — nothing's missing from
 					<a
-						href="https://www.behance.net/phantom-cluster"
+						href="https://behance.net/phantomcluster"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="inline-link"
@@ -64,7 +72,7 @@
 		<!-- Right: actions -->
 		<div class="notice-actions">
 			<a
-				href="https://www.behance.net/phantom-cluster"
+				href="https://behance.net/phantomcluster"
 				target="_blank"
 				rel="noopener noreferrer"
 				class="btn-secondary"

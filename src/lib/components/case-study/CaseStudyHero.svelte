@@ -53,10 +53,10 @@
 			<div class="cs-hero-badge relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 				<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 				<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-					<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Case Study — Dashboard &amp; Plugin Suite</span>
+					<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Dashboard &amp; Plugin Suite</span>
 				</div>
 			</div>
-			<span class="cs-hero-badge text-[11px] font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">May 2022 — Sep 2024</span>
+			<span class="cs-hero-badge text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">May 2022 — Sep 2024</span>
 		</div>
 
 		<!-- Main split: giant title left / meta right -->
@@ -64,7 +64,7 @@
 
 			<!-- Display title -->
 			<div class="flex-1 min-w-0">
-				<p class="cs-hero-eyebrow text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">WPMU DEV</p>
+				<p class="cs-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">WPMU DEV</p>
 				<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 					<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]">
 						<span class="cs-hero-line-inner block">Plugin Suite</span>
@@ -80,7 +80,7 @@
 				<!-- Product chips -->
 				<div class="cs-hero-chips flex flex-wrap gap-2 mt-8">
 					{#each ['Smush', 'Hummingbird', 'Snapshot', 'SmartCrawl', 'Beehive', 'Dashboard'] as product}
-						<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
+						<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
 					{/each}
 				</div>
 			</div>
@@ -88,24 +88,24 @@
 			<!-- Right meta column — visible md+ -->
 			<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 				<div class="cs-hero-meta-item">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 					<span class="text-sm font-semibold text-neutral-800">{role}</span>
 				</div>
 				<div class="cs-hero-meta-item">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 					<span class="text-sm font-semibold text-neutral-800">SaaS / WordPress</span>
 				</div>
 				<div class="cs-hero-meta-item">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Products</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Products</span>
 					<span class="text-sm font-semibold text-neutral-800">6 Plugins + Dashboard</span>
 				</div>
 				<div class="cs-hero-meta-item">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Design System</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Design System</span>
 					<span class="text-sm font-semibold text-neutral-800">SUI 3 Atomic</span>
 				</div>
 				<div class="cs-hero-meta-item pt-5 border-t border-neutral-100">
 					<div class="flex items-center gap-2 text-portfolio-accent">
-						<span class="text-[9px] font-mono tracking-widest uppercase">Scroll to explore</span>
+						<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 						<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
 						</svg>
@@ -119,7 +119,7 @@
 
 			<!-- Business Impact — list of 2 key outcomes -->
 			<div class="cs-hero-ledger-cell py-7 pr-4 md:pr-8 border-r border-neutral-200">
-				<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Business Impact</span>
+				<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Business Impact</span>
 				<div class="flex flex-col gap-0.5">
 					<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">+47% Conversions</span>
 					<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">−37% Bounce Rate</span>
@@ -128,7 +128,7 @@
 
 			<!-- Smush growth — before/after -->
 			<div class="cs-hero-ledger-cell py-7 px-3 md:px-8 border-r border-neutral-200">
-				<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Smush Installs</span>
+				<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Smush Installs</span>
 				<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 					<span class="text-lg md:text-xl font-black text-neutral-300 tracking-tight line-through decoration-portfolio-error">1M</span>
 					<span class="text-portfolio-accent font-black text-sm md:text-base leading-none">→</span>
@@ -138,7 +138,7 @@
 
 			<!-- Plugins redesigned — list of 3 -->
 			<div class="cs-hero-ledger-cell py-7 pl-3 md:pl-8">
-				<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Plugins Redesigned</span>
+				<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Plugins Redesigned</span>
 				<div class="flex flex-col gap-0.5">
 					<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Smush</span>
 					<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Hummingbird</span>

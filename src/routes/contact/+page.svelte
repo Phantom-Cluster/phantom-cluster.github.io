@@ -16,14 +16,13 @@
 </script>
 
 <svelte:head>
-	<title>Contact | Hitanshu Sahu</title>
 </svelte:head>
 
 <div class="container mx-auto px-6 py-20 max-w-3xl min-h-[70vh] flex flex-col justify-center">
-	<h1 class="text-[56px] md:text-7xl font-semibold tracking-[-0.04em] mb-8 text-foreground contact-element">Let's connect.</h1>
+	<h1 class="text-[56px] md:text-7xl font-semibold tracking-[-0.04em] mb-8 text-foreground contact-element">Hiring? Let's talk.</h1>
 	
 	<p class="text-[28px] text-muted-foreground leading-[1.14] font-medium tracking-[0.01em] mb-16 contact-element">
-		I'm currently accepting new projects and consulting opportunities. Whether you have a project in mind or just want to say hi, my inbox is always open. Based in Kanpur, India.
+		I'm open to full-time Senior Product Designer roles — in India or remote. I'm also available for select freelance projects. Based in Kanpur, India.
 	</p>
 
 	<div class="flex flex-col sm:flex-row gap-6 contact-element items-start sm:items-center">

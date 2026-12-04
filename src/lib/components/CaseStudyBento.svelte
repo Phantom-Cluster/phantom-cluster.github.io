@@ -317,12 +317,12 @@
 						</h3>
 						<div class="flex flex-row flex-wrap gap-x-8 gap-y-3 border-t border-white/[0.07] pt-4 mt-4 shrink-0">
 							<div class="shrink-0">
-								<span class="text-[9px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-0.5">Role</span>
-								<span class="text-[13px] font-semibold text-gray-200 leading-snug">{narrative.role}</span>
+								<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-0.5">Role</span>
+								<span class="text-[13px] font-semibold text-neutral-200 leading-snug">{narrative.role}</span>
 							</div>
 							<div class="min-w-0">
-								<span class="text-[9px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-0.5">Product</span>
-								<span class="text-[13px] font-medium text-gray-300 leading-snug break-words">{narrative.product}</span>
+								<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-0.5">Product</span>
+								<span class="text-[13px] font-medium text-neutral-300 leading-snug break-words">{narrative.product}</span>
 							</div>
 						</div>
 					</div>
@@ -348,8 +348,8 @@
 							{@html anchor.logoSvg}
 						</div>
 						<span class="text-white font-bold text-2xl tracking-tight mb-1">{anchor.brandName}</span>
-						<span class="text-[10px] font-mono tracking-[0.2em] text-gray-400 uppercase mb-8">{anchor.brandSub}</span>
-						<div class="flex items-center gap-3 text-white/80 text-[10px] font-mono uppercase tracking-widest bg-white/[0.08] px-5 py-2.5 rounded-full backdrop-blur-md border border-white/[0.1]">
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-400 uppercase mb-8">{anchor.brandSub}</span>
+						<div class="flex items-center gap-3 text-white/80 text-label font-mono uppercase tracking-widest bg-white/[0.08] px-5 py-2.5 rounded-full backdrop-blur-md border border-white/[0.1]">
 							<span class="w-2 h-2 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></span>
 							{isTouchDevice ? 'Tap to view UI' : 'Hover to view UI'}
 						</div>
@@ -367,7 +367,7 @@
 					<!-- Ambient bloom behind the hero number -->
 					<div class="absolute right-[18%] top-1/2 -translate-y-1/2 w-56 h-56 rounded-full bg-white/[0.028] blur-3xl pointer-events-none"></div>
 					<div class="relative z-20 flex flex-col">
-						<span class="text-[9px] font-mono tracking-[0.18em] text-gray-500 uppercase mb-4 block">{adoption.label}</span>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase mb-4 block">{adoption.label}</span>
 						<div class="flex items-baseline leading-none mb-4" style="gap: 0;">
 							<!-- Before: ghost state, barely visible -->
 							<span class="stat-from text-[clamp(2.2rem,5.5vw,3.4rem)] font-black tracking-tighter">{adoption.from}</span>
@@ -378,7 +378,7 @@
 							<!-- Hero number: metallic shimmer -->
 							<span class="stat-hero text-[clamp(3rem,8vw,5rem)] font-black tracking-tighter">{adoption.to}+</span>
 						</div>
-						<p class="text-sm text-gray-400 leading-relaxed max-w-sm">{adoption.description}</p>
+						<p class="text-sm text-neutral-400 leading-relaxed max-w-sm">{adoption.description}</p>
 					</div>
 				</div>
 			</div>
@@ -394,7 +394,7 @@
 						      class="text-[clamp(2rem,5vw,2.75rem)] font-black text-portfolio-success tracking-tighter block mb-1 will-change-transform"
 						      style="display:block;">{metric1.stat}</span>
 						<h4 class="text-base font-semibold text-white leading-tight tracking-tight mb-2">{metric1.label}</h4>
-						<span class="text-[9px] font-mono tracking-[0.18em] text-gray-500 uppercase">{metric1.context}</span>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase">{metric1.context}</span>
 					</div>
 				</div>
 			</div>
@@ -411,8 +411,8 @@
 							<span class="pct-sign text-portfolio-success font-black text-[clamp(1.8rem,4vw,2.5rem)] will-change-transform"
 							      style="display:inline-block;">{metric2.unit}</span>
 						</div>
-						<span class="text-[9px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-1.5">{metric2.label}</span>
-						<p class="text-[11px] text-gray-400 leading-relaxed">{metric2.description}</p>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-1.5">{metric2.label}</span>
+						<p class="text-label text-neutral-400 leading-relaxed">{metric2.description}</p>
 					</div>
 				</div>
 			</div>
@@ -425,8 +425,8 @@
 				            cursor-pointer group
 				            shadow-[0_1px_0_0_rgba(255,255,255,0.04)_inset]">
 					<div class="flex flex-col relative z-20 pointer-events-none">
-						<span class="text-[9px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-3">{conversion.label}</span>
-						<p class="text-base text-gray-400 max-w-xs leading-relaxed">{conversion.description}</p>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-3">{conversion.label}</span>
+						<p class="text-base text-neutral-400 max-w-xs leading-relaxed">{conversion.description}</p>
 					</div>
 					<!-- Sweep chip -->
 					<div class="relative overflow-hidden rounded-full bg-portfolio-success/10 border border-portfolio-success/20

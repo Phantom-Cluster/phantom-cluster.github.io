@@ -1,0 +1,15 @@
+# Hitanshu Sahu — Senior Product Designer
+
+> Senior Product Designer with 7 years designing SaaS products and design systems, including WordPress products at WPMU DEV and Themeisle. Based in Kanpur, India. Open to full-time Senior Product Designer roles (India or remote) and select freelance projects.
+
+## Case studies
+- [WPMU DEV plugin suite & SUI 3 design system](https://phantom-cluster.github.io/work/wpmu-dev-dashboard): Lead Product Designer (with 3 developers, 1 PM, 1 PM assistant), 2022–2024. One design system for 6 plugins; +47% Pro conversions, −43% onboarding drop-off, Smush 1M → 2M+ installs.
+- [Ideajam Kanban SaaS redesign](https://phantom-cluster.github.io/work/ideajam-kanban-saas): UI/UX Designer, 2021–2022. 5 → 3 clicks (−40% steps); white-label design system adopted by enterprise clients.
+- [Eclectic travel app redesign](https://phantom-cluster.github.io/work/eclectic-app-design): Product Designer, 2025–present. Rebuilt onboarding, tour player, transcripts and 3D map; 3 regional markets.
+- [Neve starter templates for Themeisle](https://phantom-cluster.github.io/work/themeisle-starter-templates): Starter Template Designer, 2018–2021. 50+ templates across 20+ niches, PageSpeed 100.
+
+## About and contact
+- [About](https://phantom-cluster.github.io/about)
+- [Resume (PDF)](https://phantom-cluster.github.io/Hitanshu_Sahu___Resume_Aug_Updated.pdf)
+- [LinkedIn](https://www.linkedin.com/in/phantom-cluster/)
+- [Behance](https://behance.net/phantomcluster)

@@ -146,7 +146,7 @@
 
 			<!-- Resume ghost — desktop -->
 			<a
-				href="/resume.pdf"
+				href="/Hitanshu_Sahu___Resume_Aug_Updated.pdf"
 				target="_blank"
 				rel="noopener noreferrer"
 				class="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[11px] font-bold uppercase tracking-wider text-white/50 border border-white/10 hover:text-white hover:border-white/30 transition-all duration-150"
@@ -198,7 +198,7 @@
 				{ label: 'Work', href: '/#projects' },
 				{ label: 'Lab', href: '/' },
 				{ label: 'About', href: '/about' },
-				{ label: 'Resume ↗', href: '/resume.pdf' },
+				{ label: 'Resume ↗', href: '/Hitanshu_Sahu___Resume_Aug_Updated.pdf' },
 			] as link, i}
 				<a
 					href={link.href}

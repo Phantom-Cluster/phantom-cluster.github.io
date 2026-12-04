@@ -204,8 +204,8 @@
 				<span class="text-[0.92rem] sm:text-[1.02rem] md:text-[1.05rem] font-black tracking-[-0.04em] transition-opacity group-hover:opacity-75 {currentTheme === 'dark' ? 'text-white' : 'text-[#1B1916]'}">
 					HITANSHU SAHU
 				</span>
-				<span class="text-[8px] sm:text-[8.5px] font-mono tracking-[0.22em] uppercase mt-[3px] {currentTheme === 'dark' ? 'text-white/30' : 'text-black/35'}">
-					Product Designer
+				<span class="text-label sm:text-[8.5px] font-mono tracking-[0.22em] uppercase mt-[3px] {currentTheme === 'dark' ? 'text-white/30' : 'text-black/35'}">
+					Senior Product Designer
 				</span>
 			</a>
 
@@ -223,9 +223,9 @@
 					<span class="relative inline-flex rounded-full h-1.5 w-1.5
 						{currentTheme === 'dark' ? 'bg-emerald-400' : 'bg-emerald-600'}"></span>
 				</span>
-				<span class="text-[9px] font-mono tracking-[0.18em] uppercase whitespace-nowrap
+				<span class="text-label font-mono tracking-[0.18em] uppercase whitespace-nowrap
 					{currentTheme === 'dark' ? 'text-emerald-400/80' : 'text-emerald-700/75'}">
-					Open to join a team
+					Open to full-time roles
 				</span>
 			</div>
 		</div>
@@ -331,7 +331,7 @@
 				href="/Hitanshu_Sahu___Resume_Aug_Updated.pdf"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all duration-150
+				class="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-label font-bold uppercase tracking-wider transition-all duration-150
 					{currentTheme === 'dark'
 						? 'text-white/50 border border-white/10 hover:text-white hover:border-white/30'
 						: 'text-black/45 border border-black/10 hover:text-black hover:border-black/25'}"
@@ -345,7 +345,7 @@
 			<!-- Hire Me CTA — inverts between themes for max contrast -->
 			<a
 				href="/#contact"
-				class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[11px] font-black uppercase tracking-wider active:scale-95 transition-all duration-150
+				class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-label font-black uppercase tracking-wider active:scale-95 transition-all duration-150
 					{currentTheme === 'dark'
 						? 'text-black bg-white hover:bg-white/90 shadow-lg shadow-black/40'
 						: 'text-white bg-[#1B1916] hover:bg-[#2a2620] shadow-lg shadow-black/15'}"
@@ -360,7 +360,7 @@
 			<!-- Mobile hamburger -->
 			<button
 				onclick={() => (isOpen = !isOpen)}
-				class="inline-flex md:hidden items-center gap-2 px-4 py-2.5 rounded-full text-[11px] font-black uppercase tracking-wider transition-all
+				class="inline-flex md:hidden items-center gap-2 px-4 py-2.5 rounded-full text-label font-black uppercase tracking-wider transition-all
 					{currentTheme === 'dark'
 						? 'text-white border border-white/15 hover:bg-white/10'
 						: 'text-black border border-black/12 hover:bg-black/05'}"
@@ -391,7 +391,7 @@
 				class="flex flex-col leading-none"
 			>
 				<span class="text-white font-black tracking-[-0.04em] text-xl">HITANSHU SAHU</span>
-				<span class="text-[9px] font-mono tracking-[0.2em] text-white/30 uppercase mt-0.5">Product Designer</span>
+				<span class="text-label font-mono tracking-[0.2em] text-white/30 uppercase mt-0.5">Senior Product Designer</span>
 			</a>
 
 			<button
@@ -431,7 +431,7 @@
 							<span class="w-2 h-2 rounded-full shrink-0" style="background:{p.dot}"></span>
 							<div class="flex-1 min-w-0">
 								<span class="block text-base font-bold text-white/90 group-hover:text-white transition-colors">{p.title}</span>
-								<span class="block text-[10px] font-mono text-neutral-500 uppercase tracking-widest mt-0.5">{p.sub}</span>
+								<span class="block text-label font-mono text-neutral-500 uppercase tracking-widest mt-0.5">{p.sub}</span>
 							</div>
 							<svg class="w-4 h-4 text-white/20 group-hover:text-white/50 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 18l6-6-6-6"/>
@@ -464,7 +464,7 @@
 							class="flex items-center justify-between py-3 border-b border-white/5 last:border-0 group"
 						>
 							<span class="text-base font-bold text-white/90 group-hover:text-white transition-colors">{p.title}</span>
-							<span class="text-[10px] font-mono text-neutral-500 uppercase tracking-widest">{p.year}</span>
+							<span class="text-label font-mono text-neutral-500 uppercase tracking-widest">{p.year}</span>
 						</a>
 					{/each}
 				</div>

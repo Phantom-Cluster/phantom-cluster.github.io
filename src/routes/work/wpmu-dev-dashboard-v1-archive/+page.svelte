@@ -81,6 +81,7 @@
 </script>
 
 <svelte:head>
+	<meta name="robots" content="noindex, nofollow" />
 	<title>{project.title} | Hitanshu Sahu</title>
 </svelte:head>
 

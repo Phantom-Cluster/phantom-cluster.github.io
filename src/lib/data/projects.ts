@@ -25,10 +25,9 @@ export const projects: Project[] = [
 		outcome: 'Smush grew from 1M to 2M+ active installs. Pro conversion rate increased +47%. Bounce rate across key plugin pages dropped 37%. Snapshot\'s selective restore redesign eliminated the most common restore-error support ticket category within the first quarter post-launch.',
 		metrics: ['1M → 2M+ Active Installs', 'Bounce Rate −37%', 'Pro Conversions +47%'],
 		tags: ['SaaS', 'Design System', 'WordPress', 'UX/UI'],
-		thumbnail: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000',
+		thumbnail: '/images/projects/wpmu-sui3-thumb.jpg',
 		images: [
-			'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1600',
-			'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1600'
+			'/images/projects/wpmu-sui3-thumb.jpg'
 		]
 	},
 	{
@@ -42,10 +41,9 @@ export const projects: Project[] = [
 		outcome: 'Reduced the steps required to progress an idea from submission to review by 40%. The white-label design system was adopted by enterprise clients without any custom implementation requests to the engineering team post-launch.',
 		metrics: ['Idea Progression −40% Steps', 'Enterprise White-label: 0 Custom Requests', '0 Engineering Rework Post-Handoff'],
 		tags: ['SaaS', 'Kanban', 'UI Design', 'B2B'],
-		thumbnail: 'https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=1000',
+		thumbnail: '/videos/ideajam/ideation%20%20card%20and%20idea%20page.webp',
 		images: [
-			'https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=1600',
-			'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&q=80&w=1600'
+			'/videos/ideajam/ideation%20%20card%20and%20idea%20page.webp'
 		]
 	},
 	{

@@ -24,6 +24,7 @@
 	import hummingbirdIconSvg from '$lib/assets/hummingbird-icon.svg?raw';
 	import snapshotIconSvg from '$lib/assets/snapshot-icon.svg?raw';
 	import ExploreProjectComponent from '$lib/components/ExploreProjectComponent.svelte';
+	import CaseStudyTldr from '$lib/components/case-study/CaseStudyTldr.svelte';
 
 	let { data }: { data: PageData } = $props();
 	let project = $derived(data.project);
@@ -62,7 +63,6 @@
 </script>
 
 <svelte:head>
-	<title>{project.title} | Hitanshu Sahu</title>
 </svelte:head>
 
 <div class="min-h-screen bg-white text-neutral-900">
@@ -78,7 +78,7 @@
 	</div>
 
 	<!-- STAGE 2: DARK BENTO -->
-	<div bind:this={bentoTriggerEl} data-theme="dark" class="bg-[#000000] text-white">
+	<div bind:this={bentoTriggerEl} data-theme="dark" class="bg-black text-white">
 		<CaseStudyBento
 			narrative={{
 				heading: 'A <span class="text-shimmer-white">full redesign</span> of the optimization flow — built for clarity, speed, and confidence at scale.',
@@ -115,6 +115,27 @@
 			}}
 		/>
 	</div>
+
+	<CaseStudyTldr
+		problem="Users were leaving WPMU DEV's free plugins before seeing their value — and discounts weren't fixing it."
+		role="Lead Product Designer"
+		team="Me + 3 developers, 1 PM, 1 PM assistant"
+		timeline="May 2022 – Sep 2024"
+		actions={[
+			'Ran 1.5 months of research across Smush and Hummingbird — reviews, support threads, surveys and usability sessions.',
+			'Designed SUI 3, one atomic design system (80+ tokens) shared by 6 plugins and the dashboard.',
+			'Redesigned onboarding so setup calculates the best possible result in the background and shows the problem and the fix together.',
+			'Made Smush (images) and Hummingbird (code) complement each other, with extra optimisation for sites hosted with WPMU DEV.'
+		]}
+		decision="Instead of more discounts or more features, we invested in the core job: better compression. That meant a new Ultra tier (5× Lossy) and auto-rescan, so users had a real reason to stay on both plugins."
+		results={[
+			{ value: '+47%', label: 'Pro conversions' },
+			{ value: '−43%', label: 'Onboarding drop-off' },
+			{ value: '−37%', label: 'Bounce rate' },
+			{ value: '1M → 2M+', label: 'Smush installs' }
+		]}
+		attribution="I led the design; these results came from the whole product team shipping it. Onboarding drop-off is measured on new free-tier installs, 8 weeks after SUI 3 vs the same period a year earlier."
+	/>
 
 	<!-- STAGE 3: LIGHT EDITORIAL — 4 chapters + 3 transitions -->
 	<div bind:this={editorialTriggerEl} data-theme="light">
@@ -172,7 +193,7 @@
 			<div class="max-w-7xl mx-auto">
 
 				<div class="flex items-center gap-4 mb-16">
-					<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Closing</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Closing</span>
 					<div class="h-px bg-white/5 w-24"></div>
 				</div>
 
@@ -190,7 +211,7 @@
 								{ scope: 'Audited',          label: 'SmartCrawl & Beehive',         detail: 'Mapped to SUI 3 tokens and audited for inconsistencies. Full redesign scoped for a subsequent phase beyond my tenure.' },
 							] as item}
 								<div class="flex gap-5 border-b border-white/5 pb-5 last:border-0">
-									<span class="text-[9px] font-mono tracking-[0.18em] text-neutral-600 uppercase shrink-0 w-26 pt-0.5">{item.scope}</span>
+									<span class="text-label font-mono tracking-[0.18em] text-neutral-600 uppercase shrink-0 w-26 pt-0.5">{item.scope}</span>
 									<div>
 										<p class="text-[15px] font-bold text-white leading-snug mb-1">{item.label}</p>
 										<p class="text-sm text-neutral-500 leading-relaxed">{item.detail}</p>
@@ -205,11 +226,11 @@
 						<h2 class="text-3xl md:text-4xl font-black text-white tracking-tight mb-10 leading-tight">What I'd Do Differently.</h2>
 						<div class="space-y-8">
 							<div class="pl-6" style="border-left: 2px solid rgba(255,255,255,0.08);">
-								<p class="text-[10px] font-mono tracking-[0.25em] text-neutral-500 uppercase mb-3">Snapshot Restore Modal</p>
+								<p class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase mb-3">Snapshot Restore Modal</p>
 								<p class="text-neutral-400 text-[15px] leading-relaxed">I'd have run a second Maze test before shipping. The first round showed clear improvement — but users were still over-reading the "Selective Restore" options before committing. A follow-up test would have told me whether the bottleneck was copy or information architecture. I shipped the first iteration and moved on to Hummingbird. That's the call I'd revisit.</p>
 							</div>
 							<div class="pl-6" style="border-left: 2px solid rgba(255,255,255,0.08);">
-								<p class="text-[10px] font-mono tracking-[0.25em] text-neutral-500 uppercase mb-3">Token Governance</p>
+								<p class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase mb-3">Token Governance</p>
 								<p class="text-neutral-400 text-[15px] leading-relaxed">SUI 3 scaled across six plugins with no formal deprecation protocol. Old alias tokens persisted in legacy components longer than they should — visible in the visual gap between fully updated and partially updated plugin screens. A token governance doc from day one would have prevented that drift.</p>
 							</div>
 						</div>

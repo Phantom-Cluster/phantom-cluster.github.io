@@ -134,7 +134,7 @@
 			<!-- Chip — above everything -->
 			<div class="rosterc-chip mb-8">
 				<Chip theme="light" spin="always" innerClass="px-6 py-2">
-					<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Client Work</span>
+					<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Client Work</span>
 				</Chip>
 			</div>
 

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import FeaturedProject from "$lib/components/FeaturedProject.svelte";
+	import Testimonials from '$lib/components/Testimonials.svelte';
 	import StackedProjectsV2 from "$lib/components/StackedProjectsV2.svelte";
 	import Chip from "$lib/components/Chip.svelte";
 	import { onMount } from "svelte";
@@ -58,12 +59,12 @@
 		{
 			id: "001",
 			title: "Product Strategy",
-			desc: "Defining user flows, mapping technical constraints, and establishing the architectural blueprint before high-fidelity execution.",
+			desc: "Mapping user flows and technical limits with PMs and engineers before any high-fidelity design.",
 		},
 		{
 			id: "002",
 			title: "Design Systems",
-			desc: "Engineering modular, scalable Figma libraries for seamless cross-functional engineering handoffs.",
+			desc: "Building Figma component libraries and tokens that developers can ship from directly.",
 		},
 		{
 			id: "003",
@@ -72,18 +73,18 @@
 		},
 		{
 			id: "004",
-			title: "WordPress Ecosystems",
-			desc: "Developing custom Gutenberg block workflows, Elementor systems, and highly optimized starter templates.",
+			title: "WordPress Products",
+			desc: "Designing Gutenberg blocks, Elementor layouts, and fast starter templates.",
 		},
 		{
 			id: "005",
 			title: "Motion & Interaction",
-			desc: "Prototyping hardware-accelerated animations to improve perceived performance and interactive feedback.",
+			desc: "Prototyping motion that shows users what changed and makes the product feel faster.",
 		},
 		{
 			id: "006",
 			title: "AI-Assisted Workflows",
-			desc: "Leveraging platforms like Vertex AI and Google Stitch to accelerate design operations and prototype application logic.",
+			desc: "Using tools like Vertex AI and Google Stitch to explore ideas and prototype faster.",
 		},
 		{
 			id: "007",
@@ -180,7 +181,7 @@
 
 			// ── Metrics count-up — expo.out with decimal precision for premium feel ──
 			const countUps = [
-				{ el: metric1El, target: 98, decimals: 1, suffix: '%',  finalText: '98%'  },
+				{ el: metric1El, target: 7,  decimals: 0, suffix: '+',  finalText: '7+'   },
 				{ el: metric2El, target: 2,  decimals: 1, suffix: 'M+', finalText: '2M+'  },
 				{ el: metric3El, target: 50, decimals: 0, suffix: '+',  finalText: '50+'  },
 			];
@@ -324,10 +325,10 @@
 					</h1>
 
 					<h2
-						class="text-gray-300 font-normal tracking-tight mt-4 sm:mt-6 overflow-hidden"
+						class="text-neutral-300 font-normal tracking-tight mt-4 sm:mt-6 overflow-hidden"
 						style="font-size: clamp(1.1rem, 1.8vw + 0.6rem, 2.25rem);"
 					>
-						<span class="hero-sub-inner block">Product Designer.</span>
+						<span class="hero-sub-inner block">Senior Product Designer.</span>
 					</h2>
 
 					<div class="hero-available flex items-center justify-center lg:justify-start gap-2 mt-4 sm:mt-5">
@@ -335,24 +336,24 @@
 							<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
 							<span class="relative inline-flex rounded-full h-2 w-2 bg-green-400"></span>
 						</span>
-						<span class="text-[10px] sm:text-[11px] font-mono tracking-widest text-green-400/80 uppercase">Available — open to full-time roles</span>
+						<span class="text-label sm:text-label font-mono tracking-widest text-green-400/80 uppercase">Open to full-time Senior Product Designer roles</span>
 					</div>
 
 					<p
 						bind:this={heroBio}
-						class="w-full text-gray-400 mt-4 sm:mt-5 text-base sm:text-lg font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0"
+						class="w-full text-neutral-400 mt-4 sm:mt-5 text-base sm:text-lg font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0"
 					>
-						I design SaaS products that reduce operational friction
-						and scale — at the intersection of product strategy,
-						design systems, and frontend execution. 7 years shipping
-						at WPMU DEV and across high-growth platforms.
+						Senior Product Designer for SaaS products and design
+						systems. 7 years shipping at WPMU DEV and Themeisle —
+						including SUI 3, the design system behind 6 WordPress
+						plugins used on 2M+ sites.
 					</p>
 
 					<div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 mt-6 sm:mt-8 w-full sm:w-auto">
 						<button
 							type="button"
 							onclick={() => openNavDropdown.set('projects')}
-							class="hero-cta inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 bg-white text-black rounded-full text-xs sm:text-sm font-bold tracking-wide hover:bg-gray-100 transition-all duration-200 active:scale-95 shadow-lg shadow-black/30"
+							class="hero-cta inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 bg-white text-black rounded-full text-xs sm:text-sm font-bold tracking-wide hover:bg-neutral-100 transition-all duration-200 active:scale-95 shadow-lg shadow-black/30"
 						>
 							View Work
 							<ArrowRight class="size-3.5" />
@@ -403,15 +404,15 @@
 				class="w-full flex flex-col sm:flex-row flex-wrap justify-center items-center gap-2 sm:gap-2.5 lg:gap-3.5 text-center"
 			>
 				<Chip theme="dark" spin="glow" class="w-auto max-w-full" innerClass="px-3.5 py-1.5 sm:px-4 sm:py-2 lg:px-5 lg:py-2.5">
-					<span class="text-[9px] sm:text-[10px] lg:text-[11px] font-mono uppercase tracking-wider text-gray-400 group-hover:text-white transition-colors duration-200">Core: Figma, Svelte, WordPress</span>
+					<span class="text-label sm:text-label lg:text-label font-mono uppercase tracking-wider text-neutral-400 group-hover:text-white transition-colors duration-200">Core: Figma, Design Systems, SaaS</span>
 				</Chip>
 
 				<Chip theme="dark" spin="glow" class="w-auto max-w-full" innerClass="px-3.5 py-1.5 sm:px-4 sm:py-2 lg:px-5 lg:py-2.5">
-					<span class="text-[9px] sm:text-[10px] lg:text-[11px] font-mono uppercase tracking-wider text-gray-400 group-hover:text-white transition-colors duration-200">Specialization: SaaS, Dashboards &amp; Atomic Systems</span>
+					<span class="text-label sm:text-label lg:text-label font-mono uppercase tracking-wider text-neutral-400 group-hover:text-white transition-colors duration-200">Specialization: SaaS, Dashboards &amp; Atomic Systems</span>
 				</Chip>
 
 				<Chip theme="dark" spin="glow" class="w-auto max-w-full" innerClass="px-3.5 py-1.5 sm:px-4 sm:py-2 lg:px-5 lg:py-2.5">
-					<span class="text-[9px] sm:text-[10px] lg:text-[11px] font-mono uppercase tracking-wider text-gray-400 group-hover:text-white transition-colors duration-200">7+ Years Deep Ecosystem Experience</span>
+					<span class="text-label sm:text-label lg:text-label font-mono uppercase tracking-wider text-neutral-400 group-hover:text-white transition-colors duration-200">7+ Years Designing SaaS & WordPress Products</span>
 				</Chip>
 			</div>
 		</div>
@@ -422,7 +423,7 @@
 <!-- (01) CREATIVE SPECIALIST SECTION (Light Section) -->
 <section
 	id="studio"
-	aria-label="System Architecture"
+	aria-label="How I work"
 	data-theme="light"
 	class="bg-[#F4F0E8] border-t border-neutral-200/50"
 >
@@ -441,8 +442,8 @@
 						class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10"
 					>
 						<span
-							class="text-[11px] font-mono tracking-widest text-gray-400 uppercase"
-							>SYSTEM ARCHITECTURE</span
+							class="text-label font-mono tracking-widest text-neutral-400 uppercase"
+							>HOW I WORK</span
 						>
 					</div>
 				</div>
@@ -450,14 +451,13 @@
 					class="font-black tracking-tight text-black mb-6 leading-[1.05]"
 					style="font-size: clamp(1.6rem, 2vw + 0.75rem, 2.5rem);"
 				>
-					<span class="studio-line block overflow-hidden"><span class="studio-line-inner block">Architecting scalable UI systems</span></span>
-					<span class="studio-line block overflow-hidden"><span class="studio-line-inner block"><span class="shimmer-light">and production-ready frontends for high-growth SaaS.</span></span></span>
+					<span class="studio-line block overflow-hidden"><span class="studio-line-inner block">Design systems and SaaS interfaces</span></span>
+					<span class="studio-line block overflow-hidden"><span class="studio-line-inner block"><span class="shimmer-light">that developers can actually ship.</span></span></span>
 				</h2>
-				<p class="text-lg text-gray-600 leading-relaxed">
-					I operate at the intersection of high-fidelity design and
-					technical execution. Over the past 7 years, I've integrated
-					with companies like WPMU DEV to translate complex
-					constraints into robust, compliant design systems.
+				<p class="text-lg text-neutral-600 leading-relaxed">
+					I design with the build in mind. For 7 years I've worked
+					inside product teams like WPMU DEV and Themeisle, turning
+					technical limits into clear, accessible design systems.
 				</p>
 			</div>
 
@@ -472,11 +472,11 @@
 							class="relative inline-flex rounded-full h-3 w-3 bg-primary"
 						></span>
 					</div>
-					<span class="text-gray-600 text-lg leading-snug">
+					<span class="text-neutral-600 text-lg leading-snug">
 						<strong class="font-semibold text-black tracking-tight"
 							>Atomic Design:</strong
 						>
-						Engineering modular, reusable component libraries.
+						Reusable component libraries built on tokens.
 					</span>
 				</li>
 
@@ -490,11 +490,11 @@
 							class="relative inline-flex rounded-full h-3 w-3 bg-primary"
 						></span>
 					</div>
-					<span class="text-gray-600 text-lg leading-snug">
+					<span class="text-neutral-600 text-lg leading-snug">
 						<strong class="font-semibold text-black tracking-tight"
 							>WordPress &amp; Gutenberg:</strong
 						>
-						Optimizing custom editor workflows.
+						Simpler editor workflows for site builders.
 					</span>
 				</li>
 
@@ -508,11 +508,11 @@
 							class="relative inline-flex rounded-full h-3 w-3 bg-primary"
 						></span>
 					</div>
-					<span class="text-gray-600 text-lg leading-snug">
+					<span class="text-neutral-600 text-lg leading-snug">
 						<strong class="font-semibold text-black tracking-tight"
-							>Frontend Architecture:</strong
+							>Frontend Handoff:</strong
 						>
-						Building scalable systems for long-term growth.
+						Token names that match the code, so nothing gets lost.
 					</span>
 				</li>
 			</ul>
@@ -533,12 +533,12 @@
 						bind:this={metric1El}
 						class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white tracking-tighter leading-none mb-1 tabular-nums"
 					>
-						0%
+						7+
 					</h3>
 					<p
-						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-gray-400 uppercase"
+						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-neutral-400 uppercase"
 					>
-						Client Satisfaction
+						Years in Product Design
 					</p>
 				</div>
 
@@ -547,10 +547,10 @@
 						bind:this={metric2El}
 						class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white tracking-tighter leading-none mb-1 tabular-nums"
 					>
-						0M+
+						2M+
 					</h3>
 					<p
-						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-gray-400 uppercase"
+						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-neutral-400 uppercase"
 					>
 						Active Plugin Users
 					</p>
@@ -561,10 +561,10 @@
 						bind:this={metric3El}
 						class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white tracking-tighter leading-none mb-1 tabular-nums"
 					>
-						0+
+						50+
 					</h3>
 					<p
-						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-gray-400 uppercase"
+						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-neutral-400 uppercase"
 					>
 						Starter Templates Completed
 					</p>
@@ -586,9 +586,9 @@
 
 		<!-- Eyebrow -->
 		<div class="inline-flex items-center gap-3 mb-14">
-			<span class="text-[10px] font-mono tracking-[0.28em] text-neutral-500 uppercase">Client Work</span>
+			<span class="text-label font-mono tracking-[0.28em] text-neutral-500 uppercase">Client Work</span>
 			<span class="h-px w-8 bg-black/20"></span>
-			<span class="text-[10px] font-mono tracking-[0.28em] text-neutral-500 uppercase">Design &amp; Frontend</span>
+			<span class="text-label font-mono tracking-[0.28em] text-neutral-500 uppercase">Design &amp; Frontend</span>
 		</div>
 
 		<!-- Floating glass objects with GSAP parallax -->
@@ -612,23 +612,24 @@
 			class="font-black tracking-tighter leading-[0.92] text-[#111] relative z-10"
 			style="font-size: clamp(2.25rem, 4.5vw, 5rem);"
 		>
-			<span class="bridging-line block overflow-hidden"><span class="bridging-line-inner block">BRIDGING THE GAP</span></span>
+			<span class="bridging-line block overflow-hidden"><span class="bridging-line-inner block">DESIGN THAT SHIPS</span></span>
 			<span class="bridging-line block overflow-hidden"><span class="bridging-line-inner block">WITH <span class="shimmer-light">REAL TEAMS.</span></span></span>
 		</h2>
 
 		<p class="bridging-sub mt-8 text-lg md:text-xl text-neutral-500 font-medium max-w-xl mx-auto leading-relaxed relative z-10">
-			7 years architecting high-fidelity designs into scalable,
-			production-ready frontends — across 6 real client teams.
+			7 years turning designs into shipped products — with
+			6 real teams, from startups to plugins on 2M+ sites.
 		</p>
 	</div>
 
 	<!-- ── Dual marquee — full bleed ─────────────────────────────────────── -->
+	<p class="sr-only">Teams: WPMU DEV, Themeisle, Ideajam, Eclectic, Searchmetrics, SomeTechWork.</p>
 	<div
 		class="overflow-hidden select-none"
 		style="mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);"
 	>
 		<div class="border-y border-black/[0.07] py-6">
-			<div class="comb-scroll-l flex items-center gap-12 whitespace-nowrap">
+			<div class="comb-scroll-l flex items-center gap-12 whitespace-nowrap" aria-hidden="true">
 				{#each [...['WPMU DEV','Themeisle','Ideajam','Eclectic','Searchmetrics','SomeTechWork'],...['WPMU DEV','Themeisle','Ideajam','Eclectic','Searchmetrics','SomeTechWork'],...['WPMU DEV','Themeisle','Ideajam','Eclectic','Searchmetrics','SomeTechWork'],...['WPMU DEV','Themeisle','Ideajam','Eclectic','Searchmetrics','SomeTechWork']] as name}
 					<span class="font-black tracking-[-0.02em] text-black leading-none" style="font-size: clamp(1.4rem, 2.4vw, 2.1rem);">{name}</span>
 					<span class="w-[5px] h-[5px] rounded-full bg-black/20 shrink-0"></span>
@@ -636,7 +637,7 @@
 			</div>
 		</div>
 		<div class="border-b border-black/[0.07] py-6">
-			<div class="comb-scroll-r flex items-center gap-12 whitespace-nowrap">
+			<div class="comb-scroll-r flex items-center gap-12 whitespace-nowrap" aria-hidden="true">
 				{#each [...['Product Design','Template Design','UI/UX Design','Product Design','Brand & Motion','Product & Frontend'],...['Product Design','Template Design','UI/UX Design','Product Design','Brand & Motion','Product & Frontend'],...['Product Design','Template Design','UI/UX Design','Product Design','Brand & Motion','Product & Frontend'],...['Product Design','Template Design','UI/UX Design','Product Design','Brand & Motion','Product & Frontend']] as role}
 					<span class="font-normal tracking-tight text-black/30 leading-none" style="font-size: clamp(1.4rem, 2.4vw, 2.1rem);">{role}</span>
 					<span class="w-[5px] h-[5px] rounded-full bg-black/12 shrink-0"></span>
@@ -656,7 +657,7 @@
 			] as stat}
 				<div class="bg-[#111] rounded-2xl px-4 py-5 sm:px-6 sm:py-7 lg:px-8 lg:py-8 flex flex-col gap-3 sm:gap-5 min-w-0 overflow-hidden">
 					<span class="text-[1.75rem] sm:text-[2.25rem] lg:text-[2.75rem] font-black tracking-tighter text-white leading-none tabular-nums truncate">{stat.value}</span>
-					<span class="text-[9px] sm:text-[10px] font-mono tracking-[0.12em] sm:tracking-[0.18em] text-white/50 uppercase truncate">{stat.label}</span>
+					<span class="text-label font-mono tracking-[0.08em] sm:tracking-[0.18em] text-white/50 uppercase leading-snug">{stat.label}</span>
 				</div>
 			{/each}
 		</div>
@@ -665,11 +666,11 @@
 	<!-- ── Footer meta bar ───────────────────────────────────────────────── -->
 	<div class="max-w-[1320px] mx-auto px-6 lg:px-10 mt-10 mb-6">
 		<div class="border-t border-black/[0.08] pt-7 flex flex-wrap items-center justify-center md:justify-between gap-4 md:gap-0 text-center md:text-left">
-			<span class="text-[11px] font-mono tracking-[0.22em] text-neutral-400 uppercase">6 Production Teams</span>
+			<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">6 Production Teams</span>
 			<span class="hidden md:block w-px h-4 bg-black/15"></span>
-			<span class="text-[11px] font-mono tracking-[0.22em] text-neutral-400 uppercase">7+ Years Embedded</span>
+			<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">7+ Years Embedded</span>
 			<span class="hidden md:block w-px h-4 bg-black/15"></span>
-			<span class="text-[11px] font-mono tracking-[0.22em] text-neutral-400 uppercase">Product, Design &amp; Frontend</span>
+			<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">Product, Design &amp; Frontend</span>
 		</div>
 	</div>
 
@@ -686,7 +687,7 @@
 					class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10"
 				>
 					<span
-						class="text-[11px] font-mono tracking-widest text-gray-400 uppercase"
+						class="text-label font-mono tracking-widest text-neutral-400 uppercase"
 						>CASE STUDY HIGHLIGHT</span
 					>
 				</div>
@@ -707,44 +708,19 @@
 		<!-- Header -->
 		<div class="mb-16">
 			<Chip theme="dark" spin="always" class="concepts-chip mb-6" innerClass="px-6 py-2">
-				<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">Personal Research</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Concepts That Got Me Hired</span>
 			</Chip>
 			<h2 class="font-black tracking-tight text-white leading-[0.95] mt-6" style="font-size: clamp(2.25rem, 4vw + 1rem, 4rem);">
-				<span class="concepts-line block overflow-hidden"><span class="concepts-line-inner block">Concepts &amp;</span></span>
-				<span class="concepts-line block overflow-hidden"><span class="concepts-line-inner block"><span class="shimmer-dark">Explorations.</span></span></span>
+				<span class="concepts-line block overflow-hidden"><span class="concepts-line-inner block">Concepts that</span></span>
+				<span class="concepts-line block overflow-hidden"><span class="concepts-line-inner block"><span class="shimmer-dark">got me hired.</span></span></span>
 			</h2>
 			<p class="concepts-sub text-sm text-neutral-500 max-w-[48ch] leading-relaxed mt-5">
-				Self-initiated design research — ideas built to explore new problems, not client briefs.
+				Self-initiated concepts — three of them opened the doors to Themeisle and WPMU DEV.
 			</p>
 		</div>
 
 		<!-- Grid -->
 		<div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/5 border border-white/5 rounded-3xl overflow-hidden">
-
-			<!-- Card 1 — WordPress -->
-			<div role="link" tabindex="0" onclick={() => window.location.href='/work/wordpress-redesign'} onkeydown={(e) => e.key === 'Enter' && (window.location.href='/work/wordpress-redesign')} class="concept-card group relative flex flex-col p-8 bg-[#0a0a0b] hover:bg-[#0d1520] transition-colors duration-300 min-h-[300px] cursor-pointer overflow-hidden">
-				<div class="absolute top-0 left-0 w-[3px] h-full bg-[#0073aa] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-				<div class="absolute -top-8 -right-8 w-44 h-44 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(0,115,170,0.35) 0%, transparent 70%); filter: blur(28px);" aria-hidden="true"></div>
-				<div class="flex flex-col gap-3 flex-1 relative z-10">
-					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#0073aa]/15 border border-[#0073aa]/25 text-[9px] font-mono tracking-widest text-[#4da6cc] uppercase">Concept</span>
-						<span class="text-[9px] font-mono text-neutral-600">2021</span>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight group-hover:text-[#4da6cc] transition-colors duration-200">WordPress<br/>Admin Redesign</h3>
-					<p class="text-xs text-neutral-500 leading-relaxed mt-1">Modernising the Gutenberg toolbar, collapsible sidebar, and plugin management flow for large installations.</p>
-				</div>
-				<div class="mt-6 flex flex-col gap-3 relative z-10">
-					<div class="flex flex-wrap gap-1.5">
-						{#each ['Admin UX', 'Gutenberg', 'WordPress'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-[9px] font-mono text-neutral-500 border border-white/5">{tag}</span>
-						{/each}
-					</div>
-					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-[10px] font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/111596675/WordPress-Redesign-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-[10px] font-mono text-[#0073aa]/60 hover:text-[#4da6cc] transition-colors">Behance ↗</a>
-					</div>
-				</div>
-			</div>
 
 			<!-- Card 2 — Effido -->
 			<div role="link" tabindex="0" onclick={() => window.location.href='/work/effido-productivity-app'} onkeydown={(e) => e.key === 'Enter' && (window.location.href='/work/effido-productivity-app')} class="concept-card group relative flex flex-col p-8 bg-[#0a0a0b] hover:bg-[#0a1a14] transition-colors duration-300 min-h-[300px] cursor-pointer overflow-hidden">
@@ -752,46 +728,21 @@
 				<div class="absolute -top-8 -right-8 w-44 h-44 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(16,185,129,0.35) 0%, transparent 70%); filter: blur(28px);" aria-hidden="true"></div>
 				<div class="flex flex-col gap-3 flex-1 relative z-10">
 					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#10b981]/15 border border-[#10b981]/25 text-[9px] font-mono tracking-widest text-[#34d399] uppercase">Concept</span>
-						<span class="text-[9px] font-mono text-neutral-600">2021</span>
+						<span class="px-2 py-0.5 rounded-full bg-[#10b981]/15 border border-[#10b981]/25 text-label font-mono tracking-widest text-[#34d399] uppercase">Concept</span>
+						<span class="text-label font-mono text-neutral-600">2021</span>
 					</div>
 					<h3 class="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight group-hover:text-[#34d399] transition-colors duration-200">Effido<br/>Productivity App</h3>
-					<p class="text-xs text-neutral-500 leading-relaxed mt-1">A 3-layer focus-first task model — Now / Today / Later — built around cognitive load reduction, not list management.</p>
+					<p class="text-xs text-neutral-500 leading-relaxed mt-1">A 3-layer focus-first task model — Now / Today / Later — built around cognitive load reduction. Helped land my role at WPMU DEV.</p>
 				</div>
 				<div class="mt-6 flex flex-col gap-3 relative z-10">
 					<div class="flex flex-wrap gap-1.5">
 						{#each ['Mobile App', 'Productivity', 'Focus UX'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-[9px] font-mono text-neutral-500 border border-white/5">{tag}</span>
+							<span class="px-2 py-0.5 rounded-full bg-white/5 text-label font-mono text-neutral-500 border border-white/5">{tag}</span>
 						{/each}
 					</div>
 					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-[10px] font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/114922057/Effido-(Productivity-App)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-[10px] font-mono text-[#10b981]/60 hover:text-[#34d399] transition-colors">Behance ↗</a>
-					</div>
-				</div>
-			</div>
-
-			<!-- Card 4 — Alt News -->
-			<div role="link" tabindex="0" onclick={() => window.location.href='/work/alt-news-concept'} onkeydown={(e) => e.key === 'Enter' && (window.location.href='/work/alt-news-concept')} class="concept-card group relative flex flex-col p-8 bg-[#0a0a0b] hover:bg-[#1a1208] transition-colors duration-300 min-h-[300px] cursor-pointer overflow-hidden">
-				<div class="absolute top-0 left-0 w-[3px] h-full bg-[#f59e0b] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-				<div class="absolute -top-8 -right-8 w-44 h-44 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(245,158,11,0.35) 0%, transparent 70%); filter: blur(28px);" aria-hidden="true"></div>
-				<div class="flex flex-col gap-3 flex-1 relative z-10">
-					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#f59e0b]/15 border border-[#f59e0b]/25 text-[9px] font-mono tracking-widest text-[#fbbf24] uppercase">Concept</span>
-						<span class="text-[9px] font-mono text-neutral-600">2021</span>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight group-hover:text-[#fbbf24] transition-colors duration-200">Alt News<br/>Fact Platform</h3>
-					<p class="text-xs text-neutral-500 leading-relaxed mt-1">Credibility-first reading interface — verification status as a visual layer over the headline, not an afterthought.</p>
-				</div>
-				<div class="mt-6 flex flex-col gap-3 relative z-10">
-					<div class="flex flex-wrap gap-1.5">
-						{#each ['News Platform', 'Trust Design', 'Web Design'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-[9px] font-mono text-neutral-500 border border-white/5">{tag}</span>
-						{/each}
-					</div>
-					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-[10px] font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/109173469/Alt-News-(Concept-Design)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-[10px] font-mono text-[#f59e0b]/60 hover:text-[#fbbf24] transition-colors">Behance ↗</a>
+						<span class="flex items-center gap-1 text-label font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
+						<a href="https://www.behance.net/gallery/114922057/Effido-(Productivity-App)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-label font-mono text-[#10b981]/60 hover:text-[#34d399] transition-colors">Behance ↗</a>
 					</div>
 				</div>
 			</div>
@@ -802,21 +753,21 @@
 				<div class="absolute -top-8 -right-8 w-44 h-44 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(29,185,84,0.35) 0%, transparent 70%); filter: blur(28px);" aria-hidden="true"></div>
 				<div class="flex flex-col gap-3 flex-1 relative z-10">
 					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#1DB954]/15 border border-[#1DB954]/25 text-[9px] font-mono tracking-widest text-[#1DB954] uppercase">Concept</span>
-						<span class="text-[9px] font-mono text-neutral-600">2018</span>
+						<span class="px-2 py-0.5 rounded-full bg-[#1DB954]/15 border border-[#1DB954]/25 text-label font-mono tracking-widest text-[#1DB954] uppercase">Concept</span>
+						<span class="text-label font-mono text-neutral-600">2018</span>
 					</div>
 					<h3 class="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight group-hover:text-[#1DB954] transition-colors duration-200">Spotify<br/>Redesign Concept</h3>
-					<p class="text-xs text-neutral-500 leading-relaxed mt-1">Reimagined the core listening interface — now-playing hierarchy, queue management, and session-contextual playlist browsing. The project that started everything.</p>
+					<p class="text-xs text-neutral-500 leading-relaxed mt-1">Reimagined the core listening interface — now-playing hierarchy, queue management, and session-contextual playlist browsing. Led to my role at Themeisle.</p>
 				</div>
 				<div class="mt-6 flex flex-col gap-3 relative z-10">
 					<div class="flex flex-wrap gap-1.5">
 						{#each ['Music App', 'Interaction Design', 'UI Design'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-[9px] font-mono text-neutral-500 border border-white/5">{tag}</span>
+							<span class="px-2 py-0.5 rounded-full bg-white/5 text-label font-mono text-neutral-500 border border-white/5">{tag}</span>
 						{/each}
 					</div>
 					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-[10px] font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/79737225/Spotify-Re-Design-Concept" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-[10px] font-mono text-[#1DB954]/60 hover:text-[#1DB954] transition-colors">Behance ↗</a>
+						<span class="flex items-center gap-1 text-label font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
+						<a href="https://www.behance.net/gallery/79737225/Spotify-Re-Design-Concept" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-label font-mono text-[#1DB954]/60 hover:text-[#1DB954] transition-colors">Behance ↗</a>
 					</div>
 				</div>
 			</div>
@@ -827,21 +778,21 @@
 				<div class="absolute -top-8 -right-8 w-64 h-64 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(88,101,242,0.35) 0%, transparent 70%); filter: blur(40px);" aria-hidden="true"></div>
 				<div class="flex flex-col gap-3 flex-1 relative z-10">
 					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#5865f2]/15 border border-[#5865f2]/25 text-[9px] font-mono tracking-widest text-[#818cf8] uppercase">Concept</span>
-						<span class="text-[9px] font-mono text-neutral-600">2021</span>
+						<span class="px-2 py-0.5 rounded-full bg-[#5865f2]/15 border border-[#5865f2]/25 text-label font-mono tracking-widest text-[#818cf8] uppercase">Concept</span>
+						<span class="text-label font-mono text-neutral-600">2021</span>
 					</div>
 					<h3 class="text-2xl md:text-4xl font-black tracking-tight text-white leading-tight group-hover:text-[#818cf8] transition-colors duration-200">Discord Redesign<br/>&amp; New Features</h3>
-					<p class="text-xs md:text-sm text-neutral-500 leading-relaxed mt-1 max-w-[52ch]">Cross-server activity feed, interest-based Stage discovery, and notification triage for power users in 10+ servers.</p>
+					<p class="text-xs md:text-sm text-neutral-500 leading-relaxed mt-1 max-w-[52ch]">Cross-server activity feed, interest-based Stage discovery, and notification triage for power users in 10+ servers. Helped land my role at WPMU DEV.</p>
 				</div>
 				<div class="mt-6 md:mt-0 flex flex-col gap-3 relative z-10 md:shrink-0">
 					<div class="flex flex-wrap gap-1.5">
 						{#each ['Social Platform', 'Cross-server UX', 'Product Design'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-[9px] font-mono text-neutral-500 border border-white/5">{tag}</span>
+							<span class="px-2 py-0.5 rounded-full bg-white/5 text-label font-mono text-neutral-500 border border-white/5">{tag}</span>
 						{/each}
 					</div>
 					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-[10px] font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-[10px] font-mono text-[#5865f2]/60 hover:text-[#818cf8] transition-colors">Behance ↗</a>
+						<span class="flex items-center gap-1 text-label font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
+						<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-label font-mono text-[#5865f2]/60 hover:text-[#818cf8] transition-colors">Behance ↗</a>
 					</div>
 				</div>
 			</div>
@@ -849,6 +800,8 @@
 		</div>
 	</div>
 </section>
+
+<Testimonials />
 
 <!-- (04) CAPABILITIES SECTION (Dark Section) -->
 <section
@@ -862,7 +815,7 @@
 		<!-- ======================================= -->
 		<div class="mb-24">
 			<Chip theme="dark" spin="always" class="caps-chip mb-6" innerClass="px-6 py-2">
-				<span class="text-[11px] font-mono tracking-widest text-gray-400 uppercase">Capabilities</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Capabilities</span>
 			</Chip>
 			<h2
 				class="font-black tracking-tighter text-white mb-6 leading-[1.1] mt-6 overflow-hidden"
@@ -870,37 +823,36 @@
 			>
 				<span class="caps-heading-inner block">What I <span class="shimmer-dark">Do</span></span>
 			</h2>
-			<p class="caps-desc text-lg text-gray-400 leading-relaxed max-w-2xl">
-				Combining UX strategy, pixel-perfect visual engineering, and
-				systematic responsive layouts to launch high-performance
-				digital solutions.
+			<p class="caps-desc text-lg text-neutral-400 leading-relaxed max-w-2xl">
+				Research, product design and design systems — from the first
+				user flow to the developer handoff.
 			</p>
 		</div>
 
 		<!-- ======================================= -->
 		<!-- LIST ITEMS -->
 		<!-- ======================================= -->
-		<div class="border-t border-gray-800">
+		<div class="border-t border-neutral-800">
 			{#each capabilities as cap}
 				<div
-					class="cap-row grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-16 py-8 md:py-12 border-b border-gray-800 group transition-colors duration-300"
+					class="cap-row grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-16 py-8 md:py-12 border-b border-neutral-800 group transition-colors duration-300"
 				>
 					<div class="md:col-span-3 flex items-start md:items-center">
 						<span
-							class="text-sm font-mono text-gray-600 group-hover:text-primary transition-colors duration-300"
+							class="text-sm font-mono text-neutral-600 group-hover:text-primary transition-colors duration-300"
 							>{cap.id}</span
 						>
 					</div>
 					<div class="md:col-span-4 flex items-start md:items-center">
 						<h3
-							class="text-3xl font-medium tracking-tight text-gray-300 group-hover:text-white transition-colors duration-300"
+							class="text-3xl font-medium tracking-tight text-neutral-300 group-hover:text-white transition-colors duration-300"
 						>
 							{cap.title}
 						</h3>
 					</div>
 					<div class="md:col-span-5 flex items-start md:items-center">
 						<p
-							class="text-gray-500 leading-relaxed group-hover:text-gray-400 transition-colors duration-300"
+							class="text-neutral-500 leading-relaxed group-hover:text-neutral-400 transition-colors duration-300"
 						>
 							{cap.desc}
 						</p>
@@ -934,7 +886,7 @@
 					class="inline-flex h-full w-full items-center justify-center rounded-full bg-portfolio-base px-6 py-2.5 relative z-10"
 				>
 					<span
-						class="text-xs md:text-sm font-mono tracking-widest text-gray-300 uppercase"
+						class="text-xs md:text-sm font-mono tracking-widest text-neutral-300 uppercase"
 						>START A CONVERSATION</span
 					>
 				</div>
@@ -943,18 +895,18 @@
 				class="font-black tracking-tighter text-white mb-8 leading-[1.1]"
 				style="font-size: clamp(2.5rem, 4vw + 1rem, 4.5rem);"
 			>
-				<span class="contact-line block overflow-hidden"><span class="contact-line-inner block">Let’s Start Something</span></span>
-				<span class="contact-line block overflow-hidden"><span class="contact-line-inner block"><span class="shimmer-dark">Meaningful</span></span></span>
+				<span class="contact-line block overflow-hidden"><span class="contact-line-inner block">Hiring? Let’s</span></span>
+				<span class="contact-line block overflow-hidden"><span class="contact-line-inner block"><span class="shimmer-dark">Talk.</span></span></span>
 			</h2>
 			<p
-				class="contact-desc text-xl md:text-2xl text-gray-300 leading-relaxed max-w-4xl"
+				class="contact-desc text-xl md:text-2xl text-neutral-300 leading-relaxed max-w-4xl"
 			>
-				Have a project in mind or just an idea taking shape? Tell me
-				where you are. I’ll take it from there.
+				Open to full-time Senior Product Designer roles — India or
+				remote. Also available for select freelance projects.
 			</p>
 
 			<!-- Mathematical Horizontal Divider -->
-			<div class="w-full h-px bg-gray-800/50 my-10"></div>
+			<div class="w-full h-px bg-neutral-800/50 my-10"></div>
 
 			<!-- Direct Links (Horizontal Row) -->
 			<div
@@ -962,27 +914,27 @@
 			>
 				<a
 					href="mailto:phantomcluster17@gmail.com"
-					class="group flex items-center text-gray-300 hover:text-white transition-colors text-base font-medium"
+					class="group flex items-center text-neutral-300 hover:text-white transition-colors text-base font-medium"
 				>
 					<!-- @ts-ignore -->
 					<ion-icon
 						name="mail-outline"
-						class="w-6 h-6 mr-4 text-gray-600 group-hover:text-primary transition-colors"
+						class="w-6 h-6 mr-4 text-neutral-600 group-hover:text-primary transition-colors"
 						aria-hidden="true"
 						style="font-size: 24px; color: inherit;"
 					></ion-icon>
 					phantomcluster17@gmail.com
 				</a>
 				<a
-					href="https://linkedin.com/in/phantomcluster"
+					href="https://www.linkedin.com/in/phantom-cluster/"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="group flex items-center text-gray-300 hover:text-white transition-colors text-base font-medium"
+					class="group flex items-center text-neutral-300 hover:text-white transition-colors text-base font-medium"
 				>
 					<!-- @ts-ignore -->
 					<ion-icon
 						name="logo-linkedin"
-						class="w-6 h-6 mr-4 text-gray-600 group-hover:text-primary transition-colors"
+						class="w-6 h-6 mr-4 text-neutral-600 group-hover:text-primary transition-colors"
 						aria-hidden="true"
 						style="font-size: 24px; color: inherit;"
 					></ion-icon>
@@ -1022,7 +974,7 @@
 					></div>
 
 					<div
-						class="relative z-10 w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center mb-6 text-white shrink-0"
+						class="relative z-10 w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-6 text-white shrink-0"
 					>
 						<svg
 							class="w-5 h-5"
@@ -1040,13 +992,13 @@
 					<h3
 						class="relative z-10 text-2xl font-bold text-white mb-3"
 					>
-						Submit Project Brief
+						Freelance Project Brief
 					</h3>
 					<p
-						class="relative z-10 text-gray-400 text-sm leading-relaxed mb-8 grow"
+						class="relative z-10 text-neutral-400 text-sm leading-relaxed mb-8 grow"
 					>
-						Complete a structured intake form detailing your
-						requirements for a precise technical quote.
+						Have a freelance project? Share the details and I’ll
+						reply with scope and timeline.
 					</p>
 					<div
 						class="relative z-10 flex items-center text-white text-sm font-bold tracking-widest uppercase mt-auto"
@@ -1095,7 +1047,7 @@
 					></div>
 
 					<div
-						class="relative z-10 w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center mb-6 text-white shrink-0"
+						class="relative z-10 w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-6 text-white shrink-0"
 					>
 						<svg
 							class="w-5 h-5"
@@ -1113,13 +1065,13 @@
 					<h3
 						class="relative z-10 text-2xl font-bold text-white mb-3"
 					>
-						Schedule Discovery
+						Book a 30-min Call
 					</h3>
 					<p
-						class="relative z-10 text-gray-400 text-sm leading-relaxed mb-8 grow"
+						class="relative z-10 text-neutral-400 text-sm leading-relaxed mb-8 grow"
 					>
-						Bypass the brief and book a direct 30-minute strategic
-						alignment call to discuss your ecosystem architecture.
+						Hiring for a product or design-systems role? Pick a
+						time that works and let’s talk.
 					</p>
 					<div
 						class="relative z-10 flex items-center text-white text-sm font-bold tracking-widest uppercase mt-auto"

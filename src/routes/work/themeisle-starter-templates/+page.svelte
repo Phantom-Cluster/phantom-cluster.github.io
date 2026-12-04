@@ -6,6 +6,7 @@
 	import { navTheme } from '$lib/stores/navTheme';
 	import LightboxModal from '$lib/components/LightboxModal.svelte';
 	import ExploreProjectComponent from '$lib/components/ExploreProjectComponent.svelte';
+	import CaseStudyTldr from '$lib/components/case-study/CaseStudyTldr.svelte';
 
 	let { data }: { data: PageData } = $props();
 	let project = $derived(data.project);
@@ -153,7 +154,6 @@
 </script>
 
 <svelte:head>
-	<title>Neve Starter Templates | Hitanshu Sahu</title>
 </svelte:head>
 
 <LightboxModal bind:modalImg />
@@ -168,15 +168,15 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Client Work — WordPress Starter Templates</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Client Work — WordPress Starter Templates</span>
 					</div>
 				</div>
-				<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Jul 2018 — May 2021</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Jul 2018 — May 2021</span>
 			</div>
 
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
-					<p class="ts-hero-eyebrow text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Themeisle · Neve Theme</p>
+					<p class="ts-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Themeisle · Neve Theme</p>
 					<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block">Neve&nbsp;Theme</span></span>
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block text-neutral-300">Starter</span></span>
@@ -184,30 +184,30 @@
 					</h1>
 					<div class="ts-hero-chips flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
 				</div>
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ts-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div class="ts-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">WordPress / Neve Theme</span>
 					</div>
 					<div class="ts-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Templates</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Templates</span>
 						<span class="text-sm font-semibold text-neutral-800">50+ Across 20+ Niches</span>
 					</div>
 					<div class="ts-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Performance</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Performance</span>
 						<span class="text-sm font-semibold text-neutral-800">PageSpeed 100% · 0.6s · 28KB</span>
 					</div>
 					<div class="ts-hero-meta-item pt-5 border-t border-neutral-100">
 						<div class="flex items-center gap-2" style="color: #4EA361;">
-							<span class="text-[9px] font-mono tracking-widest uppercase">Scroll to explore</span>
+							<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 							<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
 							</svg>
@@ -218,14 +218,14 @@
 
 			<div class="ts-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Neve Impact</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Neve Impact</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-portfolio-success tracking-tight">200K+</span>
 					</div>
-					<span class="text-[9px] text-neutral-400 font-mono block mt-1">active installations</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">active installations</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Scope</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Scope</span>
 					<div class="flex flex-col gap-0.5">
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">50+ Templates</span>
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">20+ Niches</span>
@@ -233,11 +233,11 @@
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Quality</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Quality</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">100</span>
 					</div>
-					<span class="text-[9px] text-neutral-400 font-mono block mt-1">PageSpeed · 0.6s · 28KB</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">PageSpeed · 0.6s · 28KB</span>
 				</div>
 			</div>
 
@@ -253,20 +253,41 @@
 		</div>
 	</section>
 
+	<CaseStudyTldr
+		problem="Non-developer Neve users were leaving the theme because they had to start from a blank page."
+		role="Starter Template Designer"
+		team="Me + 1 developer, the CTO and the product lead"
+		timeline="Jul 2018 – May 2021"
+		actions={[
+			'Researched 20+ industry niches to learn what each audience expects from a site.',
+			'Designed 50+ responsive starter templates for Gutenberg and Elementor.',
+			'Presented each design to the CTO and product lead, then improved it from their feedback.',
+			'Tested every template against Lighthouse before delivery.'
+		]}
+		decision="Performance was a hard limit, not a nice-to-have. Every template had to stay fast (PageSpeed 100, about 0.6s load), even when that meant cutting heavy visual effects."
+		results={[
+			{ value: '50+', label: 'Templates shipped' },
+			{ value: '20+', label: 'Industry niches covered' },
+			{ value: '100', label: 'PageSpeed score' },
+			{ value: '200K+', label: 'Neve active installs in that period' }
+		]}
+		attribution="I designed the templates; the developer built them, and the CTO and product lead reviewed each one. The install growth came from the whole Neve team."
+	/>
+
 	<!-- ── DARK: FIGMA CANVAS + BENTO ───────────────────────────────────────── -->
 	<div bind:this={bentoTriggerEl} data-theme="dark" class="cv-section">
 
 		<section class="bg-black px-6 pt-24 pb-12">
 			<div class="max-w-7xl mx-auto cs-fade-up">
 				<div class="mb-8">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">The Starting Point</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">The Starting Point</span>
 					<h2 class="text-3xl font-black tracking-tight text-white mt-3 leading-[1.05]">Every template<br/>starts here.</h2>
 				</div>
 				<div class="rounded-3xl overflow-hidden border border-white/5">
 					<button type="button" class="img-trigger w-full" onclick={() => openModal(T + 'Figma%20preview%20-%20drafts.webp', 'Figma — All Template Drafts')} aria-label="View Figma drafts overview">
 						<img src={T + 'Figma%20preview%20-%20drafts.webp'} alt="Figma workspace showing all starter template drafts" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<p class="text-xs text-neutral-600 font-mono mt-4 pl-1">50+ templates in one Figma file — each niche designed independently, not copied and recolored.</p>
@@ -280,7 +301,7 @@
 					<div class="lg:col-span-8 sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 lg:p-14 border border-white/5 flex flex-col justify-between">
-							<p class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · WordPress · Gutenberg · Elementor · Brizy</p>
+							<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · WordPress · Gutenberg · Elementor · Brizy</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								Designed 50+ starter templates that lowered Neve's activation barrier — contributing to <span style="color: #4EA361;">200,000+ active installations</span>.
 							</h2>
@@ -290,16 +311,16 @@
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5 flex flex-col justify-between">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Client</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Client</span>
 								<span class="text-4xl font-black tracking-tighter text-white">Themeisle</span>
 							</div>
 							<div class="space-y-3">
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Product</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Product</span>
 									<span class="text-sm font-semibold text-neutral-300">Neve WordPress Theme</span>
 								</div>
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Duration</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Duration</span>
 									<span class="text-sm font-semibold text-neutral-300">Jul 2018 — May 2021</span>
 								</div>
 							</div>
@@ -311,7 +332,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Templates Delivered</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Templates Delivered</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white stat-glow-white">50+</span>
 							</div>
@@ -321,7 +342,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin-green"></div>
 						<div class="sp-inner bg-[#061a0f] rounded-4xl p-10 border border-portfolio-success/25">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Google PageSpeed</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Google PageSpeed</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-portfolio-success stat-glow-green">100</span>
 								<span class="text-xl font-black text-portfolio-success">%</span>
@@ -332,7 +353,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Neve Installs</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Neve Installs</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white" style="text-shadow: 0 0 24px rgba(78,163,97,0.9), 0 0 60px rgba(78,163,97,0.45);">200K+</span>
 							</div>
@@ -353,9 +374,9 @@
 
 				<div class="cs-fade-up mb-14">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">One template.<br/>Multiple views.</h2>
@@ -370,14 +391,14 @@
 							<button
 								type="button"
 								onclick={() => selectMuseumView(i)}
-								class="text-[9px] font-mono tracking-widest uppercase px-4 py-2 rounded-full border transition-all duration-200 {museumView === i ? 'border-neutral-900 bg-neutral-900 text-white' : 'border-neutral-400 text-neutral-600 hover:border-neutral-800 hover:text-neutral-900 hover:bg-neutral-50'}"
+								class="text-label font-mono tracking-widest uppercase px-4 py-2 rounded-full border transition-all duration-200 {museumView === i ? 'border-neutral-900 bg-neutral-900 text-white' : 'border-neutral-400 text-neutral-600 hover:border-neutral-800 hover:text-neutral-900 hover:bg-neutral-50'}"
 							>
 								{view.label}
 							</button>
 						{/each}
-						<span class="text-[9px] font-mono text-neutral-500 ml-2 tabular-nums">{museumView + 1} / {museumViews.length}</span>
+						<span class="text-label font-mono text-neutral-500 ml-2 tabular-nums">{museumView + 1} / {museumViews.length}</span>
 						{#if museumPlaying}
-							<span class="text-[8px] font-mono text-neutral-300 tracking-widest uppercase ml-1">auto</span>
+							<span class="text-label font-mono text-neutral-300 tracking-widest uppercase ml-1">auto</span>
 						{/if}
 					</div>
 					<!-- Carousel — all slides always in DOM, cross-fade on active -->
@@ -387,7 +408,7 @@
 								<button type="button" class="img-trigger w-full h-full" onclick={() => openModal(view.src, 'Museum — ' + view.label)} aria-label={'Museum ' + view.label}>
 									<img src={view.src} alt={'Museum template — ' + view.label} class="w-full h-full object-cover object-top block" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
 									<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-									<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+									<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 								</button>
 							</div>
 						{/each}
@@ -405,9 +426,9 @@
 
 				<div class="cs-fade-up mb-14">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">02</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">02</span>
 						<div class="h-px flex-1 bg-white/5"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Scope</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Scope</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-white leading-[0.95]">50+ niches.<br/>One theme.</h2>
@@ -437,9 +458,9 @@
 
 				<div class="cs-fade-up mb-14">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Detail</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Detail</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The depth behind<br/>the thumbnail.</h2>
@@ -449,7 +470,7 @@
 
 				<!-- Wine: design + figma -->
 				<div class="mb-12 cs-fade-up">
-					<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">Wine & Hospitality — Design + Figma Process</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">Wine & Hospitality — Design + Figma Process</p>
 					<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 						{#each [
 							{ src: T + 'Wine.webp', alt: 'Wine template — final design' },
@@ -459,7 +480,7 @@
 								<button type="button" class="img-trigger w-full" onclick={() => openModal(img.src, img.alt)} aria-label={img.alt}>
 									<img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="w-full block object-cover object-top" style="max-height: 520px;" />
 									<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-									<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+									<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 								</button>
 							</div>
 						{/each}
@@ -468,7 +489,7 @@
 
 				<!-- Conference trio -->
 				<div class="mb-12 cs-fade-up">
-					<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">Conference — Three Layout Views</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">Conference — Three Layout Views</p>
 					<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
 						{#each [
 							{ src: T + 'Conference.webp', alt: 'Conference template' },
@@ -479,7 +500,7 @@
 								<button type="button" class="img-trigger w-full" onclick={() => openModal(img.src, img.alt)} aria-label={img.alt}>
 									<img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="w-full block object-cover object-top" style="max-height: 400px;" />
 									<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-									<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+									<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 								</button>
 							</div>
 						{/each}
@@ -490,7 +511,7 @@
 				<div class="mb-12 cs-fade-up">
 					<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
 						<div>
-							<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">IT Firm — Two Views</p>
+							<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">IT Firm — Two Views</p>
 							<div class="grid grid-cols-2 gap-3">
 								{#each [
 									{ src: T + 'IT%20firm.webp', alt: 'IT Firm template' },
@@ -500,14 +521,14 @@
 										<button type="button" class="img-trigger w-full" onclick={() => openModal(img.src, img.alt)} aria-label={img.alt}>
 											<img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="w-full block object-cover object-top" style="max-height: 320px;" />
 											<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View</span></div>
+											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View</span></div>
 										</button>
 									</div>
 								{/each}
 							</div>
 						</div>
 						<div>
-							<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">Insurance — Main + Closeup</p>
+							<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">Insurance — Main + Closeup</p>
 							<div class="grid grid-cols-2 gap-3">
 								{#each [
 									{ src: T + 'Neve%20Insurance.webp', alt: 'Insurance template' },
@@ -517,7 +538,7 @@
 										<button type="button" class="img-trigger w-full" onclick={() => openModal(img.src, img.alt)} aria-label={img.alt}>
 											<img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="w-full block object-cover object-top" style="max-height: 320px;" />
 											<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View</span></div>
+											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View</span></div>
 										</button>
 									</div>
 								{/each}
@@ -530,7 +551,7 @@
 				<div class="mb-14 cs-fade-up">
 					<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
 						<div>
-							<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">Resume — Two Pages</p>
+							<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">Resume — Two Pages</p>
 							<div class="grid grid-cols-2 gap-3">
 								{#each [
 									{ src: T + 'Resume%20.webp', alt: 'Resume template — page 1' },
@@ -540,14 +561,14 @@
 										<button type="button" class="img-trigger w-full" onclick={() => openModal(img.src, img.alt)} aria-label={img.alt}>
 											<img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="w-full block object-cover object-top" style="max-height: 320px;" />
 											<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View</span></div>
+											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View</span></div>
 										</button>
 									</div>
 								{/each}
 							</div>
 						</div>
 						<div>
-							<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">Cycle Racing — Overview + Pricing</p>
+							<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">Cycle Racing — Overview + Pricing</p>
 							<div class="grid grid-cols-2 gap-3">
 								{#each [
 									{ src: T + 'Neve%20Cycle%20racing.webp', alt: 'Cycle Racing template' },
@@ -557,7 +578,7 @@
 										<button type="button" class="img-trigger w-full" onclick={() => openModal(img.src, img.alt)} aria-label={img.alt}>
 											<img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="w-full block object-cover object-top" style="max-height: 320px;" />
 											<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View</span></div>
+											<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View</span></div>
 										</button>
 									</div>
 								{/each}
@@ -568,12 +589,12 @@
 
 				<!-- Neve Main Product site standalone -->
 				<div class="cs-fade-up">
-					<p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mb-4">The Theme Behind the Templates</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">The Theme Behind the Templates</p>
 					<div class="rounded-3xl overflow-hidden bg-neutral-100">
 						<button type="button" class="img-trigger w-full" onclick={() => openModal(T + 'Neve%20Main%20Product%20site.webp', 'Neve — Main Product Site')} aria-label="View Neve main product site">
 							<img src={T + 'Neve%20Main%20Product%20site.webp'} alt="Neve theme — main product site" loading="lazy" decoding="async" class="w-full block" />
 							<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-							<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+							<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 						</button>
 					</div>
 					<p class="text-xs text-neutral-400 font-mono mt-3 pl-1">Neve — the WordPress theme the starter templates were built for. 200K+ active installations.</p>
@@ -591,9 +612,9 @@
 				<!-- 01 Problem -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Problem</h2>
@@ -607,7 +628,7 @@
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>
-								<span class="text-[9px] font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
+								<span class="text-label font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
 								<span class="text-xs text-neutral-400 mt-1 block">{s.sub}</span>
 							</div>
 						{/each}
@@ -617,9 +638,9 @@
 				<!-- 02 Process -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">Process<br/>&amp;&nbsp;Approach</h2>
@@ -632,7 +653,7 @@
 							{ n: '03', title: 'Build & Validate', desc: 'Exported to Neve, tested across Gutenberg, Elementor, and Brizy. Validated against Lighthouse 90+ threshold before every delivery.' },
 						] as s}
 							<div class="border border-neutral-100 rounded-2xl p-5 flex gap-5 hover:border-neutral-300 transition-colors">
-								<span class="text-[11px] font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 mb-2">{s.title}</p>
 									<p class="text-sm text-neutral-500 leading-relaxed">{s.desc}</p>
@@ -645,9 +666,9 @@
 				<!-- 03 Design -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Design</h2>
@@ -655,9 +676,9 @@
 					</div>
 					<div class="border border-neutral-200 rounded-2xl overflow-hidden">
 						<div class="grid grid-cols-[1fr_160px_200px] border-b border-neutral-200 bg-neutral-50 px-6 py-3">
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
-							<span class="text-[9px] font-mono tracking-widest text-[#C40E0B] uppercase">Before</span>
-							<span class="text-[9px] font-mono tracking-widest uppercase" style="color: #4EA361;">After</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
+							<span class="text-label font-mono tracking-widest text-[#C40E0B] uppercase">Before</span>
+							<span class="text-label font-mono tracking-widest uppercase" style="color: #4EA361;">After</span>
 						</div>
 						{#each [
 							{ decision: 'Starter templates', before: '~35 generic', after: '50+ niche-specific' },
@@ -680,9 +701,9 @@
 					<div class="bg-neutral-950 rounded-3xl overflow-hidden">
 						<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 							<div class="flex items-center gap-3 mb-8">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
 								<div class="h-px flex-1 bg-white/5"></div>
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 							</div>
 							<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-tight">
 								Where it <span class="text-shimmer-white">Led.</span>
@@ -692,21 +713,21 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-3 mb-5">
 									<img src="/images/themeisle-icon.webp" alt="Themeisle" class="w-5 h-5 rounded object-contain shrink-0" loading="lazy" decoding="async" />
-									<span class="text-[8px] font-mono tracking-[0.3em] text-[#4EA361]/70 uppercase">The Impact</span>
+									<span class="text-label font-mono tracking-[0.3em] text-[#4EA361]/70 uppercase">The Impact</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">200,000 installations. Templates were the reason people chose Neve.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">Neve crossed 200,000 active installs during the period the template library was live. Templates became the primary activation trigger — the reason a non-developer chose Neve over Astra or OceanWP was that the library covered their specific industry niche. A blank-canvas theme became a same-day launch platform.</p>
 								<div class="mt-5 pt-5 border-t border-white/5 flex items-center gap-3">
-									<span class="text-[10px] font-mono tracking-widest text-neutral-600 uppercase">Library today</span>
-									<span class="text-[10px] font-mono tracking-widest text-neutral-500">—</span>
+									<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Library today</span>
+									<span class="text-label font-mono tracking-widest text-neutral-500">—</span>
 									<span class="text-sm font-black" style="color: #4EA361;">110+ templates</span>
-									<span class="text-[10px] font-mono text-neutral-600">on the live site · built on the foundation shipped here</span>
+									<span class="text-label font-mono text-neutral-600">on the live site · built on the foundation shipped here</span>
 								</div>
 							</div>
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
+									<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">Designing at scale is a system problem, not a style problem.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">The challenge wasn't designing one great template — it was building a process for producing 50+ consistently great templates across industries you've never designed for before. Niche research as a design input. Performance as a non-negotiable constraint. Every template tested before it shipped.</p>
@@ -718,7 +739,7 @@
 				<!-- Feature grid -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
 					</div>
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

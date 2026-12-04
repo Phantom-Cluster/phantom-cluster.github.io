@@ -19,11 +19,11 @@
 
 	const cardMeta = [
 		{
-			hookStat: "−68%",
+			hookStat: "−40%",
 			hookLabel: "Task Steps Reduced",
 			fallbackHex: "#e0533c",
 			fallbackRgb: "224,83,60",
-			pills: ["White-label ready", "4→2 click flow", "Zero onboarding"],
+			pills: ["White-label ready", "5→3 click flow", "Zero onboarding"],
 			year: "2024",
 			role: "UI/UX Designer",
 			// Actual project screenshot — replaces generic Unsplash placeholder
@@ -44,7 +44,7 @@
 			hookLabel: "Sites Shipped",
 			fallbackHex: "#3b82f6",
 			fallbackRgb: "59,130,246",
-			pills: ["300K+ user reach", "Dual block system", "4-day delivery"],
+			pills: ["200K+ active installs", "Dual block system", "4-day delivery"],
 			year: "2023",
 			role: "WordPress Specialist",
 			image: null,
@@ -355,7 +355,7 @@
 				innerClass="px-6 py-2"
 			>
 				<span
-					class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase"
+					class="text-label font-mono tracking-widest text-neutral-500 uppercase"
 					>Proof of Execution</span
 				>
 			</Chip>
@@ -446,7 +446,7 @@
 										style="background: {a.hex};"
 									></span>
 									<span
-										class="text-[9px] font-mono tracking-[0.3em] text-neutral-500 uppercase"
+										class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase"
 									>
 										{m.role} · {m.year}
 									</span>
@@ -467,7 +467,7 @@
 										>{m.hookStat}</span
 									>
 									<span
-										class="text-[10px] font-mono tracking-widest text-neutral-400 uppercase"
+										class="text-label font-mono tracking-widest text-neutral-400 uppercase"
 										>{m.hookLabel}</span
 									>
 								</div>
@@ -484,7 +484,7 @@
 								<div class="flex flex-wrap gap-2 mb-6 sm:mb-8">
 									{#each m.pills as pill}
 										<span
-											class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[10px] font-mono border"
+											class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-label font-mono border"
 											style="
 												color: rgba({a.rgb},0.85);
 												border-color: rgba({a.rgb},0.2);
@@ -559,7 +559,7 @@
 									{m.hookStat}
 								</p>
 								<p
-									class="text-[9px] font-mono tracking-[0.28em] uppercase mt-2"
+									class="text-label font-mono tracking-[0.28em] uppercase mt-2"
 									style="color: rgba(255,255,255,0.65);"
 								>
 									{m.hookLabel}

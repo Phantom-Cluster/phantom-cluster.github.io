@@ -121,42 +121,42 @@
 	<div class="max-w-7xl mx-auto px-4 md:px-6">
 
 		<!-- ── Row 1: Title LEFT / Feature Chips RIGHT ─────────────── -->
-		<p class="sc-eyebrow text-[10px] font-mono tracking-[0.35em] text-neutral-400 uppercase mb-4">Image Optimization</p>
+		<p class="sc-eyebrow text-label font-mono tracking-[0.35em] text-neutral-400 uppercase mb-4">Image Optimization</p>
 		<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 mb-12">
-			<h2 class="text-[clamp(2.4rem,6vw,4.5rem)] font-black tracking-tight text-gray-900 leading-[1.10]">
+			<h2 class="text-[clamp(2.4rem,6vw,4.5rem)] font-black tracking-tight text-neutral-900 leading-[1.10]">
 				<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="sc-line-inner block">Smarter.</span></span>
 				<span class="block overflow-hidden pb-[0.08em]"><span class="sc-line-inner block text-neutral-300">Every time.</span></span>
 			</h2>
 			<div class="sc-chips flex flex-row sm:flex-col items-center sm:items-end gap-2 shrink-0 flex-wrap">
 				<div class="relative">
-					<span class="px-3 py-1.5 bg-gray-100 text-gray-500 text-[10px] font-mono uppercase tracking-widest rounded-full block">Ultra · 5×</span>
-					<span class="absolute -top-2 -right-1 bg-neutral-900 text-white text-[8px] font-bold px-1.5 py-0.5 rounded-full leading-none">NEW</span>
+					<span class="px-3 py-1.5 bg-neutral-100 text-neutral-500 text-label font-mono uppercase tracking-widest rounded-full block">Ultra · 5×</span>
+					<span class="absolute -top-2 -right-1 bg-neutral-900 text-white text-label font-bold px-1.5 py-0.5 rounded-full leading-none">NEW</span>
 				</div>
-				<span class="px-3 py-1.5 bg-gray-100 text-gray-500 text-[10px] font-mono uppercase tracking-widest rounded-full">Lossy</span>
-				<span class="px-3 py-1.5 bg-gray-100 text-gray-500 text-[10px] font-mono uppercase tracking-widest rounded-full">Lossless</span>
+				<span class="px-3 py-1.5 bg-neutral-100 text-neutral-500 text-label font-mono uppercase tracking-widest rounded-full">Lossy</span>
+				<span class="px-3 py-1.5 bg-neutral-100 text-neutral-500 text-label font-mono uppercase tracking-widest rounded-full">Lossless</span>
 			</div>
 		</div>
 
 		<!-- ── Row 2: Data Ledger ──────────────────────────────────── -->
-		<div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1.6fr] border-t border-b border-gray-200 mb-0">
+		<div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1.6fr] border-t border-b border-neutral-200 mb-0">
 
 			<!-- Col 1 — Ultra vs Lossy with text-glow -->
-			<div class="sc-ledger-col py-10 pr-10 md:border-r border-gray-200 border-b md:border-b-0 flex flex-col justify-between">
-				<span class="text-[10px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-4">Ultra vs Lossy</span>
+			<div class="sc-ledger-col py-10 pr-10 md:border-r border-neutral-200 border-b md:border-b-0 flex flex-col justify-between">
+				<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-4">Ultra vs Lossy</span>
 				<div>
 					<div class="flex items-baseline gap-1 leading-none mb-2">
 						<span class="text-[clamp(2.8rem,7vw,5rem)] font-black text-neutral-900 tracking-tighter leading-none">5×</span>
-						<span class="text-base font-semibold text-gray-500 leading-none pb-1 ml-1">better</span>
+						<span class="text-base font-semibold text-neutral-500 leading-none pb-1 ml-1">better</span>
 					</div>
-					<p class="text-sm text-gray-600 leading-relaxed max-w-[20ch]">
+					<p class="text-sm text-neutral-600 leading-relaxed max-w-[20ch]">
 						Pro-exclusive Ultra tier. Lossy and Lossless stay free — always.
 					</p>
 				</div>
 			</div>
 
 			<!-- Col 2 — Auto-rescan with counter-clockwise spin icon -->
-			<div class="sc-ledger-col py-10 md:px-10 md:border-r border-gray-200 border-b md:border-b-0 flex flex-col justify-between">
-				<span class="text-[10px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-4">Re-Scan Logic</span>
+			<div class="sc-ledger-col py-10 md:px-10 md:border-r border-neutral-200 border-b md:border-b-0 flex flex-col justify-between">
+				<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-4">Re-Scan Logic</span>
 				<div class="flex flex-col gap-4">
 					<svg
 						class="icon-spin w-7 h-7 text-[#6B7280]"
@@ -166,10 +166,10 @@
 							d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
 					</svg>
 					<div>
-						<p class="text-base font-semibold text-gray-700 leading-snug mb-2 max-w-[22ch]">
+						<p class="text-base font-semibold text-neutral-700 leading-snug mb-2 max-w-[22ch]">
 							Already-optimized images get a second look on every update.
 						</p>
-						<p class="text-sm text-gray-600 leading-relaxed max-w-[22ch]">
+						<p class="text-sm text-neutral-600 leading-relaxed max-w-[22ch]">
 							If a better algorithm exists, Smush finds it automatically.
 						</p>
 					</div>
@@ -178,10 +178,10 @@
 
 			<!-- Col 3 — Ultra story -->
 			<div class="sc-ledger-col py-10 md:pl-10 flex flex-col justify-center">
-				<p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-5">
+				<p class="text-lg md:text-xl text-neutral-600 leading-relaxed mb-5">
 					Ultra delivers 5× the file reduction of Lossy — for sites where every kilobyte matters. Lossy and Lossless remain free because not every site needs the maximum.
 				</p>
-				<p class="text-base text-gray-600 leading-relaxed">
+				<p class="text-base text-neutral-600 leading-relaxed">
 					The library rescans on every plugin update. Better algorithms get applied retroactively — without any user action required.
 				</p>
 			</div>
@@ -195,15 +195,15 @@
 
 		<!-- Section label -->
 		<div class="flex items-center gap-4 mb-10">
-			<span class="text-[10px] font-mono tracking-[0.18em] text-gray-400 uppercase">Before → After · SUI 3</span>
-			<div class="flex-1 h-px bg-gray-200"></div>
+			<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase">Before → After · SUI 3</span>
+			<div class="flex-1 h-px bg-neutral-200"></div>
 		</div>
 
 		<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
 			<!-- Left — Original Smush flow -->
 			<div>
-				<p class="text-xs font-mono tracking-widest text-gray-500 mb-4">01 // Smush · Original Userflow</p>
+				<p class="text-xs font-mono tracking-widest text-neutral-500 mb-4">01 // Smush · Original Userflow</p>
 				<div class="sc-video-wrap bg-transparent rounded-3xl border border-neutral-300/70
 				            shadow-[0_12px_48px_rgba(0,0,0,0.11),0_2px_8px_rgba(0,0,0,0.05)]
 				            p-2">
@@ -213,7 +213,7 @@
 						<div class="absolute top-4 left-5 z-40 flex items-center gap-3
 						            bg-black/50 backdrop-blur-md border border-white/10 rounded-full px-3 py-1.5">
 							<span class="w-1.5 h-1.5 rounded-full bg-neutral-400 shrink-0"></span>
-							<span class="text-[10px] font-mono tracking-widest text-white/70 uppercase">Before · Smush v2</span>
+							<span class="text-label font-mono tracking-widest text-white/70 uppercase">Before · Smush v2</span>
 						</div>
 
 						<!-- svelte-ignore a11y_media_has_caption -->
@@ -236,16 +236,16 @@
 						            opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0
 						            transition-all duration-500 ease-out">
 							<div class="flex items-center gap-3 w-full">
-								<span class="text-white/70 text-[10px] font-mono w-8 text-right">{formatTime(currentTime)}</span>
+								<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime)}</span>
 								<input type="range" aria-label="Seek" min="0" max={duration || 100} step="0.01" bind:value={currentTime}
 									class="flex-1 h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer" />
-								<span class="text-white/70 text-[10px] font-mono w-8">{formatTime(duration)}</span>
+								<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration)}</span>
 							</div>
 							<div class="flex items-center justify-between w-full">
 								<div class="flex items-center gap-5">
 									<button aria-label="Skip back 5 seconds" onclick={back} class="text-white/80 hover:text-white transition-colors flex items-center gap-1 group/btn">
 										<svg class="w-4 h-4 group-active/btn:-rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-										<span class="text-[10px] font-mono tracking-widest mt-1">-5s</span>
+										<span class="text-label font-mono tracking-widest mt-1">-5s</span>
 									</button>
 									<button aria-label={isPaused ? "Play" : "Pause"} onclick={toggle} class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 										{#if isPaused}
@@ -255,7 +255,7 @@
 										{/if}
 									</button>
 									<button aria-label="Skip forward 10 seconds" onclick={fwd} class="text-white/80 hover:text-white transition-colors flex items-center gap-1 group/btn">
-										<span class="text-[10px] font-mono tracking-widest mt-1">+10s</span>
+										<span class="text-label font-mono tracking-widest mt-1">+10s</span>
 										<svg class="w-4 h-4 group-active/btn:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 									</button>
 								</div>
@@ -271,7 +271,7 @@
 
 			<!-- Right — Smush SUI 3 redesign -->
 			<div>
-				<p class="text-xs font-mono tracking-widest text-gray-500 mb-4">02 // Smush · SUI&nbsp;3 Redesign</p>
+				<p class="text-xs font-mono tracking-widest text-neutral-500 mb-4">02 // Smush · SUI&nbsp;3 Redesign</p>
 				<div class="sc-video-wrap bg-transparent rounded-3xl border border-neutral-300/70
 				            shadow-[0_12px_48px_rgba(0,0,0,0.11),0_2px_8px_rgba(0,0,0,0.05)]
 				            p-2">
@@ -281,7 +281,7 @@
 						<div class="absolute top-4 left-5 z-40 flex items-center gap-3
 						            bg-black/50 backdrop-blur-md border border-white/10 rounded-full px-3 py-1.5">
 							<span class="w-1.5 h-1.5 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></span>
-							<span class="text-[10px] font-mono tracking-widest text-white/70 uppercase">After · Smush SUI 3</span>
+							<span class="text-label font-mono tracking-widest text-white/70 uppercase">After · Smush SUI 3</span>
 						</div>
 
 						<!-- svelte-ignore a11y_media_has_caption -->
@@ -304,16 +304,16 @@
 						            opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0
 						            transition-all duration-500 ease-out">
 							<div class="flex items-center gap-3 w-full">
-								<span class="text-white/70 text-[10px] font-mono w-8 text-right">{formatTime(currentTime2)}</span>
+								<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime2)}</span>
 								<input type="range" aria-label="Seek" min="0" max={duration2 || 100} step="0.01" bind:value={currentTime2}
 									class="flex-1 h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer" />
-								<span class="text-white/70 text-[10px] font-mono w-8">{formatTime(duration2)}</span>
+								<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration2)}</span>
 							</div>
 							<div class="flex items-center justify-between w-full">
 								<div class="flex items-center gap-5">
 									<button aria-label="Skip back 5 seconds" onclick={back2} class="text-white/80 hover:text-white transition-colors flex items-center gap-1 group/btn">
 										<svg class="w-4 h-4 group-active/btn:-rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-										<span class="text-[10px] font-mono tracking-widest mt-1">-5s</span>
+										<span class="text-label font-mono tracking-widest mt-1">-5s</span>
 									</button>
 									<button aria-label={isPaused2 ? "Play" : "Pause"} onclick={toggle2} class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 										{#if isPaused2}
@@ -323,7 +323,7 @@
 										{/if}
 									</button>
 									<button aria-label="Skip forward 10 seconds" onclick={fwd2} class="text-white/80 hover:text-white transition-colors flex items-center gap-1 group/btn">
-										<span class="text-[10px] font-mono tracking-widest mt-1">+10s</span>
+										<span class="text-label font-mono tracking-widest mt-1">+10s</span>
 										<svg class="w-4 h-4 group-active/btn:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 									</button>
 								</div>
@@ -344,8 +344,8 @@
 	<div class="max-w-7xl mx-auto px-4 md:px-6 mt-12">
 
 		<div class="flex items-center gap-4 mb-10">
-			<span class="text-[10px] font-mono tracking-[0.18em] text-gray-400 uppercase">Figma Prototype · Smush v3</span>
-			<div class="flex-1 h-px bg-gray-200"></div>
+			<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase">Figma Prototype · Smush v3</span>
+			<div class="flex-1 h-px bg-neutral-200"></div>
 		</div>
 
 		<div class="bg-transparent rounded-3xl border border-neutral-300/70
@@ -357,7 +357,7 @@
 				<div class="absolute top-5 left-6 z-40 flex items-center gap-3
 				            bg-black/50 backdrop-blur-md border border-white/10 rounded-full px-4 py-2">
 					<span class="w-1.5 h-1.5 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></span>
-					<span class="text-[10px] font-mono tracking-widest text-white/70 uppercase">Smush · Prototype Validation</span>
+					<span class="text-label font-mono tracking-widest text-white/70 uppercase">Smush · Prototype Validation</span>
 				</div>
 
 				<!-- svelte-ignore a11y_media_has_caption -->
@@ -380,16 +380,16 @@
 				            opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0
 				            transition-all duration-500 ease-out">
 					<div class="flex items-center gap-4 w-full">
-						<span class="text-white/70 text-[10px] font-mono w-8 text-right">{formatTime(currentTime3)}</span>
+						<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime3)}</span>
 						<input type="range" aria-label="Seek" min="0" max={duration3 || 100} step="0.01" bind:value={currentTime3}
 							class="flex-1 h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer transition-all" />
-						<span class="text-white/70 text-[10px] font-mono w-8">{formatTime(duration3)}</span>
+						<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration3)}</span>
 					</div>
 					<div class="flex items-center justify-between w-full">
 						<div class="flex items-center gap-6">
 							<button aria-label="Skip back 5 seconds" onclick={back3} class="text-white/80 hover:text-white transition-colors flex items-center gap-1 group/btn">
 								<svg class="w-5 h-5 group-active/btn:-rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-								<span class="text-[10px] font-mono tracking-widest mt-1">-5s</span>
+								<span class="text-label font-mono tracking-widest mt-1">-5s</span>
 							</button>
 							<button onclick={toggle3} class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 								{#if isPaused3}
@@ -399,7 +399,7 @@
 								{/if}
 							</button>
 							<button aria-label="Skip forward 10 seconds" onclick={fwd3} class="text-white/80 hover:text-white transition-colors flex items-center gap-1 group/btn">
-								<span class="text-[10px] font-mono tracking-widest mt-1">+10s</span>
+								<span class="text-label font-mono tracking-widest mt-1">+10s</span>
 								<svg class="w-5 h-5 group-active/btn:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 							</button>
 						</div>
@@ -421,15 +421,15 @@
 			<div class="bg-black px-8 md:px-12 py-10 border-b border-white/5">
 				<div class="grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10">
 					<div class="flex flex-col justify-between gap-6">
-						<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Core research finding · Smush</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Core research finding · Smush</span>
 						<p class="text-[clamp(1.3rem,3.2vw,2rem)] font-black text-white leading-snug">
 							Images were compressed.<br/>
 							Just not compressed <span class="shimmer-red">enough.</span>
 						</p>
 						<div class="flex flex-wrap gap-2">
-							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-[9px] font-mono text-neutral-400 uppercase tracking-widest">500+ reviews audited</span>
-							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-[9px] font-mono text-neutral-400 uppercase tracking-widest">6 support threads</span>
-							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-[9px] font-mono text-neutral-400 uppercase tracking-widest">Smush v3 audit</span>
+							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-label font-mono text-neutral-400 uppercase tracking-widest">500+ reviews audited</span>
+							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-label font-mono text-neutral-400 uppercase tracking-widest">6 support threads</span>
+							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-label font-mono text-neutral-400 uppercase tracking-widest">Smush v3 audit</span>
 						</div>
 					</div>
 					<blockquote class="bg-white/3 rounded-2xl px-6 py-6 flex flex-col justify-between gap-5">
@@ -437,14 +437,14 @@
 						<p class="text-sm text-neutral-300 italic leading-relaxed -mt-2">
 							It said everything was optimized. I tried rescan on a whim and it found 200+ images with another 38% to save. I had no idea.
 						</p>
-						<span class="text-[9px] font-mono text-neutral-500">Community thread · WordPress.org · Smush reviews</span>
+						<span class="text-label font-mono text-neutral-500">Community thread · WordPress.org · Smush reviews</span>
 					</blockquote>
 				</div>
 			</div>
 
 			<!-- Severity signal cards -->
 			<div class="bg-neutral-950 px-8 md:px-12 py-8 border-b border-white/5">
-				<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-5">Research signals · 500+ reviews · 6 support threads · v3 audit</span>
+				<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-5">Research signals · 500+ reviews · 6 support threads · v3 audit</span>
 				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
 					{#each [
 						{ severity: 'Critical', bg: 'bg-red-950/60 border-red-800/60',     pill: 'text-red-400 bg-red-950 border-red-800/70',         stat: '4–5%',   insight: 'avg file reduction with Lossy on large images — industry benchmark is 60–80%', tag: 'Compression ceiling' },
@@ -456,12 +456,12 @@
 					] as card}
 						<div class="rounded-2xl border {card.bg} px-5 py-5 flex flex-col gap-3">
 							<div class="flex items-center justify-between">
-								<span class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase">Finding</span>
-								<span class="px-2.5 py-0.5 rounded-full text-[8px] font-bold uppercase tracking-widest border {card.pill}">{card.severity}</span>
+								<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Finding</span>
+								<span class="px-2.5 py-0.5 rounded-full text-label font-bold uppercase tracking-widest border {card.pill}">{card.severity}</span>
 							</div>
 							<span class="text-2xl font-black text-white tracking-tight leading-none">{card.stat}</span>
 							<p class="text-xs text-neutral-400 leading-relaxed flex-1">{card.insight}</p>
-							<span class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase border-t border-white/5 pt-2.5 mt-auto">{card.tag}</span>
+							<span class="text-label font-mono tracking-widest text-neutral-500 uppercase border-t border-white/5 pt-2.5 mt-auto">{card.tag}</span>
 						</div>
 					{/each}
 				</div>
@@ -472,7 +472,7 @@
 				<div class="flex flex-col md:flex-row md:items-start gap-4 md:gap-6">
 					<div class="shrink-0 flex items-center gap-2 md:pt-0.5">
 						<div class="w-1.5 h-1.5 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></div>
-						<span class="text-[9px] font-bold font-mono tracking-[0.3em] text-portfolio-accent-vivid uppercase">Hypothesis</span>
+						<span class="text-label font-bold font-mono tracking-[0.3em] text-portfolio-accent-vivid uppercase">Hypothesis</span>
 					</div>
 					<div class="hidden md:block w-px h-10 bg-white/10 shrink-0"></div>
 					<p class="text-base font-semibold text-white leading-relaxed">
@@ -488,7 +488,7 @@
 			<div class="bg-white px-8 md:px-12 pt-10 pb-6 grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-10">
 
 				<div class="flex flex-col gap-5">
-					<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">What we changed</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What we changed</span>
 					<div class="space-y-5">
 						{#each [
 							{ n: '01', action: 'Ultra tier · New, Pro-exclusive',     detail: '5× better reduction than Lossy. Tested on 10–20 MB images across all color profiles and image types. Lossy and Lossless remain free.' },
@@ -497,7 +497,7 @@
 							{ n: '04', action: 'Email reports + background toggle',   detail: 'Compression digest sent to admin after each run. Toggle to control when background jobs run — set it and forget it.' },
 						] as step}
 							<div class="flex gap-4">
-								<span class="text-[#6B7280] text-[11px] font-black font-mono shrink-0 mt-0.5">{step.n}</span>
+								<span class="text-[#6B7280] text-label font-black font-mono shrink-0 mt-0.5">{step.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 leading-snug mb-1">{step.action}</p>
 									<p class="text-xs text-neutral-500 leading-relaxed">{step.detail}</p>
@@ -508,7 +508,7 @@
 				</div>
 
 				<div class="flex flex-col gap-5">
-					<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">Post-launch proof</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">Post-launch proof</span>
 					<div class="grid grid-cols-2 gap-3">
 						{#each [
 							{ stat: '5×',   label: 'Ultra vs Lossy',   sub: 'large image dataset' },
@@ -519,7 +519,7 @@
 							<div class="bg-neutral-950 rounded-xl px-4 py-4 border border-neutral-800">
 								<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">{m.stat}</span>
 								<span class="text-xs font-semibold text-white block mt-1">{m.label}</span>
-								<span class="text-[10px] text-neutral-500">{m.sub}</span>
+								<span class="text-label text-neutral-500">{m.sub}</span>
 							</div>
 						{/each}
 					</div>
@@ -535,7 +535,7 @@
 			<div class="bg-white px-8 md:px-12 pb-10 border-t border-neutral-100 pt-5">
 				<div class="flex items-start gap-3 bg-neutral-50 border border-neutral-200 rounded-xl px-5 py-4">
 					<div class="w-2 h-2 rounded-full bg-neutral-300 shrink-0 mt-0.5"></div>
-					<p class="text-[10px] text-neutral-500 leading-snug">Ultra tested on a large dataset of 10–20 MB images with full color profile variation across all supported image types.</p>
+					<p class="text-label text-neutral-500 leading-snug">Ultra tested on a large dataset of 10–20 MB images with full color profile variation across all supported image types.</p>
 				</div>
 			</div>
 

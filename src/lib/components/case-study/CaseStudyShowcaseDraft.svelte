@@ -112,45 +112,45 @@
 	<div class="max-w-7xl mx-auto px-4 md:px-6">
 
 		<!-- ── Row 1: Title LEFT / Chips RIGHT ───────────────────── -->
-		<p class="sc-eyebrow text-[10px] font-mono tracking-[0.35em] text-neutral-400 uppercase mb-4">Design System</p>
+		<p class="sc-eyebrow text-label font-mono tracking-[0.35em] text-neutral-400 uppercase mb-4">Design System</p>
 		<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 mb-12">
-			<h2 class="text-[clamp(2.8rem,7vw,5.5rem)] font-black tracking-tight text-gray-900 leading-[1.10]">
+			<h2 class="text-[clamp(2.8rem,7vw,5.5rem)] font-black tracking-tight text-neutral-900 leading-[1.10]">
 				<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="sc-line-inner block">Re&#8209;Engineering</span></span>
 				<span class="block overflow-hidden pb-[0.08em]"><span class="sc-line-inner block">the Core.</span></span>
 			</h2>
 			<div class="sc-chips flex flex-row sm:flex-col items-center sm:items-end gap-2 shrink-0 flex-wrap">
-				<span class="px-3 py-1.5 bg-gray-100 text-gray-500 text-[10px] font-mono uppercase tracking-widest rounded-full">Architecture</span>
-				<span class="px-3 py-1.5 bg-gray-100 text-gray-500 text-[10px] font-mono uppercase tracking-widest rounded-full">Figma Variables</span>
-				<span class="px-3 py-1.5 bg-gray-100 text-gray-500 text-[10px] font-mono uppercase tracking-widest rounded-full">SUI 3 Atomic</span>
+				<span class="px-3 py-1.5 bg-neutral-100 text-neutral-500 text-label font-mono uppercase tracking-widest rounded-full">Architecture</span>
+				<span class="px-3 py-1.5 bg-neutral-100 text-neutral-500 text-label font-mono uppercase tracking-widest rounded-full">Figma Variables</span>
+				<span class="px-3 py-1.5 bg-neutral-100 text-neutral-500 text-label font-mono uppercase tracking-widest rounded-full">SUI 3 Atomic</span>
 			</div>
 		</div>
 
 		<!-- ── Row 2: Data Ledger ─────────────────────────────────── -->
-		<div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1.6fr] border-t border-b border-gray-200 mb-0">
+		<div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1.6fr] border-t border-b border-neutral-200 mb-0">
 
 			<!-- Col 1 — Components Audited -->
-			<div class="sc-ledger-col py-10 pr-10 md:border-r border-gray-200 border-b md:border-b-0 flex flex-col justify-between">
-				<span class="text-[10px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-4">Components Audited</span>
+			<div class="sc-ledger-col py-10 pr-10 md:border-r border-neutral-200 border-b md:border-b-0 flex flex-col justify-between">
+				<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-4">Components Audited</span>
 				<div>
 					<div class="flex items-baseline leading-none mb-3">
 						<span class="shimmer-num text-[clamp(4rem,10vw,6.5rem)] font-black tracking-tighter leading-none">200</span>
 						<span class="text-[clamp(2.5rem,6vw,4rem)] font-black text-neutral-400 tracking-tighter leading-none">+</span>
 					</div>
-					<p class="text-sm text-gray-600 leading-relaxed max-w-[18ch]">
+					<p class="text-sm text-neutral-600 leading-relaxed max-w-[18ch]">
 						Existing UI patterns mapped before a single new component was built.
 					</p>
 				</div>
 			</div>
 
 			<!-- Col 2 — Design Tokens -->
-			<div class="sc-ledger-col py-10 md:px-10 md:border-r border-gray-200 border-b md:border-b-0 flex flex-col justify-between">
-				<span class="text-[10px] font-mono tracking-[0.18em] text-gray-500 uppercase block mb-4">Design Tokens</span>
+			<div class="sc-ledger-col py-10 md:px-10 md:border-r border-neutral-200 border-b md:border-b-0 flex flex-col justify-between">
+				<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-4">Design Tokens</span>
 				<div>
 					<div class="flex items-baseline leading-none mb-3">
 						<span class="text-[clamp(4rem,10vw,6.5rem)] font-black text-neutral-900 tracking-tighter leading-none">80</span>
-						<span class="text-[clamp(2.5rem,6vw,4rem)] font-black text-gray-900 tracking-tighter leading-none">+</span>
+						<span class="text-[clamp(2.5rem,6vw,4rem)] font-black text-neutral-900 tracking-tighter leading-none">+</span>
 					</div>
-					<p class="text-sm text-gray-600 leading-relaxed max-w-[18ch]">
+					<p class="text-sm text-neutral-600 leading-relaxed max-w-[18ch]">
 						Figma Variables covering colour, spacing, radius, and type across all plugins.
 					</p>
 				</div>
@@ -158,11 +158,11 @@
 
 			<!-- Col 3 — Body copy -->
 			<div class="sc-ledger-col py-10 md:pl-10 flex flex-col justify-center">
-				<p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-5">
+				<p class="text-lg md:text-xl text-neutral-600 leading-relaxed mb-5">
 					The technical debt was manifesting as high cognitive load — users couldn't find what mattered. We stripped the UI to its atomic elements to build a system that scales across all Smush and Hummingbird deployments.
 				</p>
-				<p class="text-base text-gray-600 leading-relaxed">
-					Before redesigning any screen, we mapped every component into a unified token system: <span class="text-gray-600 font-medium">SUI 3 Atomic Design</span>. Only then did we refactor the flows.
+				<p class="text-base text-neutral-600 leading-relaxed">
+					Before redesigning any screen, we mapped every component into a unified token system: <span class="text-neutral-600 font-medium">SUI 3 Atomic Design</span>. Only then did we refactor the flows.
 				</p>
 			</div>
 
@@ -181,7 +181,7 @@
 				<div class="absolute top-5 left-6 z-40 flex items-center gap-3
 				            bg-portfolio-surface border border-portfolio-border rounded-full px-4 py-2">
 					<span class="w-1.5 h-1.5 rounded-full bg-portfolio-success animate-pulse shrink-0"></span>
-					<span class="text-[10px] font-mono tracking-widest text-[#9CA3AF] uppercase">SUI&nbsp;3 · Background Rules</span>
+					<span class="text-label font-mono tracking-widest text-[#9CA3AF] uppercase">SUI&nbsp;3 · Background Rules</span>
 				</div>
 
 				<!-- svelte-ignore a11y_media_has_caption -->
@@ -204,17 +204,17 @@
 				            bg-portfolio-surface border border-portfolio-border shadow-[0_16px_32px_rgba(0,0,0,0.5)]
 				            opacity-0 translate-y-3 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-[transform,opacity] duration-300 ease-out transform-gpu will-change-[transform,opacity]">
 					<div class="flex items-center gap-4 w-full">
-						<span class="text-[#9CA3AF] text-[10px] font-mono w-8 text-right">{formatTime(currentTime)}</span>
+						<span class="text-[#9CA3AF] text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime)}</span>
 						<input type="range" min="0" max={duration || 100} step="0.01" bind:value={currentTime}
 							aria-label="Seek" aria-valuetext="{formatTime(currentTime)} of {formatTime(duration)}"
 							class="flex-1 h-1 bg-[#222222] rounded-full appearance-none cursor-pointer hover:bg-[#333333] transition-colors focus:outline-none" />
-						<span class="text-[#9CA3AF] text-[10px] font-mono w-8">{formatTime(duration)}</span>
+						<span class="text-[#9CA3AF] text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration)}</span>
 					</div>
 					<div class="flex items-center justify-between w-full">
 						<div class="flex items-center gap-6">
 							<button aria-label="Skip back 5 seconds" onclick={skipBackward} class="text-[#D4D4D8] hover:text-white transition-colors flex items-center gap-1 group/btn">
 								<svg class="w-5 h-5 group-active/btn:-rotate-45 transition-transform" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-								<span class="text-[10px] font-mono tracking-widest mt-1" aria-hidden="true">-5s</span>
+								<span class="text-label font-mono tracking-widest mt-1" aria-hidden="true">-5s</span>
 							</button>
 							<button aria-label={isPaused ? 'Play' : 'Pause'} onclick={togglePlay} class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 								{#if isPaused}
@@ -224,7 +224,7 @@
 								{/if}
 							</button>
 							<button aria-label="Skip forward 10 seconds" onclick={skipForward} class="text-[#D4D4D8] hover:text-white transition-colors flex items-center gap-1 group/btn">
-								<span class="text-[10px] font-mono tracking-widest mt-1" aria-hidden="true">+10s</span>
+								<span class="text-label font-mono tracking-widest mt-1" aria-hidden="true">+10s</span>
 								<svg class="w-5 h-5 group-active/btn:rotate-45 transition-transform" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 							</button>
 						</div>
@@ -245,15 +245,15 @@
 			<div class="bg-portfolio-base px-8 md:px-12 py-10 border-b border-portfolio-border">
 				<div class="grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10">
 					<div class="flex flex-col justify-between gap-6">
-						<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Core research finding · SUI 3 Atomic</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Core research finding · SUI 3 Atomic</span>
 						<p class="text-[clamp(1.3rem,3.2vw,2rem)] font-black text-white leading-snug">
 							The inconsistency wasn't in the features.<br/>
 							It was in the <span class="shimmer-red">design language.</span>
 						</p>
 						<div class="flex flex-wrap gap-2">
-							<span class="px-3 py-1.5 rounded-full bg-[#111111] border border-[#222222] text-[9px] font-mono text-neutral-400 uppercase tracking-widest">200+ components audited</span>
-							<span class="px-3 py-1.5 rounded-full bg-[#111111] border border-[#222222] text-[9px] font-mono text-neutral-400 uppercase tracking-widest">6 plugins</span>
-							<span class="px-3 py-1.5 rounded-full bg-[#111111] border border-[#222222] text-[9px] font-mono text-neutral-400 uppercase tracking-widest">SUI 3 audit</span>
+							<span class="px-3 py-1.5 rounded-full bg-[#111111] border border-[#222222] text-label font-mono text-neutral-400 uppercase tracking-widest">200+ components audited</span>
+							<span class="px-3 py-1.5 rounded-full bg-[#111111] border border-[#222222] text-label font-mono text-neutral-400 uppercase tracking-widest">6 plugins</span>
+							<span class="px-3 py-1.5 rounded-full bg-[#111111] border border-[#222222] text-label font-mono text-neutral-400 uppercase tracking-widest">SUI 3 audit</span>
 						</div>
 					</div>
 					<blockquote class="bg-portfolio-surface border border-portfolio-border rounded-2xl px-7 pt-8 pb-7 relative overflow-hidden flex flex-col justify-between gap-8 min-h-[180px]">
@@ -261,14 +261,14 @@
 						<p class="text-sm text-neutral-300 italic leading-relaxed relative z-10">
 							I spend more time figuring out where to click than actually using the plugin. Everything looks different.
 						</p>
-						<span class="self-start px-2.5 py-1 rounded-full bg-[#111111] border border-[#222222] text-[9px] font-mono text-neutral-500 relative z-10">User research · pre-SUI 3</span>
+						<span class="self-start px-2.5 py-1 rounded-full bg-[#111111] border border-[#222222] text-label font-mono text-neutral-500 relative z-10">User research · pre-SUI 3</span>
 					</blockquote>
 				</div>
 			</div>
 
 			<!-- Severity signal cards -->
 			<div class="bg-portfolio-surface px-8 md:px-12 py-8 border-b border-portfolio-border">
-				<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-5">Research signals · 200+ component audit · 6 plugin analysis</span>
+				<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-5">Research signals · 200+ component audit · 6 plugin analysis</span>
 				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
 					{#each [
 						{ severity: 'Critical', bg: 'bg-[#1A0A0A] border-[#3D0A0C]',     pill: 'text-[#FF3B30] bg-[#2D0D10] border-[#5A1C20]',         stat: '6×',     insight: 'plugins each with siloed UI patterns — different buttons, spacing, and feedback states', tag: 'Pattern silos' },
@@ -280,12 +280,12 @@
 					] as card}
 						<div class="rounded-2xl border {card.bg} px-5 py-5 flex flex-col gap-3">
 							<div class="flex items-center justify-between">
-								<span class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase">Finding</span>
-								<span class="px-2.5 py-0.5 rounded-full text-[8px] font-bold uppercase tracking-widest border {card.pill}">{card.severity}</span>
+								<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Finding</span>
+								<span class="px-2.5 py-0.5 rounded-full text-label font-bold uppercase tracking-widest border {card.pill}">{card.severity}</span>
 							</div>
 							<span class="text-2xl font-black text-white tracking-tight leading-none">{card.stat}</span>
 							<p class="text-xs text-neutral-400 leading-relaxed flex-1">{card.insight}</p>
-							<span class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase border-t border-[#222222] pt-2.5 mt-auto">{card.tag}</span>
+							<span class="text-label font-mono tracking-widest text-neutral-500 uppercase border-t border-[#222222] pt-2.5 mt-auto">{card.tag}</span>
 						</div>
 					{/each}
 				</div>
@@ -296,7 +296,7 @@
 				<div class="flex flex-col md:flex-row md:items-start gap-4 md:gap-6">
 					<div class="shrink-0 flex items-center gap-2 md:pt-0.5">
 						<div class="w-1.5 h-1.5 rounded-full bg-[#2244CC] animate-pulse shrink-0"></div>
-						<span class="text-[9px] font-bold font-mono tracking-[0.3em] text-[#2244CC] uppercase">Hypothesis</span>
+						<span class="text-label font-bold font-mono tracking-[0.3em] text-[#2244CC] uppercase">Hypothesis</span>
 					</div>
 					<div class="hidden md:block w-px h-10 bg-[#222222] shrink-0"></div>
 					<p class="text-base font-semibold text-white leading-relaxed">
@@ -312,7 +312,7 @@
 			<div class="bg-white dark:bg-portfolio-surface px-8 md:px-12 pt-10 pb-6 grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-10">
 
 				<div class="flex flex-col gap-5">
-					<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">What we changed</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What we changed</span>
 					<div class="space-y-5">
 						{#each [
 							{ n: '01', action: 'Token architecture',           detail: '80+ Figma Variables covering color, spacing, radius, and type — a single source of truth propagated across all six plugins simultaneously.' },
@@ -321,7 +321,7 @@
 							{ n: '04', action: 'Design-to-code handoff system',detail: 'Token names matched 1:1 to SvelteKit CSS custom properties. Zero translation layer between design and production implementation.' },
 						] as step}
 							<div class="flex gap-4">
-								<span class="text-[#6B7280] text-[11px] font-black font-mono shrink-0 mt-0.5">{step.n}</span>
+								<span class="text-[#6B7280] text-label font-black font-mono shrink-0 mt-0.5">{step.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 dark:text-white leading-snug mb-1">{step.action}</p>
 									<p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">{step.detail}</p>
@@ -332,7 +332,7 @@
 				</div>
 
 				<div class="flex flex-col gap-5">
-					<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">Post-launch proof</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">Post-launch proof</span>
 					<div class="grid grid-cols-2 gap-3">
 						{#each [
 							{ stat: '200+', label: 'Components audited', sub: 'pre-SUI 3' },
@@ -343,7 +343,7 @@
 							<div class="bg-neutral-950 dark:bg-portfolio-base rounded-xl px-4 py-4 border border-portfolio-border">
 								<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">{m.stat}</span>
 								<span class="text-xs font-semibold text-white block mt-1">{m.label}</span>
-								<span class="text-[10px] text-neutral-500">{m.sub}</span>
+								<span class="text-label text-neutral-500">{m.sub}</span>
 							</div>
 						{/each}
 					</div>
@@ -359,7 +359,7 @@
 			<div class="bg-white dark:bg-portfolio-surface px-8 md:px-12 pb-10 border-t border-neutral-100 dark:border-portfolio-border pt-5">
 				<div class="flex items-start gap-3 bg-neutral-50 dark:bg-[#111111] border border-neutral-200 dark:border-[#222222] rounded-xl px-5 py-4">
 					<div class="w-2 h-2 rounded-full bg-neutral-300 dark:bg-neutral-700 shrink-0 mt-0.5"></div>
-					<p class="text-[10px] text-neutral-500 dark:text-neutral-400 leading-snug">Onboarding drop-off measured across new free-tier installs in the 8 weeks post-SUI 3 rollout compared to the same period prior year.</p>
+					<p class="text-label text-neutral-500 dark:text-neutral-400 leading-snug">Onboarding drop-off measured across new free-tier installs in the 8 weeks post-SUI 3 rollout compared to the same period prior year.</p>
 				</div>
 			</div>
 

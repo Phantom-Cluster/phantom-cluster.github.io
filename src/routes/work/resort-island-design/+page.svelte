@@ -80,18 +80,18 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Concept — Hospitality Digital Experience</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — Hospitality Digital Experience</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
-					<a href="https://www.behance.net/gallery/112078247/Resort-Design-(Based-on-island)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#0d9488]/40 bg-[#0d9488]/5 text-[9px] font-mono tracking-widest text-[#2dd4bf] uppercase hover:border-[#0d9488]/70 hover:bg-[#0d9488]/10 transition-colors">Behance ↗</a>
-					<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">2021</span>
+					<a href="https://www.behance.net/gallery/112078247/Resort-Design-(Based-on-island)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#0d9488]/40 bg-[#0d9488]/5 text-label font-mono tracking-widest text-[#2dd4bf] uppercase hover:border-[#0d9488]/70 hover:bg-[#0d9488]/10 transition-colors">Behance ↗</a>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2021</span>
 				</div>
 			</div>
 
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Resort Design</p>
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Resort Design</p>
 					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						Island<br/>
 						<span class="text-neutral-300">Resort</span><br/>
@@ -99,31 +99,31 @@
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
 				</div>
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">Web + In-Resort App</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
 						<span class="text-sm font-semibold text-neutral-800">Figma</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
 						<span class="text-sm font-semibold text-neutral-800">Concept / Exploration</span>
 					</div>
 					<div class="pt-5 border-t border-neutral-100">
 						<a href="https://www.behance.net/gallery/112078247/Resort-Design-(Based-on-island)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-portfolio-accent hover:underline">
-							<span class="text-[9px] font-mono tracking-widest uppercase">View on Behance</span>
+							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
 						</a>
 					</div>
@@ -132,21 +132,21 @@
 
 			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">5+</span>
 						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Views</span>
 					</div>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Platforms</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Platforms</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">2</span>
 						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Web + App</span>
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">2021</span>
 						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Concept</span>
@@ -174,10 +174,10 @@
 					>
 						<img src={img} alt={imgLabels[img] ?? `Screen ${i + 1}`} class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]" />
 						<div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors duration-300 flex items-center justify-center">
-							<span class="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-white/90 rounded-full px-4 py-2 text-[10px] font-mono tracking-widest uppercase text-neutral-800">Expand ↗</span>
+							<span class="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-white/90 rounded-full px-4 py-2 text-label font-mono tracking-widest uppercase text-neutral-800">Expand ↗</span>
 						</div>
 						<div class="absolute bottom-4 left-4">
-							<span class="text-[9px] font-mono tracking-widest uppercase bg-black/50 text-white/80 px-3 py-1.5 rounded-full backdrop-blur-sm">{imgLabels[img] ?? `Screen ${i + 1}`}</span>
+							<span class="text-label font-mono tracking-widest uppercase bg-black/50 text-white/80 px-3 py-1.5 rounded-full backdrop-blur-sm">{imgLabels[img] ?? `Screen ${i + 1}`}</span>
 						</div>
 					</button>
 				{/each}
@@ -193,7 +193,7 @@
 					<div class="lg:col-span-8 sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 lg:p-14 border border-white/5 flex flex-col justify-between">
-							<p class="text-[11px] font-mono tracking-widest text-primary uppercase mb-8">{project.role} · Hospitality Experience Design</p>
+							<p class="text-label font-mono tracking-widest text-primary uppercase mb-8">{project.role} · Hospitality Experience Design</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								A <span class="text-shimmer-white">brand-first digital hospitality experience</span> — luxury resort positioning maintained through every screen.
 							</h2>
@@ -203,11 +203,11 @@
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5 flex flex-col justify-between">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
 								<span class="text-4xl font-black tracking-tighter text-white">Resort</span>
 							</div>
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-2">Status</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-2">Status</span>
 								<span class="text-sm font-semibold text-neutral-300">Concept · Published on Behance</span>
 							</div>
 						</div>
@@ -218,7 +218,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Screens</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Screens</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">5+</span>
 							</div>
@@ -228,7 +228,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Platforms</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Platforms</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">2</span>
 							</div>
@@ -238,7 +238,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Palette</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Palette</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">Sand</span>
 							</div>
@@ -258,7 +258,7 @@
 				<div class="flex flex-col md:flex-row gap-12 md:gap-24">
 					<div class="md:w-1/3">
 						<div class="sticky top-32">
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">01</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">01</span>
 							<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95] cs-fade-up">The<br/>Problem</h2>
 						</div>
 					</div>
@@ -270,7 +270,7 @@
 				<div class="flex flex-col md:flex-row gap-12 md:gap-24">
 					<div class="md:w-1/3">
 						<div class="sticky top-32">
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">02</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">02</span>
 							<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95] cs-fade-up">Process<br/>&amp;&nbsp;Strategy</h2>
 						</div>
 					</div>
@@ -282,7 +282,7 @@
 				<div class="flex flex-col md:flex-row gap-12 md:gap-24">
 					<div class="md:w-1/3">
 						<div class="sticky top-32">
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">03</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">03</span>
 							<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95] cs-fade-up">The<br/>Solution</h2>
 						</div>
 					</div>
@@ -293,7 +293,7 @@
 
 				<div class="cs-fade-up">
 					<div class="bg-neutral-950 rounded-bento p-10 md:p-16">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-6">04 — Outcome</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-6">04 — Outcome</span>
 						<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-[0.95] mb-8">Results.</h2>
 						<p class="text-xl md:text-2xl font-light text-neutral-400 leading-relaxed mb-16 max-w-3xl">{project.outcome}</p>
 						<div class="grid grid-cols-1 sm:grid-cols-3 gap-5 border-t border-white/5 pt-10">

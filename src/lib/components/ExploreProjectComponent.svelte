@@ -10,14 +10,14 @@
 		{
 			slug: 'wpmu-dev-dashboard', title: 'WPMU DEV', sub: 'Dashboard & Plugin System',
 			hookStat: '+47%', hookLabel: 'Pro Conversions',
-			impact: '2M → 3M installs. Atomic system across 200+ plugins.',
-			desc: 'Redesigned the WPMU DEV dashboard and plugin ecosystem for 3M+ active WordPress professionals — reducing churn and driving pro conversions through cleaner information hierarchy.',
-			accent: '#2244CC', pills: ['2M → 3M installs', '−37% bounce', 'Atomic system'],
+			impact: '1M → 2M+ Smush installs. One design system across 6 plugins.',
+			desc: 'Redesigned the WPMU DEV dashboard and plugin suite used on 2M+ sites — reducing churn and lifting Pro conversions with clearer information hierarchy.',
+			accent: '#2244CC', pills: ['1M → 2M+ installs', '−37% bounce', 'Atomic system'],
 			year: '2022–24', role: 'Product Designer', type: 'Work',
 		},
 		{
 			slug: 'ideajam-kanban-saas', title: 'Ideajam', sub: 'Kanban SaaS Redesign',
-			hookStat: '−68%', hookLabel: 'Task Steps',
+			hookStat: '−40%', hookLabel: 'Task Steps',
 			impact: '11 steps → 3.5 avg. Zero-training enterprise UX.',
 			desc: 'Rebuilt a B2B Kanban SaaS from the ground up with a white-label system, collapsible sidebars, and a drag-and-drop model that eliminated onboarding friction entirely.',
 			accent: '#e0533c', pills: ['White-label system', 'B2B SaaS', 'Zero-training UX'],
@@ -186,7 +186,7 @@
 
 		<!-- Section header -->
 		<div class="mb-8">
-			<p class="text-[10px] font-mono tracking-[0.22em] text-neutral-400 uppercase mb-2">Explore</p>
+			<p class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase mb-2">Explore</p>
 			<h2 class="text-2xl sm:text-3xl font-black text-neutral-900 tracking-tight leading-none">More Projects</h2>
 		</div>
 
@@ -241,7 +241,7 @@
 							<div class="w-2 h-2 rounded-full shrink-0" style="background:{allProjects[_idx].accent};"></div>
 							<span class="text-sm font-black text-white tracking-tight leading-none uppercase">{allProjects[_idx].title}</span>
 							<span class="text-xs font-mono text-neutral-400 truncate flex-1 min-w-0">{allProjects[_idx].sub}</span>
-							<span class="shrink-0 text-[10px] font-mono uppercase tracking-[0.12em] text-neutral-500">{allProjects[_idx].type}</span>
+							<span class="shrink-0 text-label font-mono uppercase tracking-[0.12em] text-neutral-500">{allProjects[_idx].type}</span>
 						</div>
 
 						<!-- MIDDLE: vertically centred -->
@@ -255,7 +255,7 @@
 									<p class="text-xs font-mono tracking-[0.15em] text-neutral-300 uppercase leading-none">
 										{allProjects[_idx].hookLabel}
 									</p>
-									<p class="text-[11px] font-mono text-neutral-500 mt-1.5 leading-none">
+									<p class="text-label font-mono text-neutral-500 mt-1.5 leading-none">
 										{allProjects[_idx].role} · {allProjects[_idx].year}
 									</p>
 								</div>
@@ -274,7 +274,7 @@
 						<div class="flex items-center justify-between gap-3">
 							<div class="flex flex-wrap gap-1.5">
 								{#each allProjects[_idx].pills as pill}
-									<span class="px-3 py-1 rounded-full text-[11px] font-mono bg-white/5 text-neutral-400">{pill}</span>
+									<span class="px-3 py-1 rounded-full text-label font-mono bg-white/5 text-neutral-400">{pill}</span>
 								{/each}
 							</div>
 							<div
@@ -335,11 +335,11 @@
 						<div class="flex items-center gap-1.5">
 							<div class="w-1.5 h-1.5 rounded-full shrink-0" style="background:{proj.accent}"></div>
 							<div class="min-w-0">
-								<p class="text-[11px] font-black leading-none truncate
+								<p class="text-label font-black leading-none truncate
 									{activeIdx === i ? 'text-white' : 'text-neutral-800'}">
 									{proj.title}
 								</p>
-								<p class="text-[8px] font-mono mt-0.5 {activeIdx === i ? 'text-neutral-500' : 'text-neutral-600'}">{proj.year}</p>
+								<p class="text-label font-mono mt-0.5 {activeIdx === i ? 'text-neutral-500' : 'text-neutral-600'}">{proj.year}</p>
 							</div>
 						</div>
 					</button>

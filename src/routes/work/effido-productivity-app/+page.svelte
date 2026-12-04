@@ -82,7 +82,6 @@
 </script>
 
 <svelte:head>
-	<title>EffiDo Productivity App | Hitanshu Sahu</title>
 </svelte:head>
 
 <LightboxModal bind:modalImg />
@@ -97,18 +96,18 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Concept — Multi-Platform Productivity App</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — Multi-Platform Productivity App</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
-					<a href="https://www.behance.net/gallery/114922057/Effido-(Productivity-App)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-neutral-300 bg-neutral-50 text-[9px] font-mono tracking-widest text-neutral-500 uppercase hover:border-neutral-400 hover:bg-neutral-100 transition-colors">Behance ↗</a>
-					<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">2021</span>
+					<a href="https://www.behance.net/gallery/114922057/Effido-(Productivity-App)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-neutral-300 bg-neutral-50 text-label font-mono tracking-widest text-neutral-500 uppercase hover:border-neutral-400 hover:bg-neutral-100 transition-colors">Behance ↗</a>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2021</span>
 				</div>
 			</div>
 
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">EffiDo</p>
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">EffiDo</p>
 					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						Productivity<br/>
 						<span class="text-neutral-300">Without</span><br/>
@@ -116,31 +115,31 @@
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
 				</div>
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">Desktop · iPad · SmartWatch</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
 						<span class="text-sm font-semibold text-neutral-800">Figma · Inter · Poppins</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
 						<span class="text-sm font-semibold text-neutral-800">Concept / Exploration</span>
 					</div>
 					<div class="pt-5 border-t border-neutral-100">
 						<a href="https://www.behance.net/gallery/114922057/Effido-(Productivity-App)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-portfolio-accent hover:underline">
-							<span class="text-[9px] font-mono tracking-widest uppercase">View on Behance</span>
+							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
 						</a>
 					</div>
@@ -150,21 +149,21 @@
 			<!-- 3-col impact ledger -->
 			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
 					<div class="flex items-baseline gap-1.5 leading-none">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">5 Screens</span>
 					</div>
 					<span class="text-xs text-neutral-400 block mt-1">Dashboard · Today · Upcoming · Pomodoro · Task List</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Device Coverage</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Device Coverage</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">3 Devices</span>
 					</div>
 					<span class="text-xs text-neutral-400 block mt-1">Desktop · iPad · SmartWatch</span>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Full Theming</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Full Theming</span>
 					<div class="flex items-baseline gap-1.5 leading-none">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">Light + Dark</span>
 					</div>
@@ -188,23 +187,23 @@
 
 				<div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-5">
 					<div class="lg:col-span-8 bg-neutral-950 rounded-4xl p-10 lg:p-14 border border-white/5 flex flex-col justify-between cs-fade-up">
-						<p class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · Concept Exploration</p>
+						<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · Concept Exploration</p>
 						<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 							Born from jumping between a Pomodoro timer and a calendar every session — <span class="text-shimmer-white">EffiDo puts both in one surface.</span>
 						</h2>
 					</div>
 					<div class="lg:col-span-4 bg-neutral-950 rounded-4xl p-10 border border-white/5 flex flex-col justify-between cs-fade-up">
 						<div>
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
 							<span class="text-4xl font-black tracking-tighter text-white">EffiDo</span>
 						</div>
 						<div class="space-y-3">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
 								<span class="text-sm font-semibold text-neutral-300">Concept · Published on Behance</span>
 							</div>
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Theme</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Theme</span>
 								<span class="text-sm font-semibold text-neutral-300">Light &amp; Dark — full theming</span>
 							</div>
 						</div>
@@ -229,9 +228,9 @@
 		<div class="max-w-7xl mx-auto">
 
 			<div class="flex items-center gap-4 mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">Design Craft</span>
+				<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Design Craft</span>
 				<div class="h-px flex-1 bg-white/5"></div>
-				<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">5 screens</span>
+				<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">5 screens</span>
 			</div>
 
 			<div class="bg-neutral-950 rounded-4xl overflow-hidden border border-white/5 mb-5 cs-fade-up">
@@ -257,16 +256,16 @@
 					<!-- hover controls bar -->
 					<div class="absolute bottom-4 inset-x-4 flex flex-col gap-3 px-4 py-3.5 rounded-2xl bg-black/60 backdrop-blur-xl border border-white/10 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 ease-out">
 						<div class="flex items-center gap-3 w-full">
-							<span class="text-white/70 text-[10px] font-mono w-8 text-right">{formatTime(currentTime)}</span>
+							<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime)}</span>
 							<input type="range" aria-label="Seek" min="0" max={duration || 100} step="0.01" bind:value={currentTime}
 								class="flex-1 h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer" />
-							<span class="text-white/70 text-[10px] font-mono w-8">{formatTime(duration)}</span>
+							<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration)}</span>
 						</div>
 						<div class="flex items-center justify-between w-full">
 							<div class="flex items-center gap-5">
 								<button aria-label="Skip back 5 seconds" onclick={skipBack} class="text-white/80 hover:text-white transition-colors flex items-center gap-1">
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-									<span class="text-[10px] font-mono tracking-widest mt-1">-5s</span>
+									<span class="text-label font-mono tracking-widest mt-1">-5s</span>
 								</button>
 								<button aria-label={isPaused ? 'Play' : 'Pause'} onclick={togglePlay} class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 									{#if isPaused}
@@ -276,7 +275,7 @@
 									{/if}
 								</button>
 								<button aria-label="Skip forward 10 seconds" onclick={skipFwd} class="text-white/80 hover:text-white transition-colors flex items-center gap-1">
-									<span class="text-[10px] font-mono tracking-widest mt-1">+10s</span>
+									<span class="text-label font-mono tracking-widest mt-1">+10s</span>
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 								</button>
 							</div>
@@ -289,11 +288,11 @@
 					<!-- idle tip — fades on hover -->
 					<div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-black/55 backdrop-blur-sm rounded-full px-2.5 py-1.5 group-hover:opacity-0 transition-opacity duration-200 pointer-events-none">
 						<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-						<span class="text-[9px] text-white/60 font-mono tracking-wider">Hover to control</span>
+						<span class="text-label text-white/60 font-mono tracking-wider">Hover to control</span>
 					</div>
 				</div>
 				<div class="px-5 py-4 border-t border-white/5">
-					<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Product Walkthrough</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Product Walkthrough</p>
 					<p class="text-sm text-neutral-400 leading-relaxed">Full walkthrough covering all five screens — Dashboard, Today, Upcoming, Pomodoro Timer, and Task List.</p>
 				</div>
 			</div>
@@ -305,7 +304,7 @@
 	<section class="bg-black px-6 pt-4 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">From scattered tools<br/>to one unified surface.</h2>
 			</div>
 			<div class="grid grid-cols-1 md:grid-cols-2 gap-5 cs-grid-stagger">
@@ -313,7 +312,7 @@
 				<div class="rounded-3xl overflow-hidden border border-white/5 bg-neutral-950 flex flex-col">
 					<div class="px-5 py-3 border-b border-white/5 flex items-center gap-2.5">
 						<span class="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0"></span>
-						<span class="text-[10px] font-mono tracking-widest text-[#EF4444] uppercase">Before — The Problem</span>
+						<span class="text-label font-mono tracking-widest text-[#EF4444] uppercase">Before — The Problem</span>
 					</div>
 					<div class="p-8 flex-1 flex flex-col gap-5">
 						<h3 class="text-xl font-black text-white leading-snug">Pomodoro timer in one tab.<br/>Calendar in another.<br/>Task list in a third app.</h3>
@@ -322,7 +321,7 @@
 							{#each [{ n: '3+', label: 'Apps to juggle' }, { n: '0', label: 'Unified view' }, { n: '∞', label: 'Context switches' }] as s}
 								<div class="text-center">
 									<span class="text-2xl font-black text-white block leading-none mb-1">{s.n}</span>
-									<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
+									<span class="text-label font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
 								</div>
 							{/each}
 						</div>
@@ -332,7 +331,7 @@
 				<div class="rounded-3xl overflow-hidden border border-white/5 bg-neutral-950 flex flex-col">
 					<div class="px-5 py-3 border-b border-white/5 flex items-center gap-2.5">
 						<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0 animate-pulse"></span>
-						<span class="text-[10px] font-mono tracking-widest text-emerald-400 uppercase">After — EffiDo</span>
+						<span class="text-label font-mono tracking-widest text-emerald-400 uppercase">After — EffiDo</span>
 					</div>
 					<div class="p-8 flex-1 flex flex-col gap-5">
 						<h3 class="text-xl font-black text-white leading-snug">One app. Dashboard, timer,<br/>calendar, and task list —<br/>synced and side by side.</h3>
@@ -341,7 +340,7 @@
 							{#each [{ n: '1', label: 'Unified app' }, { n: '5', label: 'Screens' }, { n: '3', label: 'Devices synced' }] as s}
 								<div class="text-center">
 									<span class="text-2xl font-black text-emerald-400 block leading-none mb-1">{s.n}</span>
-									<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
+									<span class="text-label font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
 								</div>
 							{/each}
 						</div>
@@ -355,36 +354,36 @@
 	<section class="bg-black px-6 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Three pain points.<br/>Three screens built to fix them.</h2>
 			</div>
 			<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 cs-grid-stagger">
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
+						<span class="text-label font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
 					</div>
 					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">3+</span>
 					<p class="text-xs text-red-200/60 leading-relaxed">Separate apps needed to complete one focused work session — timer, calendar, and task list all living in different tabs or devices.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">Context Switching</span>
+					<span class="text-label font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">Context Switching</span>
 				</div>
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
+						<span class="text-label font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
 					</div>
 					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">0</span>
 					<p class="text-xs text-red-200/60 leading-relaxed">Existing tools offered zero cross-device sync — a task marked done on desktop wasn't reflected on mobile or wearable without manual effort.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">No Device Sync</span>
+					<span class="text-label font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">No Device Sync</span>
 				</div>
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-orange-900/40" style="background: linear-gradient(135deg, #2a1200 0%, #1a0c00 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/60 uppercase">Pain Point</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
+						<span class="text-label font-mono tracking-[0.3em] text-orange-400/60 uppercase">Pain Point</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
 					</div>
 					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">∞</span>
 					<p class="text-xs text-orange-200/60 leading-relaxed">No unified view of what's scheduled today alongside how many Pomodoro rounds remain — planning and execution lived in completely separate mental models.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Split Mental Model</span>
+					<span class="text-label font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Split Mental Model</span>
 				</div>
 			</div>
 		</div>
@@ -395,7 +394,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Dashboard</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Dashboard</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Your productivity<br/>command centre.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">Everything you need to orient your day — without opening a second app. The Dashboard surfaces your 30-day performance graph, key task stats, a live Pomodoro session widget, and pending tasks by label in a single glanceable view. Syncs across Desktop, iPad, and SmartWatch every 30 seconds.</p>
 				</div>
@@ -407,19 +406,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-neutral-100 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Light Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Light Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/effido/Main Dashboard.webp', 'EffiDo Dashboard — Light Mode')} aria-label="Preview Dashboard Light Mode">
 						<img src="/images/projects/effido/thumbs/Main Dashboard.webp" alt="EffiDo Dashboard — Light Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Dark Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Dark Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Dashboard - Dark mode.webp', 'EffiDo Dashboard — Dark Mode')} aria-label="Preview Dashboard Dark Mode">
 						<img src="/images/projects/effido/thumbs/Dashboard - Dark mode.webp" alt="EffiDo Dashboard — Dark Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -431,7 +430,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Today</span>
+					<span class="text-label font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Today</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-white tracking-tight leading-[0.93] mb-5">Every hour of<br/>your day — mapped.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">A time-blocked hourly timeline that turns your task list into a schedule. Hover any block to read full details — time window, location link, notes, attendees — without leaving the view. Add quick notes, create new tasks, and mark things complete all from the same screen.</p>
 				</div>
@@ -443,19 +442,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-[#eeece9] rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Light Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Light Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Today task.webp', 'EffiDo Today — Light Mode')} aria-label="Preview Today Light Mode">
 						<img src="/images/projects/effido/thumbs/Today task.webp" alt="EffiDo Today — Light Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-[#111111] rounded-3xl p-4 lg:p-5 border border-white/5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-600 uppercase mb-3 pl-1">Dark Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-600 uppercase mb-3 pl-1">Dark Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Today task - Dark mode.webp', 'EffiDo Today — Dark Mode')} aria-label="Preview Today Dark Mode">
 						<img src="/images/projects/effido/thumbs/Today task - Dark mode.webp" alt="EffiDo Today — Dark Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -467,7 +466,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Upcoming</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Upcoming</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Day, week,<br/>month — one tap.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">A full calendar view of everything ahead. Switch between Day, Week, Month, or a custom date range with a single tap. Every task and meeting block is colour-coded by label so the shape of your week is immediately readable — no legend required.</p>
 				</div>
@@ -479,19 +478,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-neutral-100 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Light Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Light Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/effido/Upcoming task.webp', 'EffiDo Upcoming — Light Mode')} aria-label="Preview Upcoming Light Mode">
 						<img src="/images/projects/effido/thumbs/Upcoming task.webp" alt="EffiDo Upcoming — Light Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Dark Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Dark Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Upcoming task dark mode.webp', 'EffiDo Upcoming — Dark Mode')} aria-label="Preview Upcoming Dark Mode">
 						<img src="/images/projects/effido/thumbs/Upcoming task dark mode.webp" alt="EffiDo Upcoming — Dark Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -503,7 +502,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 04 — Pomodoro Timer</span>
+					<span class="text-label font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 04 — Pomodoro Timer</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-white tracking-tight leading-[0.93] mb-5">The feature that<br/>started everything.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">EffiDo was born because switching between a Pomodoro timer and a calendar every session added up to too much friction. This screen closes that loop — your sessions, your schedule, and your task list live side by side. Every completed session feeds directly into the Dashboard stats.</p>
 				</div>
@@ -515,19 +514,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-[#eeece9] rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Light Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Light Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Pomodoro timer.webp', 'EffiDo Pomodoro — Light Mode')} aria-label="Preview Pomodoro Light Mode">
 						<img src="/images/projects/effido/thumbs/Pomodoro timer.webp" alt="EffiDo Pomodoro — Light Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-[#111111] rounded-3xl p-4 lg:p-5 border border-white/5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-600 uppercase mb-3 pl-1">Dark Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-600 uppercase mb-3 pl-1">Dark Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Pomodoro timer dark mode.webp', 'EffiDo Pomodoro — Dark Mode')} aria-label="Preview Pomodoro Dark Mode">
 						<img src="/images/projects/effido/thumbs/Pomodoro timer dark mode.webp" alt="EffiDo Pomodoro — Dark Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -539,7 +538,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 05 — Task List</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 05 — Task List</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">A card for every<br/>project. A status<br/>for every card.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">Three categories give you the full picture at a glance. Working: actively in a Pomodoro session. In Progress: started, no active timer. Recently Complete: finished with exact completion date. Every project card includes a cover image so you recognise it instantly without reading the title.</p>
 				</div>
@@ -551,19 +550,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-neutral-100 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Light Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Light Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/effido/Task list - currently working, in progress not working in present time , already done .webp', 'EffiDo Task List — Light Mode')} aria-label="Preview Task List Light Mode">
 						<img src="/images/projects/effido/thumbs/Task list - currently working, in progress not working in present time , already done .webp" alt="EffiDo Task List — Light Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Dark Mode</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Dark Mode</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/effido/Task list dark mode .webp', 'EffiDo Task List — Dark Mode')} aria-label="Preview Task List Dark Mode">
 						<img src="/images/projects/effido/thumbs/Task list dark mode .webp" alt="EffiDo Task List — Dark Mode" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -578,9 +577,9 @@
 				<!-- 01 Problem -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Problem</h2>
@@ -594,7 +593,7 @@
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>
-								<span class="text-[9px] font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
+								<span class="text-label font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
 								<span class="text-xs text-neutral-400 mt-1 block">{s.sub}</span>
 							</div>
 						{/each}
@@ -604,9 +603,9 @@
 				<!-- 02 Process -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">Process<br/>&amp;&nbsp;Strategy</h2>
@@ -619,7 +618,7 @@
 							{ n: '03', title: 'Full Light + Dark Theming', desc: 'Every screen ships in both modes using Inter for UI copy and Poppins for display headings. Blue as the primary accent.' },
 						] as s}
 							<div class="border border-neutral-100 rounded-2xl p-5 flex gap-5 hover:border-neutral-300 transition-colors">
-								<span class="text-[11px] font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 mb-2">{s.title}</p>
 									<p class="text-sm text-neutral-500 leading-relaxed">{s.desc}</p>
@@ -632,9 +631,9 @@
 				<!-- 03 Design / Solution -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Solution</h2>
@@ -642,9 +641,9 @@
 					</div>
 					<div class="border border-neutral-200 rounded-2xl overflow-hidden">
 						<div class="grid grid-cols-[1fr_130px_180px] border-b border-neutral-200 bg-neutral-50 px-6 py-3">
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">What changed</span>
-							<span class="text-[9px] font-mono tracking-widest text-[#C40E0B] uppercase">Before</span>
-							<span class="text-[9px] font-mono tracking-widest uppercase" style="color: #2244CC;">After</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">What changed</span>
+							<span class="text-label font-mono tracking-widest text-[#C40E0B] uppercase">Before</span>
+							<span class="text-label font-mono tracking-widest uppercase" style="color: #2244CC;">After</span>
 						</div>
 						{#each [
 							{ what: 'Focus session setup', before: 'Switch apps',      after: 'One Pomodoro screen' },
@@ -667,9 +666,9 @@
 					<div class="bg-neutral-950 rounded-3xl overflow-hidden">
 						<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 							<div class="flex items-center gap-3 mb-8">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
 								<div class="h-px flex-1 bg-white/5"></div>
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 							</div>
 							<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-tight">Where it <span class="text-shimmer-white">Led.</span></h2>
 						</div>
@@ -677,7 +676,7 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-portfolio-accent shrink-0 animate-pulse"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-accent/70 uppercase">The Impact</span>
+									<span class="text-label font-mono tracking-[0.3em] text-portfolio-accent/70 uppercase">The Impact</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">The piece that opened the WPMU DEV door.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">{project.outcome}</p>
@@ -685,7 +684,7 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
+									<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">A product is a system problem, not a screen problem.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">The challenge wasn't designing one great screen — it was ensuring five screens felt like one coherent product. Labels as the data spine. Each screen owning exactly one phase. Sync as a design constraint, not a feature.</p>
@@ -697,7 +696,7 @@
 				<!-- 05 Feature Highlights — motion icons -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
 					</div>
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

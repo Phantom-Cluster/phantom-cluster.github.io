@@ -7,6 +7,7 @@
 	import CsImageCard from '$lib/components/CsImageCard.svelte';
 	import LightboxModal from '$lib/components/LightboxModal.svelte';
 	import ExploreProjectComponent from '$lib/components/ExploreProjectComponent.svelte';
+	import CaseStudyTldr from '$lib/components/case-study/CaseStudyTldr.svelte';
 
 	let { data }: { data: PageData } = $props();
 	let project = $derived(data.project);
@@ -364,7 +365,6 @@
 </style>
 
 <svelte:head>
-	<title>Ideajam Kanban Redesign | Hitanshu Sahu</title>
 </svelte:head>
 
 <div bind:this={pageWrapperEl} class="min-h-screen bg-white text-neutral-900" style="background-color: #ffffff;">
@@ -380,16 +380,16 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Case Study — Kanban SaaS Redesign</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Kanban SaaS Redesign</span>
 					</div>
 				</div>
-				<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Aug 2021 — Jan 2022</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Aug 2021 — Jan 2022</span>
 			</div>
 
 			<!-- Main split: title left / meta right -->
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
-					<p class="ij-hero-eyebrow text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Ideajam</p>
+					<p class="ij-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Ideajam</p>
 					<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block">Kanban&nbsp;SaaS</span></span>
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block text-neutral-300">&amp;&nbsp;White&#8209;label</span></span>
@@ -397,30 +397,30 @@
 					</h1>
 					<div class="ij-hero-chips flex flex-wrap gap-2 mt-8">
 						{#each ['Kanban Board', 'Task Management', 'Design System', 'White-label'] as product}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
 						{/each}
 					</div>
 				</div>
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ij-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div class="ij-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">SaaS / B2B</span>
 					</div>
 					<div class="ij-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Scope</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Scope</span>
 						<span class="text-sm font-semibold text-neutral-800">Full Redesign + System</span>
 					</div>
 					<div class="ij-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Design System</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Design System</span>
 						<span class="text-sm font-semibold text-neutral-800">Built from Scratch</span>
 					</div>
 					<div class="ij-hero-meta-item pt-5 border-t border-neutral-100">
 						<div class="flex items-center gap-2 text-portfolio-accent">
-							<span class="text-[9px] font-mono tracking-widest uppercase">Scroll to explore</span>
+							<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 							<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
 							</svg>
@@ -433,7 +433,7 @@
 			<div class="ij-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
 				<!-- Flow Reduced — before/after -->
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Flow Reduced</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Flow Reduced</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 						<span class="text-lg md:text-xl font-black text-neutral-300 tracking-tight line-through decoration-portfolio-error">4 Steps</span>
 						<span class="text-portfolio-accent font-black text-sm md:text-base leading-none">→</span>
@@ -442,7 +442,7 @@
 				</div>
 				<!-- System Built — list -->
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">System Built</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">System Built</span>
 					<div class="flex flex-col gap-0.5">
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Design Tokens</span>
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Component Library</span>
@@ -451,7 +451,7 @@
 				</div>
 				<!-- Enterprise Fit — big zero -->
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Enterprise Fit</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Enterprise Fit</span>
 					<div class="flex items-baseline gap-1.5 leading-none">
 						<span class="text-3xl md:text-4xl font-black text-neutral-900 tracking-tight">0</span>
 						<span class="text-sm font-semibold text-neutral-400 leading-tight">Modification<br/>Requests</span>
@@ -474,6 +474,26 @@
 		</div>
 	</section>
 
+	<CaseStudyTldr
+		problem="Ideajam's Kanban board hid where ideas were stuck, and enterprise clients couldn't adopt it without a white-label version."
+		role="UI/UX Designer"
+		team="Me + my manager + 2 developers"
+		timeline="Aug 2021 – Jan 2022"
+		actions={[
+			'Mapped user-reported friction against session recordings to find where cards stalled.',
+			'Redesigned the board around a clear 4-stage flow with visible status on every card.',
+			'Built a white-label design system that separates brand tokens from structural components.'
+		]}
+		decision="We built the white-label system into the foundation instead of making one-off custom themes per client. It took longer up front, but enterprise clients could deploy it without any engineering changes."
+		results={[
+			{ value: '−40%', label: 'Steps to move an idea to review' },
+			{ value: '0', label: 'Custom requests from enterprise clients' },
+			{ value: '0', label: 'Engineering rework after handoff' },
+			{ value: '4 stages', label: 'Clear idea flow' }
+		]}
+		attribution="I designed the experience and the system; my manager and 2 developers shipped it with me."
+	/>
+
 	<!-- ═══════════════════════════════════════════════
 	     STAGE 2: DARK METRICS — spinning arc border stays here only
 	     ═══════════════════════════════════════════════ -->
@@ -484,7 +504,7 @@
 					<div class="lg:col-span-8 ij-wrap" style="border-radius: 2rem;">
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 lg:p-14 flex flex-col justify-between" style="border-radius: calc(2rem - 1px);">
-							<p class="text-[11px] font-mono tracking-widest text-primary uppercase mb-8">{project.role} · Kanban Board · Design System</p>
+							<p class="text-label font-mono tracking-widest text-primary uppercase mb-8">{project.role} · Kanban Board · Design System</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								Restructured Kanban hierarchy and shipped a <span class="text-shimmer-white">white-label design system</span> that enterprise clients deployed without modification.
 							</h2>
@@ -494,11 +514,11 @@
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-between" style="border-radius: calc(2rem - 1px);">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Client</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Client</span>
 								<span class="text-4xl font-black tracking-tighter text-white">Ideajam</span>
 							</div>
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-2">Type</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-2">Type</span>
 								<span class="text-sm font-semibold text-neutral-300">Kanban SaaS · B2B Platform</span>
 							</div>
 						</div>
@@ -509,7 +529,7 @@
 					<div class="ij-wrap" style="border-radius: 2rem;">
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Progression Steps</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Progression Steps</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white stat-glow-white">−40%</span>
 							</div>
@@ -526,13 +546,13 @@
 								<div class="stage-connector keep"></div>
 								<div class="stage-node keep">4</div>
 							</div>
-							<p class="text-[9px] font-mono text-neutral-700 mt-2 tracking-widest uppercase">4 stages → 2 active</p>
+							<p class="text-label font-mono text-neutral-700 mt-2 tracking-widest uppercase">4 stages → 2 active</p>
 						</div>
 					</div>
 					<div class="ij-wrap" style="border-radius: 2rem; background: rgba(0, 230, 118, 0.1);">
 						<div class="ij-spin-green"></div>
 						<div class="ij-inner bg-[#061a0f] p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Enterprise Adoption</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Enterprise Adoption</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<!-- Bloom glow behind the zero — brightens on enter -->
 								<div class="relative" style="display:inline-block;">
@@ -547,7 +567,7 @@
 					<div class="ij-wrap" style="border-radius: 2rem;">
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Design System</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Design System</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white stat-glow-white">Built</span>
 							</div>
@@ -558,17 +578,17 @@
 								<div class="token-layer" style="animation-delay: 0.1s;">
 									<div class="w-3 h-3 rounded-sm shrink-0" style="background: rgba(255,107,157,0.7);"></div>
 									<div class="h-1.5 rounded-full bg-white/8 flex-1" style="max-width: 52px; background: rgba(255,255,255,0.07);"></div>
-									<span class="text-[8px] font-mono text-neutral-600 tracking-wider">Colors</span>
+									<span class="text-label font-mono text-neutral-600 tracking-wider">Colors</span>
 								</div>
 								<div class="token-layer" style="animation-delay: 0.35s;">
 									<div class="w-3 h-3 rounded-sm shrink-0" style="background: rgba(255,255,255,0.2);"></div>
 									<div class="h-1.5 rounded-full flex-1" style="max-width: 70px; background: rgba(255,255,255,0.07);"></div>
-									<span class="text-[8px] font-mono text-neutral-600 tracking-wider">Typography</span>
+									<span class="text-label font-mono text-neutral-600 tracking-wider">Typography</span>
 								</div>
 								<div class="token-layer" style="animation-delay: 0.6s;">
 									<div class="w-3 h-3 rounded-sm shrink-0" style="background: rgba(255,255,255,0.35);"></div>
 									<div class="h-1.5 rounded-full flex-1" style="max-width: 40px; background: rgba(255,255,255,0.07);"></div>
-									<span class="text-[8px] font-mono text-neutral-600 tracking-wider">Components</span>
+									<span class="text-label font-mono text-neutral-600 tracking-wider">Components</span>
 								</div>
 							</div>
 						</div>
@@ -584,7 +604,7 @@
 	<section class="bg-black px-6 pt-4 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">From legacy table rows<br/>to structured visual hierarchy.</h2>
 			</div>
 			<div class="grid grid-cols-1 md:grid-cols-2 gap-5 cs-grid-stagger">
@@ -618,7 +638,7 @@
 	<section class="bg-black px-6 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Key Screens</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Key Screens</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Every surface designed<br/>for structured ideation.</h2>
 			</div>
 
@@ -672,10 +692,10 @@
 			<div class="grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-8 mb-14 cs-fade-up">
 				<div>
 					<div class="flex flex-wrap items-center gap-2.5 mb-8">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Research Signals</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Research Signals</span>
 						<span class="text-neutral-700">·</span>
 						{#each ['5-Screen Audit', '4-Stage Pipeline', 'Zero Token System'] as chip}
-							<span class="px-3 py-1 rounded-full border border-white/10 text-[9px] font-mono tracking-widest text-neutral-400 uppercase">{chip}</span>
+							<span class="px-3 py-1 rounded-full border border-white/10 text-label font-mono tracking-widest text-neutral-400 uppercase">{chip}</span>
 						{/each}
 					</div>
 					<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
@@ -688,7 +708,7 @@
 					<svg class="w-5 h-5 text-neutral-600 mb-4" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
 					<p class="text-sm text-neutral-300 leading-relaxed italic flex-1">"It has the potential to be something like Jira — but I can't figure out how to navigate between my task and the other features. And I can't tell who's working on what."</p>
 					<div class="mt-5 pt-4 border-t border-white/5">
-						<span class="text-[9px] font-mono tracking-widest text-neutral-500 uppercase">User research · Pre-redesign</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">User research · Pre-redesign</span>
 					</div>
 				</div>
 			</div>
@@ -699,79 +719,79 @@
 				<!-- CRITICAL 1: Pipeline steps -->
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/60 uppercase">Finding</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
+						<span class="text-label font-mono tracking-[0.3em] text-red-400/60 uppercase">Finding</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
 					</div>
 					<div>
 						<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">4</span>
 					</div>
 					<p class="text-xs text-red-200/60 leading-relaxed">Steps required to move a card from submission to review — each on a separate page with no persistent status indicator.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">Pipeline Friction</span>
+					<span class="text-label font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">Pipeline Friction</span>
 				</div>
 
 				<!-- CRITICAL 2: Zero tokens -->
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/60 uppercase">Finding</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
+						<span class="text-label font-mono tracking-[0.3em] text-red-400/60 uppercase">Finding</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
 					</div>
 					<div>
 						<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">0</span>
 					</div>
 					<p class="text-xs text-red-200/60 leading-relaxed">Shared design tokens in the original UI — colors, spacing, and radii were hand-coded per screen with no source of truth.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">No Source of Truth</span>
+					<span class="text-label font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">No Source of Truth</span>
 				</div>
 
 				<!-- HIGH 1: Pattern silos -->
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-orange-900/40" style="background: linear-gradient(135deg, #2a1200 0%, #1a0c00 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/60 uppercase">Finding</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
+						<span class="text-label font-mono tracking-[0.3em] text-orange-400/60 uppercase">Finding</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
 					</div>
 					<div>
 						<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">6+</span>
 					</div>
 					<p class="text-xs text-orange-200/60 leading-relaxed">Distinct visual patterns for buttons, inputs, and cards across the same product — each screen designed in isolation with no shared component language.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Pattern Silos</span>
+					<span class="text-label font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Pattern Silos</span>
 				</div>
 
 				<!-- HIGH 2: Missing social features -->
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-orange-900/40" style="background: linear-gradient(135deg, #2a1200 0%, #1a0c00 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/60 uppercase">Finding</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
+						<span class="text-label font-mono tracking-[0.3em] text-orange-400/60 uppercase">Finding</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
 					</div>
 					<div>
 						<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">2</span>
 					</div>
 					<p class="text-xs text-orange-200/60 leading-relaxed">Core visibility features absent at audit: contributor profile pages and per-idea member counts. Users couldn't see who created what or who was supporting it.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Missing Visibility</span>
+					<span class="text-label font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Missing Visibility</span>
 				</div>
 
 				<!-- MEDIUM 1: Evaluator load -->
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-white/5" style="background: linear-gradient(135deg, #141414 0%, #0e0e0e 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Finding</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-neutral-400 border border-neutral-600/40" style="background: rgba(115,115,115,0.12);">Medium</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Finding</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-neutral-400 border border-neutral-600/40" style="background: rgba(115,115,115,0.12);">Medium</span>
 					</div>
 					<div>
 						<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">30</span>
 					</div>
 					<p class="text-xs text-neutral-500 leading-relaxed">Total scoring inputs per idea evaluation — 5 criteria × 6-point scale, presented sequentially with no progress indicator or guided completion flow.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-600 uppercase mt-auto pt-2 border-t border-white/5">Evaluator Load</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-600 uppercase mt-auto pt-2 border-t border-white/5">Evaluator Load</span>
 				</div>
 
 				<!-- MEDIUM 2: Navigation depth -->
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-white/5" style="background: linear-gradient(135deg, #141414 0%, #0e0e0e 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Finding</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-neutral-400 border border-neutral-600/40" style="background: rgba(115,115,115,0.12);">Medium</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Finding</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-neutral-400 border border-neutral-600/40" style="background: rgba(115,115,115,0.12);">Medium</span>
 					</div>
 					<div>
 						<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">3×</span>
 					</div>
 					<p class="text-xs text-neutral-500 leading-relaxed">More navigation steps to switch between idea detail and the project board versus comparable Kanban tools. Context switching was the primary source of user drop-off.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-600 uppercase mt-auto pt-2 border-t border-white/5">Navigation Depth</span>
+					<span class="text-label font-mono tracking-[0.3em] text-neutral-600 uppercase mt-auto pt-2 border-t border-white/5">Navigation Depth</span>
 				</div>
 
 			</div>
@@ -784,7 +804,7 @@
 	<section class="bg-black px-6 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Three hypotheses.<br/>Three confirmed decisions.</h2>
 			</div>
 
@@ -795,7 +815,7 @@
 						<div class="flex flex-col md:flex-row md:items-start gap-4 md:gap-6">
 							<div class="shrink-0 flex items-center gap-2">
 								<div class="w-1.5 h-1.5 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></div>
-								<span class="text-[9px] font-bold font-mono tracking-[0.3em] text-portfolio-accent-vivid uppercase">Hypothesis</span>
+								<span class="text-label font-bold font-mono tracking-[0.3em] text-portfolio-accent-vivid uppercase">Hypothesis</span>
 							</div>
 							<div class="hidden md:block w-px h-10 bg-white/10 shrink-0"></div>
 							<p class="text-base font-semibold text-white leading-relaxed">Reducing card progression from 4 explicit steps to 2 — with inline status indicators — would eliminate workflow confusion and cut time-to-review.</p>
@@ -804,14 +824,14 @@
 					<div class="h-[3px] bg-portfolio-accent w-full"></div>
 					<div class="bg-neutral-900 px-8 md:px-12 pt-8 pb-7 grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10">
 						<div class="space-y-4">
-							<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">What changed</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What changed</span>
 							{#each [
 								{ n: '01', action: 'Collapsed 4-step flow to 2 explicit stages', detail: 'Submission → In Review. Status surfaced inline on the card itself, no external doc needed.' },
 								{ n: '02', action: 'Visual stage pipeline on Idea Detail page', detail: 'Pre-Validation → EH Program → Approval Case → Incorporation — always visible at the top.' },
 								{ n: '03', action: 'Persistent "Ideation Stages" panel on every idea', detail: 'Progress tracker with team assignment and evaluation count visible without scrolling.' },
 							] as s}
 								<div class="flex gap-4">
-									<span class="text-neutral-600 text-[11px] font-black font-mono shrink-0 mt-0.5">{s.n}</span>
+									<span class="text-neutral-600 text-label font-black font-mono shrink-0 mt-0.5">{s.n}</span>
 									<div>
 										<p class="text-sm font-bold text-neutral-200 leading-snug mb-1">{s.action}</p>
 										<p class="text-xs text-neutral-500 leading-relaxed">{s.detail}</p>
@@ -820,17 +840,17 @@
 							{/each}
 						</div>
 						<div>
-							<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Result</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Result</span>
 							<div class="grid grid-cols-2 gap-3 mb-4">
 								<div class="bg-neutral-950 rounded-xl px-4 py-4 border border-neutral-800">
 									<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">−40%</span>
 									<span class="text-xs font-semibold text-white block mt-1">Steps to review</span>
-									<span class="text-[10px] text-neutral-500">4 → 2 stages</span>
+									<span class="text-label text-neutral-500">4 → 2 stages</span>
 								</div>
 								<div class="bg-neutral-950 rounded-xl px-4 py-4 border border-neutral-800">
 									<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">Zero</span>
 									<span class="text-xs font-semibold text-white block mt-1">Support tickets</span>
-									<span class="text-[10px] text-neutral-500">"where's my card?"</span>
+									<span class="text-label text-neutral-500">"where's my card?"</span>
 								</div>
 							</div>
 							<div class="flex items-start gap-3 bg-green-950/50 border border-green-800/40 rounded-xl px-4 py-3">
@@ -847,7 +867,7 @@
 						<div class="flex flex-col md:flex-row md:items-start gap-4 md:gap-6">
 							<div class="shrink-0 flex items-center gap-2">
 								<div class="w-1.5 h-1.5 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></div>
-								<span class="text-[9px] font-bold font-mono tracking-[0.3em] text-portfolio-accent-vivid uppercase">Hypothesis</span>
+								<span class="text-label font-bold font-mono tracking-[0.3em] text-portfolio-accent-vivid uppercase">Hypothesis</span>
 							</div>
 							<div class="hidden md:block w-px h-10 bg-white/10 shrink-0"></div>
 							<p class="text-base font-semibold text-white leading-relaxed">Separating brand tokens from structural components would let enterprise clients deploy Ideajam under their own identity — zero engineering rework post-handoff.</p>
@@ -856,14 +876,14 @@
 					<div class="h-[3px] bg-portfolio-accent w-full"></div>
 					<div class="bg-neutral-900 px-8 md:px-12 pt-8 pb-7 grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10">
 						<div class="space-y-4">
-							<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">What changed</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What changed</span>
 							{#each [
 								{ n: '01', action: 'Two-layer token system in Figma', detail: 'Default Colourstyle layer (brand) fully decoupled from the component structure layer. Swap one, the other stays intact.' },
 								{ n: '02', action: 'NBT white-label variant shipped as a parallel file', detail: 'Enterprise clients received a second Figma handoff with their palette applied — no structural changes required.' },
 								{ n: '03', action: 'Rounded corner + shadow system standardised', detail: '6px card, 4px normal, 40px radius buttons — documented and applied consistently across every component.' },
 							] as s}
 								<div class="flex gap-4">
-									<span class="text-neutral-600 text-[11px] font-black font-mono shrink-0 mt-0.5">{s.n}</span>
+									<span class="text-neutral-600 text-label font-black font-mono shrink-0 mt-0.5">{s.n}</span>
 									<div>
 										<p class="text-sm font-bold text-neutral-200 leading-snug mb-1">{s.action}</p>
 										<p class="text-xs text-neutral-500 leading-relaxed">{s.detail}</p>
@@ -872,17 +892,17 @@
 							{/each}
 						</div>
 						<div>
-							<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Result</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Result</span>
 							<div class="grid grid-cols-2 gap-3 mb-4">
 								<div class="bg-neutral-950 rounded-xl px-4 py-4 border border-neutral-800">
 									<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">0</span>
 									<span class="text-xs font-semibold text-white block mt-1">Custom requests</span>
-									<span class="text-[10px] text-neutral-500">post-deployment</span>
+									<span class="text-label text-neutral-500">post-deployment</span>
 								</div>
 								<div class="bg-neutral-950 rounded-xl px-4 py-4 border border-neutral-800">
 									<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">Day 1</span>
 									<span class="text-xs font-semibold text-white block mt-1">Deployed</span>
-									<span class="text-[10px] text-neutral-500">no rework</span>
+									<span class="text-label text-neutral-500">no rework</span>
 								</div>
 							</div>
 							<div class="flex items-start gap-3 bg-green-950/50 border border-green-800/40 rounded-xl px-4 py-3">
@@ -899,7 +919,7 @@
 						<div class="flex flex-col md:flex-row md:items-start gap-4 md:gap-6">
 							<div class="shrink-0 flex items-center gap-2">
 								<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-								<span class="text-[9px] font-bold font-mono tracking-[0.3em] text-neutral-500 uppercase">Hypothesis</span>
+								<span class="text-label font-bold font-mono tracking-[0.3em] text-neutral-500 uppercase">Hypothesis</span>
 							</div>
 							<div class="hidden md:block w-px h-10 bg-white/10 shrink-0"></div>
 							<p class="text-base font-semibold text-white leading-relaxed">Surfacing cumulative innovation scores inline — visible on the idea card — would reduce evaluator fatigue and increase scoring completion rates per idea.</p>
@@ -908,14 +928,14 @@
 					<div class="h-[3px] bg-neutral-700 w-full"></div>
 					<div class="bg-neutral-900 px-8 md:px-12 pt-8 pb-7 grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10">
 						<div class="space-y-4">
-							<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase">What shipped</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What shipped</span>
 							{#each [
 								{ n: '01', action: '5-dimension scoring panel', detail: 'Innovation Degree, Feasibility, Viability, Strategic Fit, Sustainable Impact — each on a 1–6 scale.' },
 								{ n: '02', action: 'Cumulative aggregate score surface', detail: 'Single score (e.g. 4.3) visible on the idea detail and on the card in grid view.' },
 								{ n: '03', action: 'Evaluation progress counter', detail: '"6 out of 8 evaluated this idea" — gives social proof and creates completion pressure.' },
 							] as s}
 								<div class="flex gap-4">
-									<span class="text-neutral-600 text-[11px] font-black font-mono shrink-0 mt-0.5">{s.n}</span>
+									<span class="text-neutral-600 text-label font-black font-mono shrink-0 mt-0.5">{s.n}</span>
 									<div>
 										<p class="text-sm font-bold text-neutral-200 leading-snug mb-1">{s.action}</p>
 										<p class="text-xs text-neutral-500 leading-relaxed">{s.detail}</p>
@@ -924,7 +944,7 @@
 							{/each}
 						</div>
 						<div>
-							<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Status</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Status</span>
 							<div class="bg-neutral-950 rounded-xl px-5 py-4 border border-neutral-800 mb-4">
 								<span class="text-sm font-bold text-neutral-200 block mb-1">Tested at launch</span>
 								<p class="text-xs text-neutral-500 leading-relaxed">Scoring completion improved in early enterprise cohorts. A forced-rank system would have been a stronger test — this is the main design regret (see Reflection).</p>
@@ -946,7 +966,7 @@
 	<section class="bg-black px-6 pb-28">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Interactions</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Interactions</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Motion-first,<br/>keyboard-accessible.</h2>
 			</div>
 			<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -972,11 +992,11 @@
 						<!-- default tip — fades when hovered -->
 						<div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-black/55 backdrop-blur-sm rounded-full px-2.5 py-1.5 group-hover:opacity-0 transition-opacity duration-200 pointer-events-none">
 							<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
-							<span class="text-[9px] text-white/60 font-mono tracking-wider">Click to expand</span>
+							<span class="text-label text-white/60 font-mono tracking-wider">Click to expand</span>
 						</div>
 					</button>
 					<div class="px-5 py-4 border-t border-white/5">
-						<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Main Design Elements</p>
+						<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Main Design Elements</p>
 						<p class="text-sm text-neutral-400 leading-relaxed">Core layout, card structure, and primary navigation patterns.</p>
 					</div>
 				</div>
@@ -1000,11 +1020,11 @@
 						</div>
 						<div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-black/55 backdrop-blur-sm rounded-full px-2.5 py-1.5 group-hover:opacity-0 transition-opacity duration-200 pointer-events-none">
 							<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
-							<span class="text-[9px] text-white/60 font-mono tracking-wider">Click to expand</span>
+							<span class="text-label text-white/60 font-mono tracking-wider">Click to expand</span>
 						</div>
 					</button>
 					<div class="px-5 py-4 border-t border-white/5">
-						<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Create + Reply Thread</p>
+						<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Create + Reply Thread</p>
 						<p class="text-sm text-neutral-400 leading-relaxed">Idea creation flow, FAQ modal, and threaded discussion replies.</p>
 					</div>
 				</div>
@@ -1028,11 +1048,11 @@
 						</div>
 						<div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-black/55 backdrop-blur-sm rounded-full px-2.5 py-1.5 group-hover:opacity-0 transition-opacity duration-200 pointer-events-none">
 							<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
-							<span class="text-[9px] text-white/60 font-mono tracking-wider">Click to expand</span>
+							<span class="text-label text-white/60 font-mono tracking-wider">Click to expand</span>
 						</div>
 					</button>
 					<div class="px-5 py-4 border-t border-white/5">
-						<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Mobile View</p>
+						<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Mobile View</p>
 						<p class="text-sm text-neutral-400 leading-relaxed">Responsive layout adapted for mobile-first users in the field.</p>
 					</div>
 				</div>
@@ -1052,7 +1072,7 @@
 				<div class="flex flex-col md:flex-row gap-12 md:gap-24 cs-fade-up">
 					<div class="md:w-1/3">
 						<div class="sticky top-32">
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">01</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">01</span>
 							<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Problem</h2>
 						</div>
 					</div>
@@ -1062,18 +1082,18 @@
 						<div class="grid grid-cols-3 gap-3">
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-[clamp(1.5rem,3vw,2.2rem)] font-black text-neutral-900 block leading-none mb-2">4</span>
-								<span class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase block">Pipeline Steps</span>
-								<span class="text-[10px] text-neutral-400 block mt-1 leading-snug">to move a card to review</span>
+								<span class="text-label font-mono tracking-wide sm:tracking-widest break-words text-neutral-400 uppercase block">Pipeline Steps</span>
+								<span class="text-label text-neutral-400 block mt-1 leading-snug">to move a card to review</span>
 							</div>
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-[clamp(1.5rem,3vw,2.2rem)] font-black text-neutral-900 block leading-none mb-2">6+</span>
-								<span class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase block">Pattern Silos</span>
-								<span class="text-[10px] text-neutral-400 block mt-1 leading-snug">no shared component language</span>
+								<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block">Pattern Silos</span>
+								<span class="text-label text-neutral-400 block break-words mt-1 leading-snug">no shared component language</span>
 							</div>
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-[clamp(1.5rem,3vw,2.2rem)] font-black text-neutral-900 block leading-none mb-2">0</span>
-								<span class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase block">Design Tokens</span>
-								<span class="text-[10px] text-neutral-400 block mt-1 leading-snug">colors hand-coded per screen</span>
+								<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block">Design Tokens</span>
+								<span class="text-label text-neutral-400 block mt-1 leading-snug">colors hand-coded per screen</span>
 							</div>
 						</div>
 					</div>
@@ -1083,7 +1103,7 @@
 				<div class="flex flex-col md:flex-row gap-12 md:gap-24 cs-fade-up">
 					<div class="md:w-1/3">
 						<div class="sticky top-32">
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">02</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">02</span>
 							<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">Process<br/>&amp;&nbsp;Strategy</h2>
 						</div>
 					</div>
@@ -1092,21 +1112,21 @@
 						<!-- 3-phase process steps -->
 						<div class="flex flex-col gap-3">
 							<div class="flex gap-5 items-start border border-neutral-100 rounded-2xl p-5 hover:border-neutral-300 transition-colors duration-300">
-								<span class="text-[10px] font-black font-mono text-neutral-300 shrink-0 mt-0.5 w-5">01</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5 w-5">01</span>
 								<div>
 									<h4 class="text-sm font-bold text-neutral-900 mb-1.5">Discovery &amp; Audit</h4>
 									<p class="text-sm text-neutral-500 leading-relaxed">Mapped user-reported friction against 5 key screens. Catalogued <strong class="text-neutral-700 font-semibold">6+ inconsistent UI patterns</strong> and identified 2 missing visibility features — contributor profiles and per-idea member metrics.</p>
 								</div>
 							</div>
 							<div class="flex gap-5 items-start border border-neutral-100 rounded-2xl p-5 hover:border-neutral-300 transition-colors duration-300">
-								<span class="text-[10px] font-black font-mono text-neutral-300 shrink-0 mt-0.5 w-5">02</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5 w-5">02</span>
 								<div>
 									<h4 class="text-sm font-bold text-neutral-900 mb-1.5">Pipeline Architecture</h4>
 									<p class="text-sm text-neutral-500 leading-relaxed">Collapsed the <strong class="text-neutral-700 font-semibold">4-stage card flow to 2 explicit stages</strong> with inline status visible on every card — eliminating the need for external documentation to track where an idea was in review.</p>
 								</div>
 							</div>
 							<div class="flex gap-5 items-start border border-neutral-100 rounded-2xl p-5 hover:border-neutral-300 transition-colors duration-300">
-								<span class="text-[10px] font-black font-mono text-neutral-300 shrink-0 mt-0.5 w-5">03</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5 w-5">03</span>
 								<div>
 									<h4 class="text-sm font-bold text-neutral-900 mb-1.5">Token System &amp; Handoff</h4>
 									<p class="text-sm text-neutral-500 leading-relaxed">Built a two-layer token architecture in Figma — brand palette fully decoupled from structural components. Delivered a white-label variant that <strong class="text-neutral-700 font-semibold">enterprise clients deployed on Day 1</strong> without a single engineering modification.</p>
@@ -1120,7 +1140,7 @@
 				<div class="flex flex-col md:flex-row gap-12 md:gap-24 cs-fade-up">
 					<div class="md:w-1/3">
 						<div class="sticky top-32">
-							<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">03</span>
+							<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">03</span>
 							<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Solution</h2>
 						</div>
 					</div>
@@ -1129,14 +1149,14 @@
 						<!-- Before → After comparison table -->
 						<div class="border border-neutral-200 rounded-2xl overflow-hidden">
 							<div class="grid grid-cols-[1fr_120px_140px] border-b border-neutral-200 bg-neutral-50 px-5 py-2.5">
-								<span class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase">What changed</span>
-								<span class="text-[8px] font-mono tracking-widest text-[#C40E0B] uppercase">Before</span>
-								<span class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase">After</span>
+								<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">What changed</span>
+								<span class="text-label font-mono tracking-widest text-[#C40E0B] uppercase">Before</span>
+								<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">After</span>
 							</div>
 							<div class="grid grid-cols-[1fr_120px_140px] items-center px-5 py-4 border-b border-neutral-100">
 								<span class="text-sm font-medium text-neutral-600">Card progression</span>
 								<span class="text-sm font-bold text-neutral-300 line-through">4 stages</span>
-								<span class="text-sm font-bold text-neutral-900">2 stages <span class="text-[10px] font-mono text-portfolio-success">−40%</span></span>
+								<span class="text-sm font-bold text-neutral-900">2 stages <span class="text-label font-mono text-portfolio-success">−40%</span></span>
 							</div>
 							<div class="grid grid-cols-[1fr_120px_140px] items-center px-5 py-4 border-b border-neutral-100">
 								<span class="text-sm font-medium text-neutral-600">Token system</span>
@@ -1159,7 +1179,7 @@
 
 				<!-- Features Shipped -->
 				<div class="cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">04 — Features Shipped</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">04 — Features Shipped</span>
 					<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95] mb-12">What got<br/>built.</h2>
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 						{#each features as feat}
@@ -1175,7 +1195,7 @@
 				<!-- Outcome -->
 				<div class="cs-fade-up">
 					<div class="bg-neutral-950 rounded-bento p-10 md:p-16">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-6">05 — Outcome</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-6">05 — Outcome</span>
 						<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-[0.95] mb-8">Results.</h2>
 						<p class="text-xl md:text-2xl font-light text-neutral-400 leading-relaxed mb-16 max-w-3xl">{project.outcome}</p>
 						<div class="grid grid-cols-1 sm:grid-cols-3 gap-5 border-t border-white/5 pt-10">
@@ -1191,7 +1211,7 @@
 
 				<!-- Design System -->
 				<div class="cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">06 — Design System</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">06 — Design System</span>
 					<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95] mb-12">Design<br/>System</h2>
 					<div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5 cs-grid-stagger">
 						<CsImageCard
@@ -1233,7 +1253,7 @@
 
 				<!-- User Flow Research Artifact -->
 				<div class="cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">07 — Research Artifact</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-3">07 — Research Artifact</span>
 					<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95] mb-4">User<br/>Flow</h2>
 					<p class="text-lg md:text-xl text-neutral-500 leading-relaxed mb-10 max-w-xl">Authentication and onboarding flow mapped before any visual design began — sign in, sign up, and credential recovery paths documented to surface where drop-off risk was highest.</p>
 					<figure class="rounded-3xl overflow-hidden border border-neutral-100">
@@ -1249,7 +1269,7 @@
 							<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
 							<div class="img-preview-badge">
 								<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
-								<span class="text-[9px] text-white/60 font-mono tracking-wider">View full image</span>
+								<span class="text-label text-white/60 font-mono tracking-wider">View full image</span>
 							</div>
 						</button>
 					</figure>
@@ -1260,13 +1280,13 @@
 					<div class="bg-neutral-950 rounded-bento p-10 md:p-14">
 						<div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 mb-12">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-6">08 — Reflection</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-6">08 — Reflection</span>
 								<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-[0.95]">What I'd do<br/>differently.</h2>
 							</div>
 							<!-- Decorative anchor number -->
 							<div class="flex flex-col items-end shrink-0 lg:pt-2">
 								<span class="text-[80px] lg:text-[110px] font-black leading-none select-none" style="color: rgba(255,255,255,0.04);">30</span>
-								<span class="text-[9px] font-mono tracking-widest text-neutral-700 uppercase -mt-2">inputs per evaluation</span>
+								<span class="text-label font-mono tracking-widest text-neutral-700 uppercase -mt-2">inputs per evaluation</span>
 							</div>
 						</div>
 
@@ -1276,14 +1296,14 @@
 							<div class="bg-white/3 rounded-2xl p-7 border border-white/5 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-portfolio-error shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-error/70 uppercase">What shipped</span>
+									<span class="text-label font-mono tracking-[0.3em] text-portfolio-error/70 uppercase">What shipped</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">30 scoring inputs<br/>per idea.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">5 criteria × 6-point scale, presented sequentially with no progress indicator. Evaluators completed the form but reported decision fatigue — especially on ideas with large team counts where everyone was expected to score independently.</p>
 								<div class="mt-6 pt-5 border-t border-white/5">
 									<div class="flex items-center gap-2 mb-3">
 										<div class="w-1.5 h-1.5 rounded-full bg-portfolio-success shrink-0"></div>
-										<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-success/70 uppercase">What I'd ship instead</span>
+										<span class="text-label font-mono tracking-[0.3em] text-portfolio-success/70 uppercase">What I'd ship instead</span>
 									</div>
 									<p class="text-sm text-neutral-400 leading-relaxed">A forced-rank model — drag 5 criteria into priority order rather than scoring each on a scale. One decision instead of thirty. Faster signal, no number fatigue, more consistent cross-evaluator results.</p>
 								</div>
@@ -1293,14 +1313,14 @@
 							<div class="bg-white/3 rounded-2xl p-7 border border-white/5 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-portfolio-error shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-error/70 uppercase">Design sequence regret</span>
+									<span class="text-label font-mono tracking-[0.3em] text-portfolio-error/70 uppercase">Design sequence regret</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">Evaluation panel<br/>came too late.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">The scoring UI was designed after the Kanban structure was already locked — it inherited the card pipeline's logic without its own usability pass. The 1–6 scale was never pressure-tested in isolation before handoff. The task-completion improvement was real, but the evaluator fatigue issue was always there and went unresolved.</p>
 								<div class="mt-6 pt-5 border-t border-white/5">
 									<div class="flex items-center gap-2 mb-3">
 										<div class="w-1.5 h-1.5 rounded-full bg-portfolio-success shrink-0"></div>
-										<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-success/70 uppercase">What I'd do instead</span>
+										<span class="text-label font-mono tracking-[0.3em] text-portfolio-success/70 uppercase">What I'd do instead</span>
 									</div>
 									<p class="text-sm text-neutral-400 leading-relaxed">Run a dedicated usability session on the scoring flow independently — before any visual design begins. Even a paper prototype with 5 evaluators would have surfaced the sequential fatigue early enough to change the model.</p>
 								</div>

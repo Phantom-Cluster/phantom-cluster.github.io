@@ -1,3 +1,7 @@
+<svelte:head>
+	<meta name="robots" content="noindex, nofollow" />
+</svelte:head>
+
 <section class="min-h-screen bg-[#050505] p-6 md:p-12 font-sans text-white">
   <div class="max-w-5xl mx-auto space-y-12">
 

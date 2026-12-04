@@ -56,7 +56,7 @@
 				
 				<div class="flex flex-wrap gap-2 pt-2">
 					{#each project.tags as tag}
-						<Badge variant="secondary" class="font-semibold bg-neutral-100 border border-neutral-200 text-neutral-500 hover:text-primary hover:border-primary/30 transition-all rounded-lg text-[10px] py-1">
+						<Badge variant="secondary" class="font-semibold bg-neutral-100 border border-neutral-200 text-neutral-500 hover:text-primary hover:border-primary/30 transition-all rounded-lg text-label py-1">
 							{tag}
 						</Badge>
 					{/each}

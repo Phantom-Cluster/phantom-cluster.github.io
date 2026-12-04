@@ -62,7 +62,6 @@
 </script>
 
 <svelte:head>
-	<title>Spotify Redesign Concept | Hitanshu Sahu</title>
 </svelte:head>
 
 <LightboxModal bind:modalImg />
@@ -78,19 +77,19 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Concept — Music App Interaction Design</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — Music App Interaction Design</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
-					<a href={BEHANCE_URL} target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#1DB954]/40 bg-[#1DB954]/5 text-[9px] font-mono tracking-widest text-[#1DB954] uppercase hover:border-[#1DB954]/70 hover:bg-[#1DB954]/10 transition-colors">Behance ↗</a>
-					<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">2018</span>
+					<a href={BEHANCE_URL} target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#1DB954]/40 bg-[#1DB954]/5 text-label font-mono tracking-widest text-[#1DB954] uppercase hover:border-[#1DB954]/70 hover:bg-[#1DB954]/10 transition-colors">Behance ↗</a>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2018</span>
 				</div>
 			</div>
 
 			<!-- Title + sidebar -->
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Spotify</p>
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Spotify</p>
 					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						The Project<br/>
 						<span class="text-neutral-300">That Started</span><br/>
@@ -98,30 +97,30 @@
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
 				</div>
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Year</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Year</span>
 						<span class="text-sm font-semibold text-neutral-800">2018</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
 						<span class="text-sm font-semibold text-neutral-800">Adobe Photoshop · InVision Studio</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
 						<span class="text-sm font-semibold text-neutral-800">Concept / Personal</span>
 					</div>
 					<div class="pt-5 border-t border-neutral-100">
 						<a href={BEHANCE_URL} target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-portfolio-accent hover:underline">
-							<span class="text-[9px] font-mono tracking-widest uppercase">View on Behance</span>
+							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
 						</a>
 					</div>
@@ -131,25 +130,25 @@
 			<!-- 3-col impact ledger -->
 			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Behance Views</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Behance Views</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">351</span>
 					</div>
-					<span class="text-[9px] text-neutral-400 font-mono block mt-1">8 appreciations</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">8 appreciations</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">First Prototype</span>
+					<span class="text-label font-mono tracking-[0.1em] sm:tracking-[0.22em] break-words text-neutral-400 uppercase block mb-2">First Prototype</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">InVision</span>
 					</div>
-					<span class="text-[9px] text-neutral-400 font-mono block mt-1">Before the first job</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">Before the first job</span>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">What It Opened</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">What It Opened</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">Themeisle</span>
 					</div>
-					<span class="text-[9px] text-neutral-400 font-mono block mt-1">First professional role</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">First professional role</span>
 				</div>
 			</div>
 
@@ -158,7 +157,7 @@
 				<div class="space-y-6">
 					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
 					<div class="border-l-2 border-neutral-200 pl-5">
-						<p class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase mb-2">Why Spotify</p>
+						<p class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase mb-2">Why Spotify</p>
 						<p class="text-sm text-neutral-500 leading-relaxed">I've loved Spotify since 2011. It wasn't available in my country then, so I used a VPN just to get in — and from the first session, I was hooked. Music was always there; now it had a home that understood it.</p>
 					</div>
 				</div>
@@ -180,7 +179,7 @@
 					<div class="lg:col-span-8 sp-wrap cs-fade-up" style="border-radius: 2rem;">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 p-10 lg:p-14 flex flex-col justify-between" style="border-radius: calc(2rem - 1px);">
-							<p class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · First InVision Studio Prototype · 2018</p>
+							<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · First InVision Studio Prototype · 2018</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								Built to learn. <span class="text-shimmer-white">Ended up opening the first door.</span>
 							</h2>
@@ -190,16 +189,16 @@
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 p-10 flex flex-col justify-between" style="border-radius: calc(2rem - 1px);">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
 								<span class="text-4xl font-black tracking-tighter text-white">Spotify</span>
 							</div>
 							<div class="space-y-3">
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
 									<span class="text-sm font-semibold text-neutral-300">Concept · Published on Behance</span>
 								</div>
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Platform</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Platform</span>
 									<span class="text-sm font-semibold text-neutral-300">Mobile · iOS</span>
 								</div>
 							</div>
@@ -213,7 +212,7 @@
 					<div class="lg:col-span-4 sp-wrap" style="border-radius: 1.5rem;">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 p-8 flex flex-col justify-between gap-8" style="border-radius: calc(1.5rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase">Behance Discovery</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase">Behance Discovery</span>
 							<div>
 								<div class="flex items-baseline gap-2 mb-2">
 									<span class="text-6xl font-black tracking-tight text-white leading-none">351</span>
@@ -228,8 +227,8 @@
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 p-8 flex flex-col justify-between gap-10" style="border-radius: calc(1.5rem - 1px);">
 							<div class="flex items-center justify-between">
-								<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase">First Prototype</span>
-								<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-600 uppercase">InVision Studio · 2018</span>
+								<span class="text-label font-mono tracking-[0.1em] sm:tracking-[0.22em] break-words text-neutral-500 uppercase">First Prototype</span>
+								<span class="text-label font-mono tracking-[0.22em] text-neutral-600 uppercase">InVision Studio · 2018</span>
 							</div>
 							<div>
 								<p class="text-3xl lg:text-4xl font-black text-white leading-[1.05] tracking-tight mb-4">Before a job. Before a team.<br/>Before professional tools.</p>
@@ -247,7 +246,7 @@
 							<div class="p-8 flex flex-col gap-4">
 								<div class="flex items-center gap-2">
 									<div class="w-1.5 h-1.5 rounded-full bg-[#1DB954] animate-pulse"></div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-[#1DB954]/70 uppercase">Outcome</span>
+									<span class="text-label font-mono tracking-[0.25em] text-[#1DB954]/70 uppercase">Outcome</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug">No interview. No application. <span class="text-[#1DB954]">Just one Figma trial — and the job was mine.</span></p>
 								<p class="text-sm text-neutral-500 leading-relaxed max-w-2xl">Themeisle reached out after finding this on Behance and asked me to show my potential. I shared this project. They gave me one trial in Figma. That was it — no interview, no rounds, no waiting. That role led to WPMU DEV, which led to everything after.</p>
@@ -255,7 +254,7 @@
 							<div class="hidden md:flex items-center justify-center px-10 border-l border-[#1DB954]/10">
 								<div class="text-center flex flex-col items-center gap-3">
 									<img src="/images/themeisle-icon.webp" alt="Themeisle" class="w-12 h-12 rounded-xl object-contain" />
-									<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">Themeisle</span>
+									<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Themeisle</span>
 								</div>
 							</div>
 						</div>
@@ -269,7 +268,7 @@
 		<section class="bg-black px-6 pt-4 pb-24">
 			<div class="max-w-7xl mx-auto">
 				<div class="mb-12 cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
 					<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">From buried controls<br/>to a focused listening surface.</h2>
 				</div>
 				<div class="grid grid-cols-1 md:grid-cols-2 gap-5 cs-fade-up">
@@ -277,7 +276,7 @@
 					<div class="rounded-3xl overflow-hidden border border-white/5 bg-neutral-950 flex flex-col">
 						<div class="px-5 py-3 border-b border-white/5 flex items-center gap-2.5">
 							<span class="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0"></span>
-							<span class="text-[10px] font-mono tracking-widest text-[#EF4444] uppercase">Before — The Problem</span>
+							<span class="text-label font-mono tracking-widest text-[#EF4444] uppercase">Before — The Problem</span>
 						</div>
 						<div class="p-8 flex-1 flex flex-col gap-5">
 							<h3 class="text-xl font-black text-white leading-snug">Queue buried. Context missing.<br/>Browsing breaks the session.</h3>
@@ -286,7 +285,7 @@
 								{#each [{ n: '3+', label: 'Taps to queue' }, { n: '0', label: 'Session context' }, { n: '∞', label: 'Broken flows' }] as s}
 									<div class="text-center">
 										<span class="text-2xl font-black text-white block leading-none mb-1">{s.n}</span>
-										<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
+										<span class="text-label font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
 									</div>
 								{/each}
 							</div>
@@ -296,7 +295,7 @@
 					<div class="rounded-3xl overflow-hidden border border-white/5 bg-neutral-950 flex flex-col">
 						<div class="px-5 py-3 border-b border-white/5 flex items-center gap-2.5">
 							<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0 animate-pulse"></span>
-							<span class="text-[10px] font-mono tracking-widest text-emerald-400 uppercase">After — Redesigned</span>
+							<span class="text-label font-mono tracking-widest text-emerald-400 uppercase">After — Redesigned</span>
 						</div>
 						<div class="p-8 flex-1 flex flex-col gap-5">
 							<h3 class="text-xl font-black text-white leading-snug">Queue surfaced. Session anchored.<br/>Browse stays contextual.</h3>
@@ -305,7 +304,7 @@
 								{#each [{ n: '1', label: 'Tap to queue' }, { n: '4', label: 'Screens built' }, { n: '1', label: 'Session anchor' }] as s}
 									<div class="text-center">
 										<span class="text-2xl font-black text-emerald-400 block leading-none mb-1">{s.n}</span>
-										<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
+										<span class="text-label font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
 									</div>
 								{/each}
 							</div>
@@ -319,33 +318,33 @@
 		<section class="bg-black px-6 pb-24">
 			<div class="max-w-7xl mx-auto">
 				<div class="mb-12 cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
 					<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Three friction points.<br/>Four screens redesigned around them.</h2>
 				</div>
 				<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 cs-fade-up">
 					<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 						<div class="flex items-center gap-2 mb-1">
-							<span class="text-[8px] font-mono tracking-widest text-red-500/80 uppercase px-2 py-0.5 rounded-full border border-red-500/20 bg-red-500/5">Critical</span>
+							<span class="text-label font-mono tracking-widest text-red-500/80 uppercase px-2 py-0.5 rounded-full border border-red-500/20 bg-red-500/5">Critical</span>
 						</div>
 						<span class="text-5xl font-black text-white/90 leading-none tracking-tight">3+</span>
 						<p class="text-sm text-neutral-400 leading-relaxed">Taps required to access the queue from the now-playing view — a core feature buried behind UI layers.</p>
-						<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest mt-auto">Queue Accessibility</span>
+						<span class="text-label font-mono text-neutral-600 uppercase tracking-widest mt-auto">Queue Accessibility</span>
 					</div>
 					<div class="rounded-2xl p-6 flex flex-col gap-3 border border-orange-900/40" style="background: linear-gradient(135deg, #2a1200 0%, #1a0c00 100%);">
 						<div class="flex items-center gap-2 mb-1">
-							<span class="text-[8px] font-mono tracking-widest text-orange-500/80 uppercase px-2 py-0.5 rounded-full border border-orange-500/20 bg-orange-500/5">High</span>
+							<span class="text-label font-mono tracking-widest text-orange-500/80 uppercase px-2 py-0.5 rounded-full border border-orange-500/20 bg-orange-500/5">High</span>
 						</div>
 						<span class="text-5xl font-black text-white/90 leading-none tracking-tight">0</span>
 						<p class="text-sm text-neutral-400 leading-relaxed">Upcoming track context shown in the now-playing view — no way to know what comes next without opening the queue.</p>
-						<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest mt-auto">Session Context</span>
+						<span class="text-label font-mono text-neutral-600 uppercase tracking-widest mt-auto">Session Context</span>
 					</div>
 					<div class="rounded-2xl p-6 flex flex-col gap-3 border border-white/5" style="background: linear-gradient(135deg, #141414 0%, #0e0e0e 100%);">
 						<div class="flex items-center gap-2 mb-1">
-							<span class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase px-2 py-0.5 rounded-full border border-neutral-700/40 bg-neutral-800/40">Medium</span>
+							<span class="text-label font-mono tracking-widest text-neutral-500 uppercase px-2 py-0.5 rounded-full border border-neutral-700/40 bg-neutral-800/40">Medium</span>
 						</div>
 						<span class="text-5xl font-black text-white/90 leading-none tracking-tight">↯</span>
 						<p class="text-sm text-neutral-400 leading-relaxed">Opening Browse or Artist pages fully interrupted the listening session — no way back without losing context.</p>
-						<span class="text-[9px] font-mono text-neutral-600 uppercase tracking-widest mt-auto">Browse Continuity</span>
+						<span class="text-label font-mono text-neutral-600 uppercase tracking-widest mt-auto">Browse Continuity</span>
 					</div>
 				</div>
 			</div>
@@ -358,7 +357,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Home</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Home</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Your listening session,<br/>centred.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The Home screen anchors the experience on what you're playing right now — not editorial content, not recommendations, not social activity. The current session is the hero: album art dominates, playback controls are immediate, and the queue is one tap away instead of three.</p>
 				</div>
@@ -369,11 +368,11 @@
 				</ul>
 			</div>
 			<div class="bg-neutral-100 rounded-3xl p-4 lg:p-8">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-4 pl-1">Home Screen</p>
+				<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4 pl-1">Home Screen</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/spotify/home.webp', 'Spotify Redesign — Home Screen')} aria-label="Preview Home Screen">
 					<img src="/images/projects/spotify/home.webp" alt="Spotify Redesign — Home Screen" class="w-full block" loading="lazy" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -384,7 +383,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Browse</span>
+					<span class="text-label font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Browse</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-white tracking-tight leading-[0.93] mb-5">Discovery that doesn't<br/>interrupt the music.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The original Browse pulled you completely out of your session. The redesigned Browse keeps the current track persistent at the bottom, so exploring new music never means losing your place. Categories are editorial — curated by mood, activity, and listening context rather than pure genre grids.</p>
 				</div>
@@ -395,11 +394,11 @@
 				</ul>
 			</div>
 			<div class="bg-[#111111] rounded-3xl p-4 lg:p-8 border border-white/5">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-600 uppercase mb-4 pl-1">Browse Screen</p>
+				<p class="text-label font-mono tracking-widest text-neutral-600 uppercase mb-4 pl-1">Browse Screen</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/spotify/browse.webp', 'Spotify Redesign — Browse Screen')} aria-label="Preview Browse Screen">
 					<img src="/images/projects/spotify/browse.webp" alt="Spotify Redesign — Browse Screen" class="w-full block" loading="lazy" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -410,7 +409,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Artist</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Artist</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Context for<br/>what you're hearing.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">Artist pages previously felt like a full destination — navigating to them meant fully leaving your session. The redesigned Artist page is session-aware: the header shows the artist you're currently listening to, and the layout surfaces popular tracks, albums, and related artists in a hierarchy that encourages exploration without loss of context.</p>
 				</div>
@@ -421,11 +420,11 @@
 				</ul>
 			</div>
 			<div class="bg-neutral-100 rounded-3xl p-4 lg:p-8">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-4 pl-1">Artist Screen</p>
+				<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4 pl-1">Artist Screen</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/spotify/artist.webp', 'Spotify Redesign — Artist Screen')} aria-label="Preview Artist Screen">
 					<img src="/images/projects/spotify/artist.webp" alt="Spotify Redesign — Artist Screen" class="w-full block" loading="lazy" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -436,7 +435,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 04 — Profile</span>
+					<span class="text-label font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 04 — Profile</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-white tracking-tight leading-[0.93] mb-5">Your listening<br/>history, visible.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The Profile screen was an afterthought in the original — a thin settings-adjacent page with little personality. The redesign makes listening history the primary content: recently played, top artists, and playlists created are all surfaced in a personal listening digest that reflects actual use rather than generic account management.</p>
 				</div>
@@ -447,11 +446,11 @@
 				</ul>
 			</div>
 			<div class="bg-[#111111] rounded-3xl p-4 lg:p-8 border border-white/5">
-				<p class="text-[8px] font-mono tracking-widest text-neutral-600 uppercase mb-4 pl-1">Profile Screen</p>
+				<p class="text-label font-mono tracking-widest text-neutral-600 uppercase mb-4 pl-1">Profile Screen</p>
 				<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/spotify/profile.webp', 'Spotify Redesign — Profile Screen')} aria-label="Preview Profile Screen">
 					<img src="/images/projects/spotify/profile.webp" alt="Spotify Redesign — Profile Screen" class="w-full block" loading="lazy" />
 					<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+					<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 				</button>
 			</div>
 		</div>
@@ -465,9 +464,9 @@
 				<!-- 01 — Problem -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Problem</h2>
@@ -481,7 +480,7 @@
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>
-								<span class="text-[9px] font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
+								<span class="text-label font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
 								<span class="text-xs text-neutral-400 mt-1 block">{s.sub}</span>
 							</div>
 						{/each}
@@ -491,9 +490,9 @@
 				<!-- 02 — Process -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">Process<br/>&amp;&nbsp;Approach</h2>
@@ -506,7 +505,7 @@
 							{ n: '03', title: 'Refine in Photoshop', desc: "Visual refinement pass in Adobe Photoshop — typography, spacing, colour application with Spotify's design language as the baseline reference." }
 						] as s}
 							<div class="border border-neutral-100 rounded-2xl p-5 flex gap-5 hover:border-neutral-300 transition-colors">
-								<span class="text-[11px] font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 mb-2">{s.title}</p>
 									<p class="text-sm text-neutral-500 leading-relaxed">{s.desc}</p>
@@ -519,9 +518,9 @@
 				<!-- 03 — Design -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Design</h2>
@@ -530,9 +529,9 @@
 					<!-- Comparison table -->
 					<div class="border border-neutral-200 rounded-2xl overflow-hidden">
 						<div class="grid grid-cols-[1fr_140px_160px] border-b border-neutral-200 bg-neutral-50 px-6 py-3">
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Before</span>
-							<span class="text-[9px] font-mono tracking-widest text-neutral-500 uppercase">After</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Before</span>
+							<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">After</span>
 						</div>
 						{#each [
 							{ decision: 'Queue access', before: '3+ taps deep', after: '1 swipe from now-playing' },
@@ -555,9 +554,9 @@
 					<div class="bg-neutral-950 rounded-3xl overflow-hidden">
 						<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 							<div class="flex items-center gap-3 mb-8">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
 								<div class="h-px flex-1 bg-white/5"></div>
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 							</div>
 							<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-tight">
 								Where it <span class="text-shimmer-white">Led.</span>
@@ -567,7 +566,7 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-3 mb-5">
 									<img src="/images/themeisle-icon.webp" alt="Themeisle" class="w-5 h-5 rounded object-contain shrink-0" />
-									<span class="text-[8px] font-mono tracking-[0.3em] text-[#1DB954]/70 uppercase">The moment</span>
+									<span class="text-label font-mono tracking-[0.3em] text-[#1DB954]/70 uppercase">The moment</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">No interview. One Figma trial. Job done.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">Themeisle reached out after finding this redesign on Behance and asked me to show my potential. I shared this project — a personal concept built in 2018 with no client and no brief. They gave me one trial in Figma. That was the entire hiring process. That role led to WPMU DEV, which led to everything after. Built in 2018 as a personal exploration; it ended up being the most consequential project in the portfolio.</p>
@@ -575,12 +574,12 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">The lesson</span>
+									<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">The lesson</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">The work you do for yourself is the work that matters.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">No one asked for this redesign. It existed because music players are interesting problems and InVision Studio was new and the queue management was frustrating. Personal work done with genuine curiosity is the hardest thing to fake — and the easiest to recognise.</p>
 								<a href={BEHANCE_URL} target="_blank" rel="noopener noreferrer" class="mt-6 flex items-center gap-2 text-[#1DB954]/60 hover:text-[#1DB954] transition-colors">
-									<span class="text-[9px] font-mono tracking-widest uppercase">View full project on Behance ↗</span>
+									<span class="text-label font-mono tracking-widest uppercase">View full project on Behance ↗</span>
 								</a>
 							</div>
 						</div>
@@ -590,7 +589,7 @@
 				<!-- Feature chips grid -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
 					</div>
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

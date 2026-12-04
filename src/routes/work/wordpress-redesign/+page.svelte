@@ -86,7 +86,6 @@
 </script>
 
 <svelte:head>
-	<title>WordPress Admin Redesign | Hitanshu Sahu</title>
 </svelte:head>
 
 <LightboxModal bind:modalImg />
@@ -101,18 +100,18 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Concept — WordPress Admin UX</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — WordPress Admin UX</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
-					<a href="https://www.behance.net/gallery/111596675/WordPress-Redesign-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#0073aa]/40 bg-[#0073aa]/5 text-[9px] font-mono tracking-widest text-[#4da6cc] uppercase hover:border-[#0073aa]/70 hover:bg-[#0073aa]/10 transition-colors">Behance ↗</a>
-					<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">2021</span>
+					<a href="https://www.behance.net/gallery/111596675/WordPress-Redesign-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#0073aa]/40 bg-[#0073aa]/5 text-label font-mono tracking-widest text-[#4da6cc] uppercase hover:border-[#0073aa]/70 hover:bg-[#0073aa]/10 transition-colors">Behance ↗</a>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2021</span>
 				</div>
 			</div>
 
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">WordPress</p>
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">WordPress</p>
 					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						Admin<br/>
 						<span class="text-neutral-300">Redesigned&nbsp;&amp;</span><br/>
@@ -120,31 +119,31 @@
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
 				</div>
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">WordPress Admin / Gutenberg</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
 						<span class="text-sm font-semibold text-neutral-800">Figma</span>
 					</div>
 					<div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
 						<span class="text-sm font-semibold text-neutral-800">Concept / Exploration</span>
 					</div>
 					<div class="pt-5 border-t border-neutral-100">
 						<a href="https://www.behance.net/gallery/111596675/WordPress-Redesign-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-portfolio-accent hover:underline">
-							<span class="text-[9px] font-mono tracking-widest uppercase">View on Behance</span>
+							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
 						</a>
 					</div>
@@ -153,21 +152,21 @@
 
 			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Flows Redesigned</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Flows Redesigned</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">4 Flows</span>
 					</div>
 					<span class="text-xs text-neutral-400 block mt-1">Dashboard · Search · Pages/Posts · Settings</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">New Features Added</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">New Features Added</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">6+</span>
 					</div>
 					<span class="text-xs text-neutral-400 block mt-1">Search · Role badge · Activity feed · Events</span>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">2021</span>
 					</div>
@@ -193,7 +192,7 @@
 					<div class="lg:col-span-8 sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 lg:p-14 border border-white/5 flex flex-col justify-between">
-							<p class="text-[11px] font-mono tracking-widest text-[#0073aa] uppercase mb-8">{project.role} · Concept Exploration</p>
+							<p class="text-label font-mono tracking-widest text-[#0073aa] uppercase mb-8">{project.role} · Concept Exploration</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								WordPress admin hadn't changed in years — <span class="text-shimmer-white">so I redesigned it from the dashboard up.</span>
 							</h2>
@@ -203,16 +202,16 @@
 						<div class="sp-spin-accent"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5 flex flex-col justify-between">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Project</span>
 								<span class="text-4xl font-black tracking-tighter text-white">WordPress</span>
 							</div>
 							<div class="space-y-3">
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Status</span>
 									<span class="text-sm font-semibold text-neutral-300">Concept · Published on Behance</span>
 								</div>
 								<div>
-									<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Outcome</span>
+									<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-1">Outcome</span>
 									<span class="text-sm font-semibold text-neutral-300">Led to WPMU DEV role</span>
 								</div>
 							</div>
@@ -224,7 +223,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Admin Flows</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Admin Flows</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">4</span>
 							</div>
@@ -234,7 +233,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">New Features</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">New Features</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-5xl font-black tracking-tight text-white">6+</span>
 							</div>
@@ -244,7 +243,7 @@
 					<div class="sp-wrap rounded-4xl cs-fade-up">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 rounded-4xl p-10 border border-white/5">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Career Outcome</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Career Outcome</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-3xl font-black tracking-tight text-white leading-tight">WPMU<br/>DEV</span>
 							</div>
@@ -261,9 +260,9 @@
 	<section class="bg-black py-24 px-6 border-t border-white/5">
 		<div class="max-w-7xl mx-auto">
 			<div class="flex items-center gap-4 mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">Design Craft</span>
+				<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Design Craft</span>
 				<div class="h-px flex-1 bg-white/5"></div>
-				<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase">Figma Walkthrough</span>
+				<span class="text-label font-mono tracking-widest text-neutral-600 uppercase">Figma Walkthrough</span>
 			</div>
 
 			<div class="wp-video-card group cs-fade-up" bind:this={wrapperEl}>
@@ -284,16 +283,16 @@
 
 					<div class="absolute bottom-4 inset-x-4 flex flex-col gap-3 px-4 py-3.5 rounded-2xl bg-black/60 backdrop-blur-xl border border-white/10 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 ease-out">
 						<div class="flex items-center gap-3 w-full">
-							<span class="text-white/70 text-[10px] font-mono w-8 text-right">{formatTime(currentTime)}</span>
+							<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums text-right">{formatTime(currentTime)}</span>
 							<input type="range" aria-label="Seek" min="0" max={duration || 100} step="0.01" bind:value={currentTime}
 								class="flex-1 h-1.5 bg-white/20 rounded-full appearance-none cursor-pointer" />
-							<span class="text-white/70 text-[10px] font-mono w-8">{formatTime(duration)}</span>
+							<span class="text-white/70 text-label font-mono w-11 shrink-0 tabular-nums">{formatTime(duration)}</span>
 						</div>
 						<div class="flex items-center justify-between w-full">
 							<div class="flex items-center gap-5">
 								<button aria-label="Skip back 5 seconds" onclick={skipBack} class="text-white/80 hover:text-white transition-colors flex items-center gap-1">
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.333 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
-									<span class="text-[10px] font-mono tracking-widest mt-1">-5s</span>
+									<span class="text-label font-mono tracking-widest mt-1">-5s</span>
 								</button>
 								<button aria-label={isPaused ? 'Play' : 'Pause'} onclick={togglePlay} class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
 									{#if isPaused}
@@ -303,7 +302,7 @@
 									{/if}
 								</button>
 								<button aria-label="Skip forward 10 seconds" onclick={skipFwd} class="text-white/80 hover:text-white transition-colors flex items-center gap-1">
-									<span class="text-[10px] font-mono tracking-widest mt-1">+10s</span>
+									<span class="text-label font-mono tracking-widest mt-1">+10s</span>
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.334-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.334-4z"/></svg>
 								</button>
 							</div>
@@ -315,11 +314,11 @@
 
 					<div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-black/55 backdrop-blur-sm rounded-full px-2.5 py-1.5 group-hover:opacity-0 transition-opacity duration-200 pointer-events-none">
 						<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-						<span class="text-[9px] text-white/60 font-mono tracking-wider">Hover to control</span>
+						<span class="text-label text-white/60 font-mono tracking-wider">Hover to control</span>
 					</div>
 				</div>
 				<div class="px-5 py-4 border-t border-white/5">
-					<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Figma File Walkthrough</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-1.5">Figma File Walkthrough</p>
 					<p class="text-sm text-neutral-400 leading-relaxed">Full walkthrough of the Figma file — covers Dashboard, Search, Pages &amp; Posts, and the Settings restructure.</p>
 				</div>
 			</div>
@@ -331,7 +330,7 @@
 	<section class="bg-black px-6 pt-4 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">The same admin.<br/>Completely rethought.</h2>
 			</div>
 			<div class="grid grid-cols-1 md:grid-cols-2 gap-5 cs-fade-up">
@@ -339,7 +338,7 @@
 				<div class="rounded-3xl overflow-hidden border border-white/5 bg-neutral-950 flex flex-col">
 					<div class="px-5 py-3 border-b border-white/5 flex items-center gap-2.5">
 						<span class="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0"></span>
-						<span class="text-[10px] font-mono tracking-widest text-[#EF4444] uppercase">Before — Original WordPress</span>
+						<span class="text-label font-mono tracking-widest text-[#EF4444] uppercase">Before — Original WordPress</span>
 					</div>
 					<button type="button" class="img-trigger" onclick={() => openModal('/images/projects/wordpress/Real%20WordPress.webp', 'Original WordPress Admin')} aria-label="View original WordPress admin">
 						<div class="h-[260px] overflow-hidden">
@@ -366,7 +365,7 @@
 				<div class="rounded-3xl overflow-hidden border border-white/5 bg-neutral-950 flex flex-col">
 					<div class="px-5 py-3 border-b border-white/5 flex items-center gap-2.5">
 						<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0 animate-pulse"></span>
-						<span class="text-[10px] font-mono tracking-widest text-emerald-400 uppercase">After — Redesigned</span>
+						<span class="text-label font-mono tracking-widest text-emerald-400 uppercase">After — Redesigned</span>
 					</div>
 					<button type="button" class="img-trigger" onclick={() => openModal('/images/projects/wordpress/dashboard.webp', 'Redesigned WordPress Dashboard')} aria-label="View redesigned WordPress dashboard">
 						<div class="h-[260px] overflow-hidden">
@@ -398,36 +397,36 @@
 	<section class="bg-black px-6 pb-24">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Design Rationale</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Three problems.<br/>Four screens built to solve them.</h2>
 			</div>
 			<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 cs-fade-up">
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
+						<span class="text-label font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
 					</div>
 					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">0</span>
 					<p class="text-xs text-red-200/60 leading-relaxed">Search didn't exist in WordPress admin. Finding a plugin setting, a specific post, or a configuration option meant clicking through nested menus every single time.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">No Global Search</span>
+					<span class="text-label font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">No Global Search</span>
 				</div>
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-red-900/40" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0606 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
+						<span class="text-label font-mono tracking-[0.3em] text-red-400/60 uppercase">Pain Point</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-red-300 border border-red-500/40" style="background: rgba(220,38,38,0.18);">Critical</span>
 					</div>
 					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">8+</span>
 					<p class="text-xs text-red-200/60 leading-relaxed">Sidebar items at the same hierarchy level — core WordPress features mixed with plugin settings with no grouping, no visual priority, no way to tell what belonged where.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">Flat Sidebar</span>
+					<span class="text-label font-mono tracking-[0.3em] text-red-400/40 uppercase mt-auto pt-2 border-t border-red-900/30">Flat Sidebar</span>
 				</div>
 				<div class="rounded-2xl p-6 flex flex-col gap-3 border border-orange-900/40" style="background: linear-gradient(135deg, #2a1200 0%, #1a0c00 100%);">
 					<div class="flex items-center justify-between">
-						<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/60 uppercase">Pain Point</span>
-						<span class="px-2.5 py-1 rounded-full text-[8px] font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
+						<span class="text-label font-mono tracking-[0.3em] text-orange-400/60 uppercase">Pain Point</span>
+						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
 					</div>
 					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">0</span>
 					<p class="text-xs text-orange-200/60 leading-relaxed">No role indicator, no activity feed, no local events, no personalisation — same generic view regardless of who you were or what you'd been working on.</p>
-					<span class="text-[8px] font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">No User Context</span>
+					<span class="text-label font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">No User Context</span>
 				</div>
 			</div>
 		</div>
@@ -438,7 +437,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Dashboard</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 01 — Dashboard</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Your full admin<br/>at a glance.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The dashboard is restructured around three clear zones. The left sidebar is now grouped into named categories — WebPages for core content (Dashboard, Post, Media, Pages, Comments), WordPress Settings for admin config (Appearance, Plugins, Users, Tools, Advanced Settings), and Plugin Settings for each installed plugin's own dedicated page. The centre holds all the dashboard widgets, beautifully aligned with proper spacing. The right column shows a live Recent Activity feed — timestamped entries for every page added, plugin installed, or user created — plus a WordPress Events section where you enter your city to see upcoming local WP events, shown in your account's local timezone.</p>
 				</div>
@@ -458,19 +457,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-neutral-100 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Dashboard Redesign</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Dashboard Redesign</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/wordpress/dashboard.webp', 'Redesigned WordPress Dashboard')} aria-label="View Dashboard redesign">
 						<img src="/images/projects/wordpress/thumbs/dashboard.webp" alt="Redesigned WordPress Dashboard" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Screen Elements Toggle</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Screen Elements Toggle</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/wordpress/Dashboard%20toggle%20elements.webp', 'Dashboard Screen Elements Toggle')} aria-label="View Dashboard elements toggle">
 						<img src="/images/projects/wordpress/thumbs/Dashboard%20toggle%20elements.webp" alt="Dashboard Screen Elements Toggle" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -482,7 +481,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Global Search</span>
+					<span class="text-label font-mono tracking-widest text-neutral-600 uppercase block mb-5">Screen 02 — Global Search</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-white tracking-tight leading-[0.93] mb-5">Find anything.<br/>Without the hunt.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">The search bar is entirely new to WordPress admin — it didn't exist before. It sits at the top of every screen and searches across all content types simultaneously: plugins, themes, posts, pages, and settings. Results arrive grouped into named sections so you always know what category you're looking at. Plugin results show a contextual action button based on current state — Install for new ones, Open for active ones, Activate for installed but inactive. Theme results render as thumbnail cards with star ratings. Post and page results show title, author, and timestamp with a direct link to the editor.</p>
 				</div>
@@ -502,19 +501,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5 border border-white/5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Blank State</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Blank State</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/wordpress/Search_blank.webp', 'Search — Blank State')} aria-label="View search blank state">
 						<img src="/images/projects/wordpress/thumbs/Search_blank.webp" alt="Search — Blank State" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-neutral-900 rounded-3xl p-4 lg:p-5 border border-white/5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Search Results</p>
+					<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-3 pl-1">Search Results</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden" onclick={() => openModal('/images/projects/wordpress/Search.webp', 'Search — Results View')} aria-label="View search results">
 						<img src="/images/projects/wordpress/thumbs/Search.webp" alt="Search — Results View" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -526,7 +525,7 @@
 		<div class="max-w-7xl mx-auto cs-fade-up">
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-14">
 				<div>
-					<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Pages &amp; Posts</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase block mb-5">Screen 03 — Pages &amp; Posts</span>
 					<h3 class="text-4xl lg:text-5xl font-black text-neutral-900 tracking-tight leading-[0.93] mb-5">Pick up exactly<br/>where you left off.</h3>
 					<p class="text-sm text-neutral-500 leading-relaxed">Pages and Posts now open with a Quick Access strip at the top — the last four items you worked on appear as cards, each showing the title, type (Post or Page), and the date it was last opened. One click gets you straight back in. Below that, the full list uses improved filter tabs and a new Search Inside Post field that can match words written within the page body — not just the title. A gear icon opens the Page Settings modal where you can toggle visible columns, set items per page, and choose between view modes.</p>
 				</div>
@@ -545,19 +544,19 @@
 			</div>
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
 				<div class="bg-neutral-100 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Pages List</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Pages List</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/wordpress/Pages%20or%20post.webp', 'Pages — Redesigned List View')} aria-label="View pages redesign">
 						<img src="/images/projects/wordpress/thumbs/Pages%20or%20post.webp" alt="Pages — Redesigned List View" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 				<div class="bg-neutral-100 rounded-3xl p-4 lg:p-5">
-					<p class="text-[8px] font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Page Settings Modal</p>
+					<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-3 pl-1">Page Settings Modal</p>
 					<button type="button" class="img-trigger rounded-2xl overflow-hidden shadow-sm" onclick={() => openModal('/images/projects/wordpress/Page%20and%20Post%20settings.webp', 'Page Settings Modal')} aria-label="View page settings modal">
 						<img src="/images/projects/wordpress/thumbs/Page%20and%20Post%20settings.webp" alt="Page Settings Modal" class="w-full block" loading="lazy" decoding="async" />
 						<div class="img-trigger-overlay"><div class="img-expand-icon"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg></div></div>
-						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-[9px] text-white/60 font-mono tracking-wider">View full</span></div>
+						<div class="img-preview-badge"><svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg><span class="text-label text-white/60 font-mono tracking-wider">View full</span></div>
 					</button>
 				</div>
 			</div>
@@ -568,7 +567,7 @@
 	<section class="bg-black px-6 py-24 border-t border-white/4">
 		<div class="max-w-7xl mx-auto">
 			<div class="mb-14 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Sidebar Restructure</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Sidebar Restructure</span>
 				<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05] mb-5">Settings you can<br/>actually find.</h2>
 				<p class="text-sm text-neutral-500 leading-relaxed max-w-2xl">The original WordPress sidebar lumped everything together — core WP features, appearance options, and every plugin's settings at the same visual level. The redesign introduces three clearly named categories. You always know where to look, and nothing ever gets buried under something unrelated.</p>
 			</div>
@@ -576,7 +575,7 @@
 				<div class="bg-neutral-950 border border-white/5 rounded-3xl p-8 flex flex-col gap-5">
 					<div class="flex items-center gap-3">
 						<span class="w-8 h-8 rounded-full bg-[#0073aa]/20 border border-[#0073aa]/30 text-[#4da6cc] text-sm flex items-center justify-center font-black">1</span>
-						<span class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase">Category One</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Category One</span>
 					</div>
 					<h4 class="text-2xl font-black text-white">WebPages</h4>
 					<p class="text-sm text-neutral-500 leading-relaxed">Core WordPress content features — the things you use to actually run and publish on the website. If you're creating or managing content, it lives here.</p>
@@ -589,7 +588,7 @@
 				<div class="bg-neutral-950 border border-white/5 rounded-3xl p-8 flex flex-col gap-5">
 					<div class="flex items-center gap-3">
 						<span class="w-8 h-8 rounded-full bg-[#0073aa]/20 border border-[#0073aa]/30 text-[#4da6cc] text-sm flex items-center justify-center font-black">2</span>
-						<span class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase">Category Two</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Category Two</span>
 					</div>
 					<h4 class="text-2xl font-black text-white">WordPress Settings</h4>
 					<p class="text-sm text-neutral-500 leading-relaxed">All admin configuration in one grouped section. Appearance, Plugins, Users — with Advanced Settings nesting import/export, Customizer, and other power-user tools.</p>
@@ -602,7 +601,7 @@
 				<div class="bg-neutral-950 border border-white/5 rounded-3xl p-8 flex flex-col gap-5">
 					<div class="flex items-center gap-3">
 						<span class="w-8 h-8 rounded-full bg-[#0073aa]/20 border border-[#0073aa]/30 text-[#4da6cc] text-sm flex items-center justify-center font-black">3</span>
-						<span class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase">Category Three</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Category Three</span>
 					</div>
 					<h4 class="text-2xl font-black text-white">Plugin Settings</h4>
 					<p class="text-sm text-neutral-500 leading-relaxed">Each installed plugin gets its own dedicated settings page, clearly labelled. Plugin settings never mix with core WordPress settings — they can't get confused or lost.</p>
@@ -624,9 +623,9 @@
 				<!-- 01 — Problem -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">01</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Problem</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Problem</h2>
@@ -640,7 +639,7 @@
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>
-								<span class="text-[9px] font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
+								<span class="text-label font-mono text-neutral-400 uppercase tracking-widest block">{s.label}</span>
 								<span class="text-xs text-neutral-400 mt-1 block">{s.sub}</span>
 							</div>
 						{/each}
@@ -650,9 +649,9 @@
 				<!-- 02 — Process -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">02</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Process</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">Process<br/>&amp;&nbsp;Approach</h2>
@@ -665,7 +664,7 @@
 							{ n: '03', title: 'Extend & Iterate', desc: 'Added features the original admin never had: role badge, Create dropdown, Recent Activity feed, WordPress Events with location and timezone, last-login security indicator.' }
 						] as s}
 							<div class="border border-neutral-100 rounded-2xl p-5 flex gap-5 hover:border-neutral-300 transition-colors">
-								<span class="text-[11px] font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
+								<span class="text-label font-black font-mono text-neutral-300 shrink-0 mt-0.5">{s.n}</span>
 								<div>
 									<p class="text-sm font-bold text-neutral-900 mb-2">{s.title}</p>
 									<p class="text-sm text-neutral-500 leading-relaxed">{s.desc}</p>
@@ -678,9 +677,9 @@
 				<!-- 03 — Design -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">03</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Design</span>
 					</div>
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-10">
 						<h2 class="text-[34px] md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.95]">The<br/>Design</h2>
@@ -688,9 +687,9 @@
 					</div>
 					<div class="border border-neutral-200 rounded-2xl overflow-hidden">
 						<div class="grid grid-cols-[1fr_180px_220px] border-b border-neutral-200 bg-neutral-50 px-6 py-3">
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
-							<span class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase">Before</span>
-							<span class="text-[9px] font-mono tracking-widest text-neutral-500 uppercase">After</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Decision</span>
+							<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Before</span>
+							<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">After</span>
 						</div>
 						{#each [
 							{ decision: 'Dashboard layout', before: 'Single column, flat widgets', after: 'Three-column with activity feed' },
@@ -713,9 +712,9 @@
 					<div class="bg-neutral-950 rounded-3xl overflow-hidden">
 						<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 							<div class="flex items-center gap-3 mb-8">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
 								<div class="h-px flex-1 bg-white/5"></div>
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 							</div>
 							<h2 class="text-4xl md:text-6xl font-black tracking-tight text-white leading-tight">
 								Where it <span class="text-shimmer-white">Led.</span>
@@ -725,7 +724,7 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-[#0073aa] shrink-0 animate-pulse"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-[#0073aa]/70 uppercase">The Moment</span>
+									<span class="text-label font-mono tracking-[0.3em] text-[#0073aa]/70 uppercase">The Moment</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">WordPress domain knowledge — turned into a career.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">{project.outcome}</p>
@@ -733,12 +732,12 @@
 							<div class="p-8 md:p-10 flex flex-col">
 								<div class="flex items-center gap-2 mb-5">
 									<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-									<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
+									<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">The Lesson</span>
 								</div>
 								<p class="text-2xl font-black text-white leading-snug mb-3">Depth signals expertise. Breadth signals curiosity.</p>
 								<p class="text-sm text-neutral-500 leading-relaxed flex-1">The WordPress admin isn't glamorous to redesign — but that's exactly why it worked. Going deep on a product most designers avoid, then adding features the original never had, proved platform understanding that a generic portfolio piece couldn't. Specificity is what opened the door.</p>
 								<a href="https://www.behance.net/gallery/111596675/WordPress-Redesign-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="mt-6 flex items-center gap-2 text-[#0073aa]/60 hover:text-[#4da6cc] transition-colors">
-									<span class="text-[9px] font-mono tracking-widest uppercase">View full project on Behance ↗</span>
+									<span class="text-label font-mono tracking-widest uppercase">View full project on Behance ↗</span>
 								</a>
 							</div>
 						</div>
@@ -748,7 +747,7 @@
 				<!-- Key Design Decisions -->
 				<div class="cs-fade-up">
 					<div class="flex items-center gap-4 mb-10">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase">Key Design Decisions</span>
 						<div class="h-px flex-1 bg-neutral-200"></div>
 					</div>
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

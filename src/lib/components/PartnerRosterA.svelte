@@ -18,21 +18,21 @@
 
 	<!-- Draft label -->
 	<div class="max-w-[1320px] mx-auto px-6 mb-2">
-		<span class="text-[10px] font-mono tracking-widest text-blue-500 uppercase bg-blue-100 px-3 py-1 rounded-full">Draft — Option A: Dual Marquee</span>
+		<span class="text-label font-mono tracking-widest text-blue-500 uppercase bg-blue-100 px-3 py-1 rounded-full">Draft — Option A: Dual Marquee</span>
 	</div>
 
 	<!-- Header -->
 	<div class="max-w-[1320px] mx-auto px-6 mb-14 flex flex-col md:flex-row md:items-end justify-between gap-8">
 		<div>
 			<Chip theme="light" spin="always" class="mb-6" innerClass="px-6 py-2">
-				<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Client Work</span>
+				<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Client Work</span>
 			</Chip>
 			<h2 class="text-4xl sm:text-5xl font-black tracking-tight text-black leading-[1.0] mt-2">
 				Embedded in teams.<br/>
 				<span class="text-black/35">Not just handing off screens.</span>
 			</h2>
 		</div>
-		<p class="text-sm text-gray-500 leading-relaxed max-w-[26ch] md:text-right shrink-0">
+		<p class="text-sm text-neutral-500 leading-relaxed max-w-[26ch] md:text-right shrink-0">
 			6 production teams · 7+ years<br/>Product, Design &amp; Frontend
 		</p>
 	</div>
@@ -68,15 +68,15 @@
 	<div class="max-w-[1320px] mx-auto px-6 mt-12 flex flex-wrap gap-x-12 gap-y-4">
 		<div class="flex items-baseline gap-2">
 			<span class="text-4xl font-black tracking-tighter text-black">6</span>
-			<span class="text-[10px] font-mono text-gray-500 uppercase tracking-widest">Production Teams</span>
+			<span class="text-label font-mono text-neutral-500 uppercase tracking-widest">Production Teams</span>
 		</div>
 		<div class="flex items-baseline gap-2">
 			<span class="text-4xl font-black tracking-tighter text-black">7+</span>
-			<span class="text-[10px] font-mono text-gray-500 uppercase tracking-widest">Years</span>
+			<span class="text-label font-mono text-neutral-500 uppercase tracking-widest">Years</span>
 		</div>
 		<div class="flex items-baseline gap-2">
 			<span class="text-4xl font-black tracking-tighter text-black">2M+</span>
-			<span class="text-[10px] font-mono text-gray-500 uppercase tracking-widest">Users Impacted</span>
+			<span class="text-label font-mono text-neutral-500 uppercase tracking-widest">Users Impacted</span>
 		</div>
 	</div>
 </section>

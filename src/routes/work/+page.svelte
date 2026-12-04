@@ -30,7 +30,6 @@
 </script>
 
 <svelte:head>
-	<title>Selected Work | Hitanshu Sahu</title>
 </svelte:head>
 
 <div class="container mx-auto px-6 py-12 md:py-24 min-h-screen">

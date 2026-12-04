@@ -94,7 +94,7 @@
 		<div class="pt-strip flex items-center gap-3 mb-14 relative">
 			<div class="flex items-center gap-2.5 opacity-35 shrink-0">
 				<div class="w-4 h-4 shrink-0 [&>svg]:w-full [&>svg]:h-full">{@html prevIconSvg}</div>
-				<span class="text-[9px] font-mono tracking-[0.28em] text-neutral-400 uppercase hidden sm:block">{prevNum} — {prevName}</span>
+				<span class="text-label font-mono tracking-[0.28em] text-neutral-400 uppercase hidden sm:block">{prevNum} — {prevName}</span>
 				<svg class="w-2.5 h-2.5 text-neutral-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
 					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
 				</svg>
@@ -102,7 +102,7 @@
 			<div class="flex-1 h-px bg-white/10" aria-hidden="true"></div>
 			<div class="flex items-center gap-2 shrink-0">
 				<span class="w-1 h-1 rounded-full bg-portfolio-accent-vivid animate-pulse" aria-hidden="true"></span>
-				<span class="text-[9px] font-mono tracking-[0.28em] text-portfolio-accent-vivid uppercase">{nextNum} — {nextName}</span>
+				<span class="text-label font-mono tracking-[0.28em] text-portfolio-accent-vivid uppercase">{nextNum} — {nextName}</span>
 			</div>
 		</div>
 
@@ -117,7 +117,7 @@
 						style="filter: {nextShadow};"
 						aria-hidden="true">{@html nextIconSvg}</div>
 					<div>
-						<p class="pt-eyebrow text-[10px] font-mono tracking-[0.4em] text-neutral-500 uppercase mb-1">Next Chapter</p>
+						<p class="pt-eyebrow text-label font-mono tracking-[0.4em] text-neutral-500 uppercase mb-1">Next Chapter</p>
 						<h2 class="pt-heading text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none">{nextName}</h2>
 					</div>
 				</div>
@@ -130,7 +130,7 @@
 			<div class="flex flex-col self-center">
 				{#each stats as stat}
 					<div class="pt-stat-row flex items-baseline justify-between py-5 border-b border-white/6 last:border-b-0">
-						<span class="text-[10px] font-mono tracking-[0.22em] text-neutral-500 uppercase">{stat.label}</span>
+						<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase">{stat.label}</span>
 						{#if stat.html}
 							<span class="text-xl font-black text-white tracking-tight">{@html stat.value}</span>
 						{:else}

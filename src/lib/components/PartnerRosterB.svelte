@@ -19,14 +19,14 @@
 
 	<!-- Draft label -->
 	<div class="max-w-[1320px] mx-auto px-6 mb-2">
-		<span class="text-[10px] font-mono tracking-widest text-orange-400 uppercase bg-orange-400/10 px-3 py-1 rounded-full">Draft — Option B: Marquee + Stats</span>
+		<span class="text-label font-mono tracking-widest text-orange-400 uppercase bg-orange-400/10 px-3 py-1 rounded-full">Draft — Option B: Marquee + Stats</span>
 	</div>
 
 	<!-- Header row -->
 	<div class="max-w-[1320px] mx-auto px-6 mb-14 flex flex-col md:flex-row md:items-end justify-between gap-6">
 		<div>
 			<Chip theme="dark" spin="glow" class="mb-6" innerClass="px-6 py-2">
-				<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase">Trusted By</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Trusted By</span>
 			</Chip>
 			<h2 class="text-4xl sm:text-5xl font-black tracking-tight text-white leading-[1.0] mt-2">
 				Teams that shipped.<br/>
@@ -54,7 +54,7 @@
 		{#each stats as stat}
 			<div class="border border-white/10 rounded-2xl px-6 py-5 bg-white/[0.03] flex flex-col gap-1">
 				<span class="text-3xl font-black tracking-tight text-white">{stat.value}</span>
-				<span class="text-[10px] font-mono text-white/35 uppercase tracking-widest">{stat.label}</span>
+				<span class="text-label font-mono text-white/35 uppercase tracking-widest">{stat.label}</span>
 			</div>
 		{/each}
 	</div>

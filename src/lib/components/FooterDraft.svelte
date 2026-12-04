@@ -64,7 +64,7 @@
 		<!-- Action buttons -->
 		<div class="flex flex-wrap items-center gap-3 mt-8">
 			<a
-				href="/resume.pdf"
+				href="/Hitanshu_Sahu___Resume_Aug_Updated.pdf"
 				target="_blank"
 				rel="noopener noreferrer"
 				class="action-btn-primary"
@@ -92,8 +92,8 @@
 			<!-- Identity -->
 			<div class="flex flex-col gap-0.5">
 				<span class="text-sm font-bold tracking-tight text-[#1B1916]/80">Hitanshu Sahu</span>
-				<span class="text-[10.5px] font-mono tracking-[0.12em] text-[#1B1916]/30 uppercase">Product Designer</span>
-				<span class="text-[10.5px] font-mono text-[#1B1916]/20 mt-2">&copy; {year}</span>
+				<span class="text-label font-mono tracking-[0.12em] text-[#1B1916]/30 uppercase">Senior Product Designer</span>
+				<span class="text-label font-mono text-[#1B1916]/20 mt-2">&copy; {year}</span>
 			</div>
 
 			<!-- Nav links -->

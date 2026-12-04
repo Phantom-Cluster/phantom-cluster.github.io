@@ -445,8 +445,8 @@
 
 	// ── Tools & Stack Data ───────────────────────────────────────────────────
 	const primaryTools = [
-		{ name: "Figma",        iconUrl: "/images/logos/figma.svg",       color: "#7B61FF", years: 9, category: "Design Systems", desc: "In Figma since 2017 — components, tokens, atomic systems, and production-ready handoffs.",    glowShadow: "0 8px 48px rgba(123,97,255,0.28)",  glowBorder: "rgba(123,97,255,0.35)"  },
-		{ name: "WordPress",    iconUrl: "/images/logos/wordpress.svg",    color: "#21759B", years: 8, category: "Ecosystem",      desc: "8 years deep — Gutenberg blocks, Elementor systems, starter templates at scale.",            glowShadow: "0 8px 48px rgba(33,117,155,0.28)",  glowBorder: "rgba(33,117,155,0.35)"  },
+		{ name: "Figma",        iconUrl: "/images/logos/figma.svg",       color: "#7B61FF", years: 9, category: "Design Systems", desc: "In Figma since 2017 — components, tokens, atomic systems, and developer handoffs.",    glowShadow: "0 8px 48px rgba(123,97,255,0.28)",  glowBorder: "rgba(123,97,255,0.35)"  },
+		{ name: "WordPress",    iconUrl: "/images/logos/wordpress.svg",    color: "#21759B", years: 8, category: "Platform",       desc: "8 years — Gutenberg blocks, Elementor layouts, and 50+ starter templates.",            glowShadow: "0 8px 48px rgba(33,117,155,0.28)",  glowBorder: "rgba(33,117,155,0.35)"  },
 		{ name: "Svelte",       iconUrl: "/images/logos/svelte.svg",       color: "#FF3E00", years: 1, category: "Frontend Dev",   desc: "The framework this portfolio runs on. Fast, reactive, close to the metal.",                  glowShadow: "0 8px 48px rgba(255,62,0,0.28)",    glowBorder: "rgba(255,62,0,0.35)"    },
 		{ name: "GSAP",         iconUrl: "/images/logos/gsap.svg",         color: "#88CE02", years: 1, category: "Motion",         desc: "Every scroll animation, stagger, and entrance on this site runs on GSAP.",                  glowShadow: "0 8px 48px rgba(136,206,2,0.28)",   glowBorder: "rgba(136,206,2,0.35)"   },
 		{ name: "TypeScript",   iconUrl: "/images/logos/typescript.svg",   color: "#3178C6", years: 3, category: "Frontend Dev",   desc: "Type-safe development across every Svelte project — fewer runtime surprises, faster refactors.", glowShadow: "0 8px 48px rgba(49,120,198,0.28)",  glowBorder: "rgba(49,120,198,0.35)"  },
@@ -522,19 +522,19 @@
 			company: "Eclectic",
 			role: "Product Designer & Social Media Designer",
 			date: "Mar 2025 — Present",
-			description: "Leading app redesigns using scalable Figma design systems for multi-region localization. Leveraging AI tools and After Effects to accelerate graphic design workflows and motion graphics production."
+			description: "Leading the app redesign with a Figma design system built for multiple regions and languages. Using AI tools and After Effects for faster graphics and motion work."
 		},
 		{
 			company: "WPMU DEV",
 			role: "Product Designer",
 			date: "May 2022 — Sep 2024",
-			description: "Spearheaded a scalable atomic design system and WordPress-standard monochrome mode. Redesigned core plugin flows (Smush, Hummingbird, Snapshot) to boost Pro conversions, reduce bounce rates, and streamline complex database restore UX."
+			description: "Led SUI 3, the atomic design system shared by 6 plugins, including a monochrome white-label mode. Redesigned Smush, Hummingbird and Snapshot: +47% Pro conversions, −37% bounce rate, and simpler backup restore."
 		},
 		{
 			company: "Ideajam",
 			role: "UI/UX Designer",
 			date: "Aug 2021 — Jan 2022",
-			description: "Led a Kanban SaaS redesign, leveraging user feedback to remove bottlenecks. Engineered a fresh, white-labeled design system from scratch to ensure cross-brand consistency and future scalability."
+			description: "Led the Kanban redesign using user feedback to remove bottlenecks (5→3 clicks, −40% steps). Built a white-label design system from scratch so enterprise clients could use their own brand."
 		},
 		{
 			company: "Searchmetrics",
@@ -546,7 +546,7 @@
 			company: "Themeisle",
 			role: "Starter Template Designer",
 			date: "Jul 2018 — May 2021",
-			description: "Designed 50+ diverse, high-performance layouts for the Neve Theme. Conducted niche research to optimize typography, color systems, and cohesive WordPress starter template designs."
+			description: "Designed 50+ fast starter templates for the Neve theme across 20+ niches, using research on each industry's type, colour and layout expectations."
 		}
 	];
 
@@ -573,7 +573,6 @@
 <svelte:window bind:scrollY bind:innerHeight />
 
 <svelte:head>
-	<title>About | Hitanshu Sahu</title>
 </svelte:head>
 
 <div
@@ -680,9 +679,9 @@
 				>
 					I Build<br />Systems.
 				</h2>
-				<p class="text-gray-400 text-base leading-relaxed">
-					Product designer with 7 years embedded inside high-growth
-					SaaS teams — not consulting from the outside, but shipping
+				<p class="text-neutral-400 text-base leading-relaxed">
+					Product designer with 7 years inside SaaS
+					product teams — not consulting from the outside, but shipping
 					inside WPMU DEV, Themeisle, Eclectic, and Ideajam.
 				</p>
 			</div>
@@ -697,13 +696,13 @@
 
 			<!-- Right Column: Details -->
 			<div class="col-span-1 flex flex-col justify-center space-y-6">
-				<p class="text-gray-400 text-base leading-relaxed">
+				<p class="text-neutral-400 text-base leading-relaxed">
 					My MCA background means engineering pushback doesn't
 					surprise me. Design decisions I make are grounded in how
 					they'll actually be built — no throwaway concepts, no
 					handoffs that go in a drawer.
 				</p>
-				<p class="text-gray-400 text-base leading-relaxed">
+				<p class="text-neutral-400 text-base leading-relaxed">
 					Technical constraints are the medium, not an obstacle.
 					I design for what can scale, not just what looks sharp
 					in Figma.
@@ -730,13 +729,13 @@
 	</section>
 
 	<!-- The Dark Theme Timeline Track -->
-	<section class="w-full py-24 px-6 border-t border-gray-900" data-theme="dark">
+	<section class="w-full py-24 px-6 border-t border-neutral-900" data-theme="dark">
 		<div class="max-w-7xl mx-auto relative">
 		<div class="mb-20">
 			<div class="work-exp-chip mb-4 relative inline-flex overflow-hidden rounded-full p-px">
 				<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(255,255,255,0.65)_360deg)]"></div>
 				<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-neutral-950 px-6 py-2 relative z-10">
-					<span class="text-[11px] font-mono tracking-widest text-gray-400 uppercase">PROOF OF EXECUTION</span>
+					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">PROOF OF EXECUTION</span>
 				</div>
 			</div>
 			<h2 class="work-exp-title text-4xl md:text-5xl font-bold tracking-tight text-white">
@@ -746,7 +745,7 @@
 
 		<div class="relative pl-8 md:pl-12" bind:this={timelineContainer}>
 			<!-- The Absolute Vertical Line (Dark Mode) -->
-			<div class="absolute left-0 top-2 bottom-0 w-[2px] bg-gray-800"></div>
+			<div class="absolute left-0 top-2 bottom-0 w-[2px] bg-neutral-800"></div>
 
 			<!-- The Animated Draw Line -->
 			<div
@@ -765,23 +764,23 @@
 						<!-- The Tracking Node -->
 						<div class="absolute left-[-39px] md:left-[-55px] top-1.5 flex h-4 w-4 items-center justify-center">
 							<!-- Node Outer Pulse -->
-							<span class="absolute inline-flex h-full w-full rounded-full transition-all duration-500 {activeIndex >= i ? 'bg-[#D1D5DB] opacity-30 scale-150' : 'bg-gray-800 scale-100'}"></span>
+							<span class="absolute inline-flex h-full w-full rounded-full transition-all duration-500 {activeIndex >= i ? 'bg-[#D1D5DB] opacity-30 scale-150' : 'bg-neutral-800 scale-100'}"></span>
 							<!-- Node Inner Core -->
-							<span class="relative inline-flex rounded-full h-2 w-2 transition-colors duration-500 {activeIndex >= i ? 'bg-[#D1D5DB]' : 'bg-gray-600'}"></span>
+							<span class="relative inline-flex rounded-full h-2 w-2 transition-colors duration-500 {activeIndex >= i ? 'bg-[#D1D5DB]' : 'bg-neutral-600'}"></span>
 						</div>
 
 						<!-- Card Content -->
 						<div class="flex flex-col md:flex-row md:justify-between md:items-baseline gap-2 mb-4">
 							<div>
-								<h3 class="text-2xl font-semibold text-white transition-colors duration-500 {activeIndex >= i ? 'text-white' : 'text-gray-400'}">{exp.role}</h3>
-								<p class="text-lg text-gray-500 font-medium mt-1">{exp.company}</p>
+								<h3 class="text-2xl font-semibold text-white transition-colors duration-500 {activeIndex >= i ? 'text-white' : 'text-neutral-400'}">{exp.role}</h3>
+								<p class="text-lg text-neutral-500 font-medium mt-1">{exp.company}</p>
 							</div>
-							<span class="text-sm font-mono tracking-widest uppercase shrink-0 transition-colors duration-500 {activeIndex >= i ? 'text-[#D1D5DB]' : 'text-gray-600'}">
+							<span class="text-sm font-mono tracking-widest uppercase shrink-0 transition-colors duration-500 {activeIndex >= i ? 'text-[#D1D5DB]' : 'text-neutral-600'}">
 								{exp.date}
 							</span>
 						</div>
 						
-						<p class="text-gray-400 text-base md:text-lg leading-relaxed max-w-3xl transition-colors duration-500 {activeIndex >= i ? 'text-gray-300' : 'text-gray-600'}">
+						<p class="text-neutral-400 text-base md:text-lg leading-relaxed max-w-3xl transition-colors duration-500 {activeIndex >= i ? 'text-neutral-300' : 'text-neutral-600'}">
 							{exp.description}
 						</p>
 					</div>
@@ -794,7 +793,7 @@
 	<!-- Core Strengths Bento -->
 	<section data-theme="dark" class="py-24 px-6 bg-[#0a0a0e] border-t border-white/6">
 		<div class="max-w-7xl mx-auto">
-			<p class="bento-heading-label text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase mb-3">Core Strengths</p>
+			<p class="bento-heading-label text-label font-mono tracking-[0.3em] text-neutral-500 uppercase mb-3">Core Strengths</p>
 			<h2 class="bento-heading-title text-3xl sm:text-4xl font-black text-white tracking-tight mb-10">What I'm Known For</h2>
 
 			<div class="bento-wrap">
@@ -804,7 +803,7 @@
 					onmouseenter={() => bentoHover(tlAtomic)} onmouseleave={() => bentoLeave(tlAtomic)}>
 					<div class="bento-glow" aria-hidden="true"></div>
 					<div class="flex items-start justify-between gap-4">
-						<span class="text-[10px] font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Design Systems</span>
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Design Systems</span>
 						<div class="bento-icon icon-atomic shrink-0">
 							<svg width="32" height="32" viewBox="0 0 24 24" fill="none">
 								<circle bind:this={atomRing3} cx="12" cy="12" r="10"  stroke="#6366F1" stroke-width="0.9" opacity="0.35"/>
@@ -818,7 +817,7 @@
 						<p class="text-xl font-black text-white tracking-tight leading-snug mb-3">Atomic Design Systems</p>
 						<div class="flex flex-wrap gap-1.5">
 							{#each ['Figma', 'Design Tokens', 'Component Library', 'Dev Handoff'] as t}
-								<span class="text-[10px] font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
+								<span class="text-label font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
 							{/each}
 						</div>
 					</div>
@@ -829,7 +828,7 @@
 					onmouseenter={() => bentoHover(tlSaas)} onmouseleave={() => bentoLeave(tlSaas)}>
 					<div class="bento-glow" aria-hidden="true"></div>
 					<div class="flex items-start justify-between gap-4">
-						<span class="text-[10px] font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Enterprise</span>
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Enterprise</span>
 						<div class="bento-icon icon-saas shrink-0">
 							<svg width="28" height="28" viewBox="0 0 24 24">
 								<rect bind:this={bar1} x="2"   y="8"  width="5" height="14" rx="1.5" fill="#38BDF8"/>
@@ -842,7 +841,7 @@
 						<p class="text-xl font-black text-white tracking-tight leading-snug mb-3">Complex SaaS Interface Design</p>
 						<div class="flex flex-wrap gap-1.5">
 							{#each ['B2B', 'Multi-tenant', 'Dashboards', 'Data-heavy UI'] as t}
-								<span class="text-[10px] font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
+								<span class="text-label font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
 							{/each}
 						</div>
 					</div>
@@ -853,7 +852,7 @@
 					onmouseenter={() => bentoHover(tlWp)} onmouseleave={() => bentoLeave(tlWp)}>
 					<div class="bento-glow" aria-hidden="true"></div>
 					<div class="flex items-start justify-between gap-4">
-						<span class="text-[10px] font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">CMS</span>
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">CMS</span>
 						<div class="bento-icon icon-wp shrink-0">
 							<svg width="28" height="28" viewBox="0 0 24 24" fill="none">
 								<rect bind:this={wpBox} x="2" y="2" width="20" height="20" rx="5" stroke="#3B82F6" stroke-width="1.4"/>
@@ -862,10 +861,10 @@
 						</div>
 					</div>
 					<div>
-						<p class="text-base font-black text-white tracking-tight leading-snug mb-2">WordPress Ecosystem</p>
+						<p class="text-base font-black text-white tracking-tight leading-snug mb-2">WordPress Products</p>
 						<div class="flex flex-wrap gap-1.5">
 							{#each ['Gutenberg', 'Elementor'] as t}
-								<span class="text-[10px] font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
+								<span class="text-label font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
 							{/each}
 						</div>
 					</div>
@@ -876,7 +875,7 @@
 					onmouseenter={() => bentoHover(tlMotion)} onmouseleave={() => bentoLeave(tlMotion)}>
 					<div class="bento-glow" aria-hidden="true"></div>
 					<div class="flex items-start justify-between gap-4">
-						<span class="text-[10px] font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Motion</span>
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Motion</span>
 						<div class="bento-icon icon-motion shrink-0">
 							<svg width="28" height="28" viewBox="0 0 24 24" fill="none">
 								<path bind:this={playFill}    d="M5 3L19 12L5 21Z" fill="#F59E0B" fill-opacity="0.15"/>
@@ -888,7 +887,7 @@
 						<p class="text-base font-black text-white tracking-tight leading-snug mb-2">Interaction Design & Motion</p>
 						<div class="flex flex-wrap gap-1.5">
 							{#each ['GSAP', 'Framer', 'After Effects'] as t}
-								<span class="text-[10px] font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
+								<span class="text-label font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
 							{/each}
 						</div>
 					</div>
@@ -899,7 +898,7 @@
 					onmouseenter={() => bentoHover(tlAi)} onmouseleave={() => bentoLeave(tlAi)}>
 					<div class="bento-glow" aria-hidden="true"></div>
 					<div class="flex items-start justify-between gap-4">
-						<span class="text-[10px] font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">AI · Operations</span>
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">AI · Operations</span>
 						<div class="bento-icon icon-ai shrink-0">
 							<svg width="28" height="28" viewBox="0 0 24 24" fill="none">
 								<line bind:this={aiRayT} x1="12" y1="12" x2="12" y2="3"  stroke="#A78BFA" stroke-width="2"   stroke-linecap="round"/>
@@ -914,7 +913,7 @@
 						<p class="text-base sm:text-xl font-black text-white tracking-tight leading-snug mb-2 sm:mb-3">AI-Assisted Design Operations</p>
 						<div class="flex flex-wrap gap-1.5">
 							{#each ['Prompt Engineering', 'Midjourney', 'Cursor', 'Workflow Automation'] as t}
-								<span class="text-[10px] font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
+								<span class="text-label font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
 							{/each}
 						</div>
 					</div>
@@ -925,7 +924,7 @@
 					onmouseenter={() => bentoHover(tlA11y)} onmouseleave={() => bentoLeave(tlA11y)}>
 					<div class="bento-glow" aria-hidden="true"></div>
 					<div class="flex items-start justify-between gap-4">
-						<span class="text-[10px] font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Standards</span>
+						<span class="text-label font-mono tracking-[0.2em] text-neutral-500 uppercase pt-0.5">Standards</span>
 						<div class="bento-icon icon-a11y shrink-0">
 							<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
 								<circle bind:this={a11yHead} cx="12" cy="4.5" r="2"/>
@@ -941,7 +940,7 @@
 						<p class="text-base font-black text-white tracking-tight leading-snug mb-2">Accessibility-First UI Engineering</p>
 						<div class="flex flex-wrap gap-1.5">
 							{#each ['WCAG 2.1 AA', 'Screen Readers', 'A11y Audit'] as t}
-								<span class="text-[10px] font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
+								<span class="text-label font-mono text-neutral-600 bg-white/4 px-2 py-0.5 rounded-full">{t}</span>
 							{/each}
 						</div>
 					</div>
@@ -959,7 +958,7 @@
 			<div class="mb-16">
 				<div class="concept-c-chip mb-6">
 					<Chip theme="light" spin="always" innerClass="px-6 py-2">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">My Toolkit</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">My Toolkit</span>
 					</Chip>
 				</div>
 				<h2 class="concept-c-heading font-black tracking-tight text-neutral-900 leading-none mt-6" style="font-size: clamp(2.5rem, 5vw, 5rem);">
@@ -1003,7 +1002,7 @@
 							<!-- Years — white, top right — counter-magnetic target -->
 							<div class="year-stat text-right">
 								<span class="text-[clamp(2rem,4vw,3rem)] font-black leading-none tracking-tighter text-neutral-900">{tool.years}</span>
-								<span class="text-[9px] font-mono text-neutral-400 tracking-[0.2em] uppercase block mt-0.5">yrs</span>
+								<span class="text-label font-mono text-neutral-400 tracking-[0.2em] uppercase block mt-0.5">yrs</span>
 							</div>
 
 							<!-- Corner glow on hover -->
@@ -1017,7 +1016,7 @@
 						<div class="px-7 pb-7 pt-1 relative z-10 flex-1 flex flex-col justify-between">
 							<div class="tool-identity">
 								<p class="text-xl font-black text-neutral-900 tracking-tight">{tool.name}</p>
-								<p class="text-[10px] font-mono tracking-widest text-neutral-500 uppercase mt-1.5">{tool.category}</p>
+								<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mt-1.5">{tool.category}</p>
 							</div>
 
 							<!-- Description slides in on hover -->
@@ -1034,7 +1033,7 @@
 
 			<!-- Secondary tools — compact card grid with real logos -->
 			<div class="concept-c-sec-grid border-t border-neutral-200 pt-8">
-				<span class="text-[10px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-5">Also in the stack</span>
+				<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-5">Also in the stack</span>
 				<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
 					{#each secondaryToolsData as t}
 						<div class="concept-c-sec flex flex-col items-center gap-2.5 p-4 rounded-xl bg-neutral-100 border border-neutral-200 hover:border-neutral-300 hover:bg-white transition-all duration-200 cursor-default group">
@@ -1050,10 +1049,10 @@
 									loading="lazy"
 								/>
 							</div>
-							<span class="text-[11px] font-semibold text-neutral-700 text-center leading-tight group-hover:text-neutral-900 transition-colors duration-200">{t.name}</span>
+							<span class="text-label font-semibold text-neutral-700 text-center leading-tight group-hover:text-neutral-900 transition-colors duration-200">{t.name}</span>
 							<div class="flex flex-col items-center gap-0.5">
-								<span class="text-[9px] font-mono text-neutral-400 tracking-widest">{t.years} yrs</span>
-								<span class="text-[9px] font-mono text-neutral-500 tracking-widest uppercase">{t.category}</span>
+								<span class="text-label font-mono text-neutral-400 tracking-widest">{t.years} yrs</span>
+								<span class="text-label font-mono text-neutral-500 tracking-widest uppercase">{t.category}</span>
 							</div>
 						</div>
 					{/each}
@@ -1070,7 +1069,7 @@
 	>
 		<div class="max-w-5xl mx-auto w-full mb-24">
 			<h3
-				class="creds-heading text-sm font-mono text-gray-400 tracking-widest uppercase mb-12 text-center md:text-left"
+				class="creds-heading text-sm font-mono text-neutral-400 tracking-widest uppercase mb-12 text-center md:text-left"
 			>
 				Verifiable Credentials
 			</h3>
@@ -1100,8 +1099,8 @@
 										class="group/item flex items-center justify-between py-4 border-b border-white/5 last:border-0 rounded-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/20"
 										aria-label="{item} — view on LinkedIn"
 									>
-										<span class="font-medium text-gray-400 transition-all duration-250 group-hover/item:text-white group-hover/item:translate-x-1">{item}</span>
-										<ExternalLink class="w-3.5 h-3.5 text-gray-600 shrink-0 opacity-0 -translate-x-2 transition-all duration-250 group-hover/item:opacity-100 group-hover/item:translate-x-0" aria-hidden="true" />
+										<span class="font-medium text-neutral-400 transition-all duration-250 group-hover/item:text-white group-hover/item:translate-x-1">{item}</span>
+										<ExternalLink class="w-3.5 h-3.5 text-neutral-600 shrink-0 opacity-0 -translate-x-2 transition-all duration-250 group-hover/item:opacity-100 group-hover/item:translate-x-0" aria-hidden="true" />
 									</a>
 								</li>
 							{/each}
@@ -1111,7 +1110,7 @@
 							href="https://www.linkedin.com/in/phantom-cluster/details/certifications/"
 							target="_blank"
 							rel="noopener noreferrer"
-							class="group/cta flex items-center gap-2 pt-5 mt-5 border-t border-white/6 text-xs font-mono tracking-widest text-gray-500 uppercase hover:text-white transition-colors duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/20 rounded-sm z-10 relative"
+							class="group/cta flex items-center gap-2 pt-5 mt-5 border-t border-white/6 text-xs font-mono tracking-widest text-neutral-500 uppercase hover:text-white transition-colors duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/20 rounded-sm z-10 relative"
 						>
 							View all certifications
 							<ExternalLink class="w-3 h-3 opacity-0 -translate-x-1 transition-all duration-300 group-hover/cta:opacity-100 group-hover/cta:translate-x-0" aria-hidden="true" />
@@ -1144,8 +1143,8 @@
 										class="group/item flex items-center justify-between py-4 border-b border-white/5 last:border-0 rounded-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/20"
 										aria-label="{item} — view on LinkedIn"
 									>
-										<span class="font-medium text-gray-400 transition-all duration-250 group-hover/item:text-white group-hover/item:translate-x-1">{item}</span>
-										<ExternalLink class="w-3.5 h-3.5 text-gray-600 shrink-0 opacity-0 -translate-x-2 transition-all duration-250 group-hover/item:opacity-100 group-hover/item:translate-x-0" aria-hidden="true" />
+										<span class="font-medium text-neutral-400 transition-all duration-250 group-hover/item:text-white group-hover/item:translate-x-1">{item}</span>
+										<ExternalLink class="w-3.5 h-3.5 text-neutral-600 shrink-0 opacity-0 -translate-x-2 transition-all duration-250 group-hover/item:opacity-100 group-hover/item:translate-x-0" aria-hidden="true" />
 									</a>
 								</li>
 							{/each}
@@ -1155,7 +1154,7 @@
 							href="https://www.linkedin.com/in/phantom-cluster/details/certifications/"
 							target="_blank"
 							rel="noopener noreferrer"
-							class="group/cta flex items-center gap-2 pt-5 mt-5 border-t border-white/6 text-xs font-mono tracking-widest text-gray-500 uppercase hover:text-white transition-colors duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/20 rounded-sm z-10 relative"
+							class="group/cta flex items-center gap-2 pt-5 mt-5 border-t border-white/6 text-xs font-mono tracking-widest text-neutral-500 uppercase hover:text-white transition-colors duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/20 rounded-sm z-10 relative"
 						>
 							View all certifications
 							<ExternalLink class="w-3 h-3 opacity-0 -translate-x-1 transition-all duration-300 group-hover/cta:opacity-100 group-hover/cta:translate-x-0" aria-hidden="true" />
@@ -1172,12 +1171,12 @@
 			<!-- Editorial header -->
 			<div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12 pb-12 border-b border-white/6">
 				<div>
-					<p class="how-work-label text-[10px] font-mono tracking-[0.3em] text-gray-500 uppercase mb-5">Process</p>
+					<p class="how-work-label text-label font-mono tracking-[0.3em] text-neutral-500 uppercase mb-5">Process</p>
 					<h2 class="how-work-title font-black tracking-tight text-white leading-none" style="font-size: clamp(2rem, 4.5vw, 3.25rem);">
 						How I Work
 					</h2>
 				</div>
-				<p class="how-work-sub text-sm text-gray-500 leading-relaxed max-w-xs">
+				<p class="how-work-sub text-sm text-neutral-500 leading-relaxed max-w-xs">
 					Five focused phases. No wasted motion.<br/>Every decision traces back to the problem.
 				</p>
 			</div>
@@ -1205,9 +1204,9 @@
 
 						<!-- Row 1: counter + phase badge -->
 						<div class="flex items-center justify-between relative z-10">
-							<span class="text-[10px] font-mono text-gray-600 tracking-[0.25em]">{step.num}&nbsp;/&nbsp;05</span>
+							<span class="text-label font-mono text-neutral-600 tracking-[0.25em]">{step.num}&nbsp;/&nbsp;05</span>
 							<span
-								class="text-[9px] font-mono tracking-[0.12em] uppercase px-2.5 py-1 rounded-full"
+								class="text-label font-mono tracking-[0.12em] uppercase px-2.5 py-1 rounded-full"
 								style="color: {step.color}; background: {step.color}18; border: 1px solid {step.color}35;"
 							>{step.type}</span>
 						</div>
@@ -1220,7 +1219,7 @@
 
 						<!-- Row 3: description — fixed height via line-clamp keeps row consistent -->
 						<div class="relative z-10">
-							<p class="text-sm text-gray-400 leading-relaxed line-clamp-4">{step.desc}</p>
+							<p class="text-sm text-neutral-400 leading-relaxed line-clamp-4">{step.desc}</p>
 						</div>
 					</div>
 				{/each}

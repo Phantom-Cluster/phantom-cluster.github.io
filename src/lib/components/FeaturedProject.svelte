@@ -63,29 +63,12 @@
 				<div
 					class="flex flex-wrap items-center gap-4 bg-black/45 backdrop-blur-md p-4 rounded-[2rem] border border-white/10 w-fit"
 				>
-					<div class="flex -space-x-3 overflow-hidden">
-						<img
-							class="inline-block h-8 w-8 rounded-full ring-2 ring-neutral-900 object-cover"
-							src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200"
-							alt="Plugin User avatar"
-						/>
-						<img
-							class="inline-block h-8 w-8 rounded-full ring-2 ring-neutral-900 object-cover"
-							src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200"
-							alt="WordPress Developer avatar"
-						/>
-						<img
-							class="inline-block h-8 w-8 rounded-full ring-2 ring-neutral-900 object-cover"
-							src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200"
-							alt="Creator avatar"
-						/>
-					</div>
 					<div class="flex flex-col text-left">
 						<span class="text-xs font-bold text-white leading-none"
 							>Trusted by 2M+ Users</span
 						>
 						<span
-							class="text-[10px] text-neutral-400 mt-1 uppercase tracking-wider"
+							class="text-label text-neutral-400 mt-1 uppercase tracking-wider"
 							>Monochrome Design System</span
 						>
 					</div>
@@ -98,12 +81,12 @@
 					<p
 						class="text-sm text-neutral-300 max-w-[32ch] leading-snug md:text-right font-medium drop-shadow-md"
 					>
-						Spearheaded a scalable atomic design system in Figma and
-						launched white-label monochrome dashboards.
+						Led SUI 3, an atomic design system in Figma, and
+						shipped white-label monochrome dashboards.
 					</p>
 					<a
 						href="/work/wpmu-dev-dashboard"
-						class="flex items-center gap-2 border border-gray-800 rounded-full p-1.5 group hover:border-gray-600 transition-colors duration-300"
+						class="flex items-center gap-2 border border-neutral-800 rounded-full p-1.5 group hover:border-neutral-600 transition-colors duration-300"
 						aria-label="Explore WPMU DEV case study"
 					>
 						<!-- Circular Arrow Icon -->

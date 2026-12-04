@@ -7,6 +7,7 @@
 	import CsImageCard from '$lib/components/CsImageCard.svelte';
 	import LightboxModal from '$lib/components/LightboxModal.svelte';
 	import ExploreProjectComponent from '$lib/components/ExploreProjectComponent.svelte';
+	import CaseStudyTldr from '$lib/components/case-study/CaseStudyTldr.svelte';
 
 	let { data }: { data: PageData } = $props();
 	let project = $derived(data.project);
@@ -199,7 +200,6 @@
 </style>
 
 <svelte:head>
-	<title>Eclectic App Redesign | Hitanshu Sahu</title>
 </svelte:head>
 
 <LightboxModal bind:modalImg />
@@ -216,15 +216,15 @@
 				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
 					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
 					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase">Case Study — Consumer App Redesign</span>
+						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Consumer App Redesign</span>
 					</div>
 				</div>
-				<span class="text-[11px] font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Mar 2025 — Present</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Mar 2025 — Present</span>
 			</div>
 
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
-					<p class="ec-hero-eyebrow text-[11px] font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Eclectic</p>
+					<p class="ec-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Eclectic</p>
 					<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block">Built&nbsp;to</span></span>
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block text-neutral-300">Convert.</span></span>
@@ -232,30 +232,30 @@
 					</h1>
 					<div class="ec-hero-chips flex flex-wrap gap-2 mt-8">
 						{#each ['Mobile App', 'Consumer Product', 'Travel Guides', 'Multi-region'] as product}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-[10px] font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
+							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
 						{/each}
 					</div>
 				</div>
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ec-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
 						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
 						<span class="text-sm font-semibold text-neutral-800">Mobile · iOS &amp; Android</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
 						<span class="text-sm font-semibold text-neutral-800">Figma · Protopie</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Regions</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Regions</span>
 						<span class="text-sm font-semibold text-neutral-800">3 Simultaneous Markets</span>
 					</div>
 					<div class="ec-hero-meta-item pt-5 border-t border-neutral-100">
 						<div class="flex items-center gap-2 text-portfolio-accent">
-							<span class="text-[9px] font-mono tracking-widest uppercase">Scroll to explore</span>
+							<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 							<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
 							</svg>
@@ -267,16 +267,16 @@
 			<!-- 3-col impact ledger -->
 			<div class="ec-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Market Scale</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Market Scale</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
 						<span class="text-lg md:text-xl font-black text-neutral-300 tracking-tight line-through decoration-portfolio-error">1</span>
 						<span class="text-portfolio-accent font-black text-sm md:text-base leading-none">→</span>
 						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">3×</span>
 					</div>
-					<span class="text-[9px] text-neutral-400 font-mono block mt-1">Regional Markets</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">Regional Markets</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Rebuilt</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Rebuilt</span>
 					<div class="flex flex-col gap-0.5">
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Onboarding</span>
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Player Controls</span>
@@ -284,7 +284,7 @@
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Net-new</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Net-new</span>
 					<div class="flex flex-col gap-0.5">
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Transcript</span>
 						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">3D Live Map</span>
@@ -307,6 +307,27 @@
 		</div>
 	</section>
 
+	<CaseStudyTldr
+		problem="Eclectic's travel-tour app was losing buyers before purchase and giving them little reason to come back."
+		role="Product Designer"
+		team="Me, working directly with the founder"
+		timeline="Mar 2025 – Present"
+		actions={[
+			'Traced every drop-off through the purchase funnel, from first open to repeat use.',
+			'Rebuilt onboarding to show the value before asking for anything.',
+			'Redesigned the tour player (seek controls, transcript) and made bought vs. not-bought content obvious.',
+			'Added an interactive 3D map, language switching and a profile with real engagement history.'
+		]}
+		decision="We focused every screen on one goal: get users to buy, then give them a reason to return. Features that didn't serve that goal were cut or deferred."
+		results={[
+			{ value: '3×', label: 'Regional markets supported' },
+			{ value: 'New', label: 'Transcript and 3D map features' },
+			{ value: 'Rebuilt', label: 'Onboarding from scratch' },
+			{ value: 'Mobile-first', label: 'Design language system' }
+		]}
+		attribution="I owned the design end to end, working directly with the founder on priorities."
+	/>
+
 	<!-- ═══════════════════════════════════════════════
 	     STAGE 2: DARK METRICS
 	     ═══════════════════════════════════════════════ -->
@@ -318,7 +339,7 @@
 					<div class="lg:col-span-8 ij-wrap" style="border-radius: 2rem;">
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 lg:p-14 flex flex-col justify-between" style="border-radius: calc(2rem - 1px);">
-							<p class="text-[11px] font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · Mobile App · Travel Guides · Multi-region</p>
+							<p class="text-label font-mono tracking-widest text-neutral-500 uppercase mb-8">{project.role} · Mobile App · Travel Guides · Multi-region</p>
 							<h2 class="text-3xl lg:text-5xl font-black tracking-tight text-white leading-[1.05]">
 								Every surface was broken. <span class="text-shimmer-white">We rebuilt the whole thing</span> — from onboarding to the player, the map, the profile, and everything in between.
 							</h2>
@@ -328,11 +349,11 @@
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-between" style="border-radius: calc(2rem - 1px);">
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Client</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-3">Client</span>
 								<span class="text-4xl font-black tracking-tighter text-white">Eclectic</span>
 							</div>
 							<div>
-								<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-2">Tools</span>
+								<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase block mb-2">Tools</span>
 								<span class="text-sm font-semibold text-neutral-300">Figma · Protopie</span>
 							</div>
 						</div>
@@ -343,7 +364,7 @@
 					<div class="ij-wrap" style="border-radius: 2rem;">
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Net-new Feature</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Net-new Feature</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-4xl font-black tracking-tight text-white stat-glow-white">Transcript</span>
 							</div>
@@ -353,7 +374,7 @@
 					<div class="ij-wrap" style="border-radius: 2rem; background: rgba(0, 230, 118, 0.1);">
 						<div class="ij-spin-green"></div>
 						<div class="ij-inner bg-[#061a0f] p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Net-new Feature</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Net-new Feature</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-4xl font-black tracking-tight text-portfolio-success stat-glow-green">3D Map</span>
 							</div>
@@ -363,7 +384,7 @@
 					<div class="ij-wrap" style="border-radius: 2rem;">
 						<div class="ij-spin"></div>
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
-							<span class="text-[9px] font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Rebuilt</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Rebuilt</span>
 							<div class="flex items-baseline gap-2 mb-3">
 								<span class="text-4xl font-black tracking-tight text-white stat-glow-white">Onboarding</span>
 							</div>
@@ -379,7 +400,7 @@
 		<section class="bg-black px-6 pt-4 pb-24">
 			<div class="max-w-7xl mx-auto">
 				<div class="mb-12 cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Before → After</span>
 					<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">From a manual-heavy UI<br/>to a localized, AI-assisted pipeline.</h2>
 				</div>
 				<div class="grid grid-cols-1 md:grid-cols-2 gap-5 cs-grid-stagger">
@@ -409,7 +430,7 @@
 		<section class="bg-black px-6 pb-24">
 			<div class="max-w-7xl mx-auto">
 				<div class="mb-12 cs-fade-up">
-					<span class="text-[9px] font-mono tracking-[0.25em] text-neutral-500 uppercase">Key Screens</span>
+					<span class="text-label font-mono tracking-[0.25em] text-neutral-500 uppercase">Key Screens</span>
 					<h2 class="text-3xl lg:text-4xl font-black tracking-tight text-white mt-3 leading-[1.05]">Every surface designed<br/>for multi-region delivery.</h2>
 				</div>
 
@@ -459,7 +480,7 @@
 					<div class="md:w-[260px] shrink-0">
 						<div class="sticky top-32">
 							<div class="flex items-center gap-3 mb-5 cs-fade-up">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-300 uppercase">01</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-300 uppercase">01</span>
 								<div class="h-px flex-1 bg-neutral-200"></div>
 							</div>
 							<h2 class="text-4xl md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.9] cs-fade-up">The<br/>Problem</h2>
@@ -484,7 +505,7 @@
 								{ id: '06', area: 'Language',        was: 'No multi-region support. Every market required a separate build.' },
 							] as item}
 								<div class="group flex items-start gap-5 py-4 border-t border-neutral-100 hover:bg-neutral-50 transition-colors px-1 -mx-1 rounded-lg">
-									<span class="text-[10px] font-mono text-neutral-300 pt-0.5 w-6 shrink-0">{item.id}</span>
+									<span class="text-label font-mono text-neutral-300 pt-0.5 w-6 shrink-0">{item.id}</span>
 									<span class="text-sm font-black text-neutral-900 w-28 shrink-0 pt-0.5">{item.area}</span>
 									<span class="text-sm text-neutral-500 leading-relaxed">{item.was}</span>
 								</div>
@@ -495,7 +516,7 @@
 						<figure class="rounded-2xl overflow-hidden border border-neutral-100 cs-fade-up">
 							<div class="px-4 py-2.5 border-b border-neutral-100 bg-neutral-50 flex items-center gap-2">
 								<div class="w-1.5 h-1.5 rounded-full bg-red-400"></div>
-								<span class="text-[9px] font-mono tracking-widest text-[#EF4444] uppercase">Before — Original UI</span>
+								<span class="text-label font-mono tracking-widest text-[#EF4444] uppercase">Before — Original UI</span>
 							</div>
 							<button
 								type="button"
@@ -513,7 +534,7 @@
 								</div>
 								<div class="img-preview-badge">
 									<svg class="w-2.5 h-2.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
-									<span class="text-[9px] text-white/60 font-mono tracking-wider">View full image</span>
+									<span class="text-label text-white/60 font-mono tracking-wider">View full image</span>
 								</div>
 							</button>
 						</figure>
@@ -525,7 +546,7 @@
 					<div class="md:w-[260px] shrink-0">
 						<div class="sticky top-32">
 							<div class="flex items-center gap-3 mb-5 cs-fade-up">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-300 uppercase">02</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-300 uppercase">02</span>
 								<div class="h-px flex-1 bg-neutral-200"></div>
 							</div>
 							<h2 class="text-4xl md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.9] cs-fade-up">Design<br/>Decisions</h2>
@@ -543,11 +564,11 @@
 							<div class="grid grid-cols-[1fr_1fr] border border-neutral-200 rounded-2xl overflow-hidden">
 								<div class="px-5 py-3 border-b border-neutral-200 bg-neutral-50 flex items-center gap-2">
 									<div class="w-1.5 h-1.5 rounded-full bg-red-400"></div>
-									<span class="text-[9px] font-mono tracking-widest text-neutral-500 uppercase">Was</span>
+									<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Was</span>
 								</div>
 								<div class="px-5 py-3 border-b border-l border-neutral-200 bg-neutral-50 flex items-center gap-2">
 									<div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div>
-									<span class="text-[9px] font-mono tracking-widest text-neutral-500 uppercase">Now</span>
+									<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Now</span>
 								</div>
 								{#each [
 									{ was: 'No onboarding context',         now: 'Value-first onboarding — rebuilt from scratch' },
@@ -592,7 +613,7 @@
 					<div class="md:w-[260px] shrink-0">
 						<div class="sticky top-32">
 							<div class="flex items-center gap-3 mb-5 cs-fade-up">
-								<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-300 uppercase">03</span>
+								<span class="text-label font-mono tracking-[0.3em] text-neutral-300 uppercase">03</span>
 								<div class="h-px flex-1 bg-neutral-200"></div>
 							</div>
 							<h2 class="text-4xl md:text-5xl font-black tracking-tight text-neutral-900 leading-[0.9] cs-fade-up">What<br/>Shipped</h2>
@@ -618,7 +639,7 @@
 								{ label: 'FAQ & Support',       status: 'rebuilt',  color: 'bg-blue-50 border-blue-200 text-blue-700' },
 							] as chip}
 								<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-semibold {chip.color}">
-									<span class="uppercase text-[8px] font-mono tracking-widest opacity-60">{chip.status}</span>
+									<span class="uppercase text-label font-mono tracking-widest opacity-60">{chip.status}</span>
 									{chip.label}
 								</span>
 							{/each}
@@ -656,7 +677,7 @@
 		<div class="max-w-7xl mx-auto">
 
 			<div class="mb-12 cs-fade-up">
-				<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-400 uppercase mb-3 block">05 — Feature Highlights</span>
+				<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase mb-3 block">05 — Feature Highlights</span>
 				<h2 class="text-3xl md:text-4xl font-black tracking-tight text-neutral-900">Key flows &amp; interactions</h2>
 			</div>
 
@@ -689,7 +710,7 @@
 	     ═══════════════════════════════════════════════ -->
 	<section data-theme="dark" class="bg-black px-6 py-24">
 		<div class="max-w-7xl mx-auto cs-fade-up">
-			<span class="text-[9px] font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-6">06 — Figma File</span>
+			<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-6">06 — Figma File</span>
 			<h2 class="text-3xl md:text-4xl font-black tracking-tight text-white mb-10">Design file walkthrough</h2>
 			<div class="rounded-4xl overflow-hidden border border-white/5">
 				<video
@@ -713,9 +734,9 @@
 				<!-- Header band -->
 				<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 					<div class="flex items-center gap-3 mb-8">
-						<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
 						<div class="h-px flex-1 bg-white/5"></div>
-						<span class="text-[10px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 					</div>
 					<h2 class="text-5xl md:text-7xl font-black tracking-tight text-white leading-[0.88] mb-0">Full&nbsp;Rebuild.<br/><span class="text-neutral-500">Shipped.</span></h2>
 				</div>
@@ -724,7 +745,7 @@
 					<div class="p-8 md:p-10 flex flex-col">
 						<div class="flex items-center gap-2 mb-5">
 							<div class="w-1.5 h-1.5 rounded-full bg-portfolio-success shrink-0 animate-pulse"></div>
-							<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-success/70 uppercase">Net-new</span>
+							<span class="text-label font-mono tracking-[0.3em] text-portfolio-success/70 uppercase">Net-new</span>
 						</div>
 						<p class="text-2xl font-black text-white leading-snug mb-3">Transcript &amp;<br/>Live Map.</p>
 						<p class="text-sm text-neutral-500 leading-relaxed flex-1">Two features that didn't exist in the product. Transcript gives users a second mode to engage with tour audio. The interactive 3D map puts their live position on the route — essential for a product built around navigating cities on foot.</p>
@@ -732,7 +753,7 @@
 					<div class="p-8 md:p-10 flex flex-col">
 						<div class="flex items-center gap-2 mb-5">
 							<div class="w-1.5 h-1.5 rounded-full bg-portfolio-accent shrink-0 animate-pulse"></div>
-							<span class="text-[8px] font-mono tracking-[0.3em] text-portfolio-accent/70 uppercase">Rebuilt</span>
+							<span class="text-label font-mono tracking-[0.3em] text-portfolio-accent/70 uppercase">Rebuilt</span>
 						</div>
 						<p class="text-2xl font-black text-white leading-snug mb-3">Onboarding<br/>from scratch.</p>
 						<p class="text-sm text-neutral-500 leading-relaxed flex-1">The old flow dropped users straight into the app. The new onboarding surfaces the product value before asking for a purchase — showing previews, tour highlights, and the gated experience users unlock on buy.</p>
@@ -740,7 +761,7 @@
 					<div class="p-8 md:p-10 flex flex-col">
 						<div class="flex items-center gap-2 mb-5">
 							<div class="w-1.5 h-1.5 rounded-full bg-neutral-500 shrink-0"></div>
-							<span class="text-[8px] font-mono tracking-[0.3em] text-neutral-500 uppercase">Redesigned</span>
+							<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Redesigned</span>
 						</div>
 						<p class="text-2xl font-black text-white leading-snug mb-3">Player · Profile<br/>· Language.</p>
 						<p class="text-sm text-neutral-500 leading-relaxed flex-1">Player gained −10s / +15s seek controls. Profile was rebuilt to surface purchase history, tours completed, and dropped reviews. Language switching was added for simultaneous deployment across 3 regional markets.</p>

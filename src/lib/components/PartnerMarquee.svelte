@@ -10,7 +10,7 @@
 			class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"
 		></div>
 		<div
-			class="relative h-full w-full items-center justify-center rounded-full bg-white px-5 py-2 flex text-[10px] font-mono tracking-widest text-gray-500 uppercase z-10"
+			class="relative h-full w-full items-center justify-center rounded-full bg-white px-5 py-2 flex text-label font-mono tracking-widest text-neutral-500 uppercase z-10"
 		>
 			Proud to work with
 		</div>

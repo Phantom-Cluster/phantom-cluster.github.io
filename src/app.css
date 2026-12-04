@@ -48,8 +48,32 @@
   --color-portfolio-success: #00E676;   /* electric mint — 12.4:1 on dark, never use on white */
   --color-portfolio-error:   #FF3B30;
 
-  --font-sans: 'Geist', 'Satoshi', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Space Mono', monospace;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ── Type scale (semantic) — use these instead of text-[Npx] ──────────
+     Floor for any readable text is 12px (--text-label). 8–10px is legacy. */
+  --text-label: 0.75rem;        /* 12px — mono eyebrow labels, chips, tags */
+  --text-label--line-height: 1.4;
+  --text-caption: 0.8125rem;    /* 13px — metadata, footnotes */
+  --text-caption--line-height: 1.5;
+  --text-body: 1rem;            /* 16px — paragraphs */
+  --text-body--line-height: 1.65;
+  --text-lead: 1.25rem;         /* 20px — intro paragraphs */
+  --text-lead--line-height: 1.6;
+  --text-display: clamp(2.5rem, 4vw + 1rem, 4.5rem); /* section headings */
+  --text-display--line-height: 1.05;
+
+  /* ── Motion ─────────────────────────────────────────────────────────── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 200ms;   /* hovers, toggles */
+  --duration-base: 450ms;   /* reveals, fades */
+  --duration-slow: 900ms;   /* hero / section entrances */
+
+  /* ── Radius scale ───────────────────────────────────────────────────── */
+  --radius-chip: 9999px;
+  --radius-card: 1.5rem;    /* = rounded-3xl */
+  --radius-panel: 2rem;
 }
 
 @layer base {
