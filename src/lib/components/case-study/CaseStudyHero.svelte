@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { gsap } from 'gsap';
 	import { roleById } from '$lib/data/profile';
+	import LetterGlitch from '$lib/components/ui/LetterGlitch.svelte';
 
 	interface Props {
 		title: string;
@@ -51,7 +52,23 @@
 </script>
 
 <!-- bg-white here is intentional — prevents the GSAP dark-stage bleed from inverting hero text -->
-<section class="w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+<section class="relative isolate overflow-hidden w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+	<!-- Decorative Letter Glitch background: blurred and faded so the text stays readable -->
+	<div class="cs-hero-glitch absolute inset-0 -z-10 pointer-events-none" aria-hidden="true">
+		<LetterGlitch
+			class="absolute inset-0"
+			lightMode
+			baseColor="#18181b"
+			glitchColors={['#136fa6', '#18181b']}
+			baseOpacity={0.32}
+			glitchAmount={0.45}
+			fontSize={15}
+			flow={0.7}
+			dpr={1.5}
+		/>
+		<div class="absolute inset-0 bg-gradient-to-b from-white/0 via-white/15 to-white"></div>
+		<div class="absolute inset-0 bg-white/55 md:bg-transparent md:bg-gradient-to-r md:from-white/60 md:via-white/15 md:to-transparent"></div>
+	</div>
 	<div class="max-w-7xl mx-auto w-full">
 
 		<!-- Top meta strip -->
