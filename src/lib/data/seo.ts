@@ -1,3 +1,5 @@
+import { NAME, HEADLINE, SUBTITLE, YEARS_LABEL } from './profile';
+
 export const SITE_URL = 'https://phantom-cluster.github.io';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
@@ -7,21 +9,19 @@ export interface PageSeo {
 	type?: 'website' | 'article';
 }
 
-const NAME = 'Hitanshu Sahu';
-
 export const DEFAULT_SEO: PageSeo = {
-	title: `${NAME} — Senior Product Designer · SaaS & Design Systems`,
+	title: `${NAME} — ${HEADLINE} · ${SUBTITLE}`,
 	description:
-		'Hitanshu Sahu is a Senior Product Designer with 7 years designing SaaS products and design systems at WPMU DEV and Themeisle. Open to full-time roles in India or remote.'
+		`${NAME} is a ${HEADLINE} with ${YEARS_LABEL} designing SaaS products and design systems at WPMU DEV and Themeisle. Open to full-time roles in India or remote.`
 };
 
 /** Per-route SEO. Keys are pathnames without a trailing slash ('' = home). */
 export const PAGE_SEO: Record<string, PageSeo> = {
 	'': DEFAULT_SEO,
 	'/about': {
-		title: `About — ${NAME}, Senior Product Designer`,
+		title: `About — ${NAME}, ${HEADLINE}`,
 		description:
-			'7 years designing SaaS products, design systems and WordPress products at WPMU DEV, Themeisle, Ideajam and Eclectic. Experience, skills and certifications.'
+			`${YEARS_LABEL} designing SaaS products, design systems and WordPress products at WPMU DEV, Themeisle, Ideajam and Eclectic. Experience, skills and certifications.`
 	},
 	'/work': {
 		title: `Selected Work — ${NAME}`,
@@ -31,30 +31,34 @@ export const PAGE_SEO: Record<string, PageSeo> = {
 	'/contact': {
 		title: `Contact — ${NAME}`,
 		description:
-			'Hiring a Senior Product Designer? Email, LinkedIn, or book a 30-minute call. Also available for select freelance projects.'
+			`Hiring a ${HEADLINE}? Email, LinkedIn, or book a 30-minute call. Also available for select freelance projects.`
 	},
 	'/work/wpmu-dev-dashboard': {
 		title: `WPMU DEV Plugin Suite & SUI 3 Design System — Case Study | ${NAME}`,
 		description:
-			'Lead product designer on SUI 3, one design system for 6 WordPress plugins. +47% Pro conversions, −43% onboarding drop-off, Smush 1M → 2M+ installs.',
+			// TODO(owner): removed unapproved "−43% onboarding drop-off"; re-add only if confirmed.
+			'Product designer on SUI 3, one design system used across 6 WPMU DEV plugins. +47% Pro conversions, Smush 1M → 2M+ installs.',
 		type: 'article'
 	},
 	'/work/ideajam-kanban-saas': {
 		title: `Ideajam Kanban SaaS Redesign — Case Study | ${NAME}`,
 		description:
-			'Redesigned a Kanban SaaS around a clear 4-stage idea flow and a white-label design system. 5 → 3 clicks (−40% steps), zero custom enterprise requests.',
+			// TODO(owner): Ideajam step reduction (4 to 2 steps, −50% OR 5 to 3 clicks, −40%) is unconfirmed, so no number is stated here.
+			'Redesigned a Kanban SaaS around a clear 4-stage idea flow and a white-label design system.',
 		type: 'article'
 	},
 	'/work/eclectic-app-design': {
 		title: `Eclectic Travel App Redesign — Case Study | ${NAME}`,
 		description:
-			'End-to-end redesign of a travel-tour app to drive purchases and repeat use: new onboarding, seek controls, transcripts, 3D map, 3 regional markets.',
+			// TODO(owner): "3 regional markets" removed (unapproved claim).
+			'End-to-end redesign of a travel-tour app to drive purchases and repeat use: new onboarding, seek controls, transcripts and an interactive 3D map.',
 		type: 'article'
 	},
 	'/work/themeisle-starter-templates': {
 		title: `Neve Starter Templates for Themeisle — Case Study | ${NAME}`,
 		description:
-			'Designed 50+ fast starter templates across 20+ niches for the Neve WordPress theme (PageSpeed 100) during its growth to 200K+ active installs.',
+			// TODO(owner): removed unapproved "PageSpeed 100", "20+ niches" and "200K+ active installs" claims; re-add only if confirmed.
+			'Designed 50+ starter templates for the Neve WordPress theme (the library is 110+ today).',
 		type: 'article'
 	},
 	'/work/spotify-redesign': {

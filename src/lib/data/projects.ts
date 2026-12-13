@@ -1,3 +1,5 @@
+import { roleById } from './profile';
+
 export type Project = {
 	title: string;
 	slug: string;
@@ -18,11 +20,12 @@ export const projects: Project[] = [
 		title: 'WPMU DEV Dashboard & Design System',
 		slug: 'wpmu-dev-dashboard',
 		description: 'Redesigned the core WPMU DEV plugin suite and shipped a scalable atomic design system — growing Smush to 2M+ installs and lifting Pro conversions by 47%.',
-		role: 'Product Designer',
+		role: roleById('wpmu-dev').title,
 		problem: 'Plugin inconsistency was fragmenting the WPMU DEV user base — high drop-off in Smush\'s compression flow, poor onboarding completion for Hummingbird Pro, and a Snapshot restore UX generating disproportionate support volume. The business needed a unified design system to consolidate the ecosystem and drive Pro tier upgrades.',
 		process: 'Built an atomic design system with accessibility baked in from the token level. Redesigned key plugin flows using Figma prototypes tested via Maze, then synthesized usability findings to prioritize which friction points were costing the most conversions.',
 		solution: 'Launched a unified dashboard with a monochrome mode for white-label use. Reduced Smush\'s compression flow from 7 steps to 4, restructured Hummingbird\'s onboarding to surface the performance win earlier, and redesigned Snapshot\'s restore UX with scoped selection (DB · Files · Both) to eliminate the top support ticket category.',
 		outcome: 'Smush grew from 1M to 2M+ active installs. Pro conversion rate increased +47%. Bounce rate across key plugin pages dropped 37%. Snapshot\'s selective restore redesign eliminated the most common restore-error support ticket category within the first quarter post-launch.',
+		// TODO(owner): bounce rate and Pro conversion figures approved 2026-12-13; "3 developers / 1 PM" style claims and onboarding drop-off are not.
 		metrics: ['1M → 2M+ Active Installs', 'Bounce Rate −37%', 'Pro Conversions +47%'],
 		tags: ['SaaS', 'Design System', 'WordPress', 'UX/UI'],
 		thumbnail: '/images/projects/wpmu-sui3-thumb.jpg',
@@ -34,11 +37,12 @@ export const projects: Project[] = [
 		title: 'Ideajam Kanban Redesign',
 		slug: 'ideajam-kanban-saas',
 		description: 'Redesigned a Kanban SaaS platform to remove collaboration bottlenecks and build a white-label system adopted by enterprise clients without modification.',
-		role: 'UI/UX Designer',
+		role: roleById('ideajam').title,
 		problem: 'The existing Kanban interface had no clear visual hierarchy between idea stages, causing users to lose track of card status and rely on external documentation. The product also lacked a white-label foundation, blocking enterprise clients who required brand-neutral deployments.',
 		process: 'Mapped user-reported friction points against session recordings to identify where cards stalled in the workflow. Designed a structured 4-stage visual flow and built a white-label design system from scratch, separating brand tokens from structural components so enterprise clients could apply their own identity without engineering rework.',
 		solution: 'Delivered a restructured Kanban interface with explicit stage progression, visual status indicators, and a white-label component system built on separated brand tokens. Enterprise clients received a single Figma handoff they could deploy without modification.',
 		outcome: 'Reduced the steps required to progress an idea from submission to review by 40%. The white-label design system was adopted by enterprise clients without any custom implementation requests to the engineering team post-launch.',
+		// TODO(owner): Ideajam step reduction unconfirmed (4 to 2 steps, −50% OR 5 to 3 clicks, −40%); the −40% figures in this entry are unapproved.
 		metrics: ['Idea Progression −40% Steps', 'Enterprise White-label: 0 Custom Requests', '0 Engineering Rework Post-Handoff'],
 		tags: ['SaaS', 'Kanban', 'UI Design', 'B2B'],
 		thumbnail: '/videos/ideajam/ideation%20%20card%20and%20idea%20page.webp',
@@ -50,7 +54,7 @@ export const projects: Project[] = [
 		title: 'Eclectic App Redesign',
 		slug: 'eclectic-app-design',
 		description: 'Full redesign of a travel tours app — rebuilt to drive purchase conversion, then deliver an experience compelling enough to bring users back.',
-		role: 'Product Designer',
+		role: roleById('eclectic').title,
 		problem: 'The app was doing everything possible to lose a buyer before they converted. Onboarding dropped users into the product with no context or value signal. The tour player had no seek controls — if you missed a moment in the audio, you were stuck. Preview states treated purchased and un-purchased content identically, so there was nothing to unlock. The profile was effectively empty: no purchase history, no tour progress, no reviews. And there was no map — for a product built around physical guided tours.',
 		process: 'Traced every drop-off back through the purchase funnel: what makes someone decide to buy, and what makes them open the app again the next day. Rebuilt onboarding to surface the value proposition before asking for anything. Redesigned preview states to create a clear bought vs. un-bought distinction. Added −10s / +15s seek controls to the player after identifying that users were repeatedly scrubbing back. Designed transcript as a new feature — a second mode of engaging with tour content. Rebuilt the profile section around real engagement data: tours completed, purchase history, dropped reviews. Designed an interactive 3D map with live position tracking. Added language switching for multi-region deployment.',
 		solution: 'New onboarding that converts. Transcript as a native feature. A player with actual seek controls. Preview states that communicate what a purchase unlocks. Profile with real engagement history — tours done, purchases made, reviews left. Interactive 3D map with live tour position. Language switching built into the system. A product redesigned to earn the buy, then justify every re-open.',
@@ -170,11 +174,12 @@ export const projects: Project[] = [
 		title: 'Neve Theme Starter Templates',
 		slug: 'themeisle-starter-templates',
 		description: 'Designed 50+ niche-specific starter templates for Neve WordPress Theme, contributing to the plugin crossing 200,000 active installations.',
-		role: 'Starter Template Designer',
+		role: roleById('themeisle').title,
 		problem: 'Neve\'s non-developer users were abandoning the theme in the early activation period — launching from a blank canvas without design expertise created high churn before the first page was published. The theme needed a library of niche-specific starter templates to lower the activation barrier and extend its reach beyond developers.',
 		process: 'Conducted niche research across 20+ industry verticals to identify the visual patterns users in each category expected, then designed templates that met those expectations while staying within Neve\'s performance constraints. Each template was tested against Lighthouse benchmarks before delivery.',
 		solution: 'Delivered 50+ responsive starter templates spanning niches from medical to restaurant to creative portfolio, each optimized for Lighthouse performance and built on Neve\'s Gutenberg and Elementor component system. Templates gave non-developer users a complete starting point they could launch the same day.',
 		outcome: 'Themeisle found the Spotify redesign concept on Behance — that piece opened the initial conversation, and this role followed. The starter template library became a primary activation tool for non-developer users. Neve crossed 200,000 active installations during the period, with templates cited as a key driver of user retention past the initial activation threshold.',
+		// TODO(owner): "20+ niches", "PageSpeed 100% · 0.6s · 28KB" and "200K+ installs" are unapproved metrics; confirm or remove.
 		metrics: ['50+ Templates Across 20+ Niches', 'PageSpeed 100% · 0.6s · 28KB Base', 'Contributed to 200K+ Installs'],
 		tags: ['WordPress', 'Web Design', 'UI', 'Templates'],
 		thumbnail: '/videos/Themeisle/Neve%20Wine.webp',
