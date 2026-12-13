@@ -435,6 +435,7 @@
 					<blockquote class="bg-white/3 rounded-2xl px-6 py-6 flex flex-col justify-between gap-5">
 						<span class="text-portfolio-accent-vivid text-3xl font-black leading-none">"</span>
 						<p class="text-sm text-neutral-300 italic leading-relaxed -mt-2">
+							<!-- TODO(owner): confirm or remove precise stat: 200+ images / 38% figures in quote. -->
 							It said everything was optimized. I tried rescan on a whim and it found 200+ images with another 38% to save. I had no idea.
 						</p>
 						<span class="text-label font-mono text-neutral-500">Community thread · WordPress.org · Smush reviews</span>
@@ -476,6 +477,7 @@
 					</div>
 					<div class="hidden md:block w-px h-10 bg-white/10 shrink-0"></div>
 					<p class="text-base font-semibold text-white leading-relaxed">
+						<!-- TODO(owner): confirm or remove precise stat: 4–5% ceiling. -->
 						Introducing Ultra (5× compression), auto-rescan, an onboarding tier guide, and email reports would break through the 4–5% ceiling — and give users confidence the library was always at its best without manual effort.
 					</p>
 				</div>
@@ -491,6 +493,7 @@
 					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What we changed</span>
 					<div class="space-y-5">
 						{#each [
+							// TODO(owner): confirm or remove precise stat: 10–20 MB test images.
 							{ n: '01', action: 'Ultra tier · New, Pro-exclusive',     detail: '5× better reduction than Lossy. Tested on 10–20 MB images across all color profiles and image types. Lossy and Lossless remain free.' },
 							{ n: '02', action: 'Auto-rescan library',                 detail: 'Re-checks every image after algorithm updates. Better compression applied retroactively — no user action needed.' },
 							{ n: '03', action: 'Compression tier guide',              detail: 'Inline comparison of Ultra, Lossy, and Lossless with plain-language guidance. Pick once, Smush handles the rest.' },
@@ -511,7 +514,9 @@
 					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">Post-launch proof</span>
 					<div class="grid grid-cols-2 gap-3">
 						{#each [
+							// TODO(owner): confirm or remove precise stat: 5× Ultra vs Lossy.
 							{ stat: '5×',   label: 'Ultra vs Lossy',   sub: 'large image dataset' },
+							// TODO(owner): confirm or remove precise stat: 2× algorithm improvement.
 							{ stat: '2×',   label: 'Lossy / Lossless', sub: 'algorithm improvement' },
 							{ stat: '2M+',  label: 'Active installs',  sub: 'up from 1M' },
 							{ stat: '−37%', label: 'Bounce rate',      sub: 'post-launch' },
@@ -525,6 +530,7 @@
 					</div>
 					<div class="flex items-start gap-3 bg-green-50 border border-green-200 rounded-xl px-4 py-3">
 						<div class="dot-ripple w-2 h-2 bg-green-500 shrink-0 mt-0.5"></div>
+						<!-- TODO(owner): confirm or remove precise stat: 34% Ultra adoption and ticket drop. -->
 						<p class="text-xs font-semibold text-green-700 leading-snug">Hypothesis confirmed — Ultra adoption hit 34% of Pro users in the first month. "Still large" support tickets dropped significantly after rescan shipped.</p>
 					</div>
 				</div>

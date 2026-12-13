@@ -264,6 +264,7 @@
 							They were failing at <span class="shimmer-red">trust.</span>
 						</p>
 						<div class="flex flex-wrap gap-2">
+							<!-- TODO(owner): confirm or remove precise stat: survey/session counts (214 surveys + 8 usability sessions). -->
 							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-label font-mono text-neutral-400 uppercase tracking-widest">214 surveys</span>
 							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-label font-mono text-neutral-400 uppercase tracking-widest">8 sessions</span>
 							<span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-label font-mono text-neutral-400 uppercase tracking-widest">Hummingbird beta</span>
@@ -349,7 +350,9 @@
 					<div class="grid grid-cols-2 gap-3">
 						{#each [
 							{ stat: '<1s',  label: 'Page load',       sub: 'from 5–6s' },
+							// TODO(owner): confirm or remove precise stat: performance +75% (approved number is 75%) and 20+ deployments.
 							{ stat: '+75%', label: 'Performance',     sub: '20+ deployments' },
+							// TODO(owner): confirm or remove precise stat: support tickets −42%.
 							{ stat: '−42%', label: 'Support tickets', sub: '"not working"' },
 							{ stat: '−37%', label: 'Bounce rate',     sub: 'post-launch' },
 						] as m}
@@ -362,6 +365,7 @@
 					</div>
 					<div class="flex items-start gap-3 bg-green-50 border border-green-200 rounded-xl px-4 py-3">
 						<div class="dot-ripple w-2 h-2 bg-green-500 shrink-0 mt-0.5"></div>
+						<!-- TODO(owner): confirm or remove precise stat: 42% ticket drop claim. -->
 						<p class="text-xs font-semibold text-green-700 leading-snug">Hypothesis confirmed — "not working" tickets dropped 42%. Users stopped disabling active features within 2 weeks of launch.</p>
 					</div>
 				</div>

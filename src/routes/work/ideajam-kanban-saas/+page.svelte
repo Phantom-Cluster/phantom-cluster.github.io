@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -390,7 +391,7 @@
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
 					<p class="ij-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Ideajam</p>
-					<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block">Kanban&nbsp;SaaS</span></span>
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block text-neutral-300">&amp;&nbsp;White&#8209;label</span></span>
 						<span class="block overflow-hidden pb-[0.08em]"><span class="ij-hero-line block">Redesign.</span></span>
@@ -400,7 +401,9 @@
 							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
 						{/each}
 					</div>
+					<CaseStudyHeroImage placement="under" src="/images/projects/ideajam-card.webp" alt="Ideajam idea canvas screen from the Kanban SaaS redesign" />
 				</div>
+				<CaseStudyHeroImage placement="side" src="/images/projects/ideajam-card.webp" alt="Ideajam idea canvas screen from the Kanban SaaS redesign" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ij-hero-meta-item">
 						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
@@ -486,7 +489,7 @@
 		]}
 		decision="We built the white-label system into the foundation instead of making one-off custom themes per client. It took longer up front, but enterprise clients could deploy it without any engineering changes."
 		results={[
-			{ value: '−40%', label: 'Steps to move an idea to review' },
+			{ value: '−50%', label: 'Steps to move an idea to review' },
 			{ value: '0', label: 'Custom requests from enterprise clients' },
 			{ value: '0', label: 'Engineering rework after handoff' },
 			{ value: '4 stages', label: 'Clear idea flow' }
@@ -531,7 +534,7 @@
 						<div class="ij-inner bg-neutral-950 p-10 flex flex-col justify-center" style="border-radius: calc(2rem - 1px);">
 							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase block mb-4">Progression Steps</span>
 							<div class="flex items-baseline gap-2 mb-3">
-								<span class="text-5xl font-black tracking-tight text-white stat-glow-white">−40%</span>
+								<span class="text-5xl font-black tracking-tight text-white stat-glow-white">−50%</span>
 							</div>
 							<p class="text-sm text-neutral-500 leading-relaxed">Steps to move a card from submission to review, post-redesign.</p>
 							<!-- Stage collapse visual: 4 nodes → 2 on enter -->
@@ -843,7 +846,7 @@
 							<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase block mb-4">Result</span>
 							<div class="grid grid-cols-2 gap-3 mb-4">
 								<div class="bg-neutral-950 rounded-xl px-4 py-4 border border-neutral-800">
-									<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">−40%</span>
+									<span class="text-[clamp(1.4rem,3vw,2rem)] font-black text-portfolio-success tracking-tight leading-none block">−50%</span>
 									<span class="text-xs font-semibold text-white block mt-1">Steps to review</span>
 									<span class="text-label text-neutral-500">4 → 2 stages</span>
 								</div>
@@ -1156,7 +1159,7 @@
 							<div class="grid grid-cols-[1fr_120px_140px] items-center px-5 py-4 border-b border-neutral-100">
 								<span class="text-sm font-medium text-neutral-600">Card progression</span>
 								<span class="text-sm font-bold text-neutral-300 line-through">4 stages</span>
-								<span class="text-sm font-bold text-neutral-900">2 stages <span class="text-label font-mono text-portfolio-success">−40%</span></span>
+								<span class="text-sm font-bold text-neutral-900">2 stages <span class="text-label font-mono text-portfolio-success">−50%</span></span>
 							</div>
 							<div class="grid grid-cols-[1fr_120px_140px] items-center px-5 py-4 border-b border-neutral-100">
 								<span class="text-sm font-medium text-neutral-600">Token system</span>

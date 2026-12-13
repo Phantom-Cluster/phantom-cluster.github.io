@@ -29,6 +29,7 @@ let failures = 0;
 for (const f of files) {
 	const lines = readFileSync(f, 'utf8').split('\n');
 	lines.forEach((line, i) => {
+		if (/^\s*(\/\/|\*|\/\*)/.test(line)) return; // comments may quote forbidden words
 		// A line, or the line after a TODO(owner) comment, is considered flagged.
 		if (/TODO\(owner\)/.test(line) || /TODO\(owner\)/.test(lines[i - 1] ?? '')) return;
 		for (const [re, msg] of rules) {

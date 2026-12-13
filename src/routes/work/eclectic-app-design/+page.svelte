@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { roleById } from '$lib/data/profile';
+	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -10,6 +12,8 @@
 	import CaseStudyTldr from '$lib/components/case-study/CaseStudyTldr.svelte';
 
 	let { data }: { data: PageData } = $props();
+	const eclectic = roleById('eclectic');
+	const eclecticDates = `${eclectic.start} — ${eclectic.end}`;
 	let project = $derived(data.project);
 
 	let pageWrapperEl: HTMLElement;
@@ -219,13 +223,13 @@
 						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Consumer App Redesign</span>
 					</div>
 				</div>
-				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Mar 2025 — Present</span>
+				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">{eclecticDates}</span>
 			</div>
 
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
 					<p class="ec-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Eclectic</p>
-					<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block">Built&nbsp;to</span></span>
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block text-neutral-300">Convert.</span></span>
 						<span class="block overflow-hidden pb-[0.08em]"><span class="ec-hero-line block">Then&nbsp;Keep.</span></span>
@@ -235,7 +239,9 @@
 							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
 						{/each}
 					</div>
+					<CaseStudyHeroImage placement="under" src="/images/projects/eclectic-card.webp" alt="Eclectic app tour player with map and live transcript" />
 				</div>
+				<CaseStudyHeroImage placement="side" src="/images/projects/eclectic-card.webp" alt="Eclectic app tour player with map and live transcript" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ec-hero-meta-item">
 						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
@@ -250,8 +256,8 @@
 						<span class="text-sm font-semibold text-neutral-800">Figma · Protopie</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Regions</span>
-						<span class="text-sm font-semibold text-neutral-800">3 Simultaneous Markets</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Scope</span>
+						<span class="text-sm font-semibold text-neutral-800">Onboarding · Player · Map · Profile</span>
 					</div>
 					<div class="ec-hero-meta-item pt-5 border-t border-neutral-100">
 						<div class="flex items-center gap-2 text-portfolio-accent">
@@ -266,14 +272,13 @@
 
 			<!-- 3-col impact ledger -->
 			<div class="ec-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
+				<!-- TODO(owner): replaced unapproved "1 to 3x Regional Markets" stat with the goal; add an approved Eclectic metric if available. -->
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Market Scale</span>
-					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
-						<span class="text-lg md:text-xl font-black text-neutral-300 tracking-tight line-through decoration-portfolio-error">1</span>
-						<span class="text-portfolio-accent font-black text-sm md:text-base leading-none">→</span>
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">3×</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Goal</span>
+					<div class="flex flex-col gap-0.5">
+						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Convert buyers</span>
+						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Bring users back</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">Regional Markets</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
 					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Rebuilt</span>
@@ -309,9 +314,9 @@
 
 	<CaseStudyTldr
 		problem="Eclectic's travel-tour app was losing buyers before purchase and giving them little reason to come back."
-		role="Product Designer"
+		role={eclectic.title}
 		team="Me, working directly with the founder"
-		timeline="Mar 2025 – Present"
+		timeline={`${eclectic.start} – ${eclectic.end}`}
 		actions={[
 			'Traced every drop-off through the purchase funnel, from first open to repeat use.',
 			'Rebuilt onboarding to show the value before asking for anything.',
@@ -320,7 +325,8 @@
 		]}
 		decision="We focused every screen on one goal: get users to buy, then give them a reason to return. Features that didn't serve that goal were cut or deferred."
 		results={[
-			{ value: '3×', label: 'Regional markets supported' },
+			// TODO(owner): removed unapproved "3x regional markets" stat; add an approved Eclectic metric if available.
+			{ value: '−10s / +15s', label: 'Seek controls added to the player' },
 			{ value: 'New', label: 'Transcript and 3D map features' },
 			{ value: 'Rebuilt', label: 'Onboarding from scratch' },
 			{ value: 'Mobile-first', label: 'Design language system' }
@@ -677,7 +683,7 @@
 		<div class="max-w-7xl mx-auto">
 
 			<div class="mb-12 cs-fade-up">
-				<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase mb-3 block">05 — Feature Highlights</span>
+				<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase mb-3 block">04 — Feature Highlights</span>
 				<h2 class="text-3xl md:text-4xl font-black tracking-tight text-neutral-900">Key flows &amp; interactions</h2>
 			</div>
 
@@ -710,15 +716,20 @@
 	     ═══════════════════════════════════════════════ -->
 	<section data-theme="dark" class="bg-black px-6 py-24">
 		<div class="max-w-7xl mx-auto cs-fade-up">
-			<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-6">06 — Figma File</span>
+			<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-6">05 — Figma File</span>
 			<h2 class="text-3xl md:text-4xl font-black tracking-tight text-white mb-10">Design file walkthrough</h2>
+			<p class="text-neutral-400 text-base md:text-lg leading-relaxed max-w-3xl mb-8">
+				A walkthrough of the Eclectic Figma file: colour tokens with accessibility checks, typography, radius and breakpoints behind the multi-region design system.
+			</p>
 			<div class="rounded-4xl overflow-hidden border border-white/5">
 				<video
 					src="/videos/Eclectic/Figma file preview.mp4"
-					autoplay
+					poster="/videos/Eclectic/Color tokens with accessibility.webp"
+					preload="none"
+					controls
 					muted
-					loop
 					playsinline
+					aria-label="Walkthrough of the Eclectic Figma design file"
 					class="w-full"
 				></video>
 			</div>
@@ -734,7 +745,7 @@
 				<!-- Header band -->
 				<div class="px-10 md:px-16 pt-12 pb-10 border-b border-white/5">
 					<div class="flex items-center gap-3 mb-8">
-						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">04</span>
+						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">06</span>
 						<div class="h-px flex-1 bg-white/5"></div>
 						<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase">Outcome</span>
 					</div>

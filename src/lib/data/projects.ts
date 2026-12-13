@@ -41,9 +41,8 @@ export const projects: Project[] = [
 		problem: 'The existing Kanban interface had no clear visual hierarchy between idea stages, causing users to lose track of card status and rely on external documentation. The product also lacked a white-label foundation, blocking enterprise clients who required brand-neutral deployments.',
 		process: 'Mapped user-reported friction points against session recordings to identify where cards stalled in the workflow. Designed a structured 4-stage visual flow and built a white-label design system from scratch, separating brand tokens from structural components so enterprise clients could apply their own identity without engineering rework.',
 		solution: 'Delivered a restructured Kanban interface with explicit stage progression, visual status indicators, and a white-label component system built on separated brand tokens. Enterprise clients received a single Figma handoff they could deploy without modification.',
-		outcome: 'Reduced the steps required to progress an idea from submission to review by 40%. The white-label design system was adopted by enterprise clients without any custom implementation requests to the engineering team post-launch.',
-		// TODO(owner): Ideajam step reduction unconfirmed (4 to 2 steps, −50% OR 5 to 3 clicks, −40%); the −40% figures in this entry are unapproved.
-		metrics: ['Idea Progression −40% Steps', 'Enterprise White-label: 0 Custom Requests', '0 Engineering Rework Post-Handoff'],
+		outcome: 'Reduced the steps required to progress an idea from submission to review by 50% (4 steps to 2). The white-label design system was adopted by enterprise clients without any custom implementation requests to the engineering team post-launch.',
+		metrics: ['Idea Progression −50% Steps (4 → 2)', 'Enterprise White-label: 0 Custom Requests', '0 Engineering Rework Post-Handoff'],
 		tags: ['SaaS', 'Kanban', 'UI Design', 'B2B'],
 		thumbnail: '/videos/ideajam/ideation%20%20card%20and%20idea%20page.webp',
 		images: [
@@ -142,7 +141,7 @@ export const projects: Project[] = [
 		process: 'My first interactive prototype built in InVision Studio. Focused entirely on the listening session — the now-playing hierarchy, how the queue surfaces relative to the current track, and how playlist browsing could stay contextual without pulling you out of the music. Adobe Photoshop for visual refinement.',
 		solution: 'A reimagined Spotify Premium interface with reorganised now-playing hierarchy, cleaner queue management surfaced as a native layer, and playlist browsing that kept the current listening session as the anchor rather than dropping the user into a flat browse view.',
 		outcome: 'Themeisle discovered this project on Behance and reached out. It was the piece that started everything — the first role, the first professional team, the first shipped product work. Built in 2019 as a personal exploration; it ended up being the most consequential project in the portfolio.',
-		metrics: ['First InVision Studio Prototype', '351 Behance Views · 8 Appreciations', 'Led to Themeisle Role'],
+		metrics: ['First InVision Studio Prototype', 'Published on Behance', 'Led to Themeisle Role'],
 		tags: ['Concept', 'Music App', 'UI Design', 'Interaction Design'],
 		thumbnail: '/images/projects/spotify/home.webp',
 		images: [

@@ -340,6 +340,7 @@
 							{ stat: '200+', label: 'Components audited', sub: 'pre-SUI 3' },
 							{ stat: '80+',  label: 'Design tokens',      sub: 'Figma Variables' },
 							{ stat: '6',    label: 'Plugins unified',    sub: 'one system' },
+							// TODO(owner): confirm or remove precise stat: onboarding drop-off −43% (not on approved list).
 							{ stat: '−43%', label: 'Onboarding drop-off',sub: 'post-launch' },
 						] as m}
 							<div class="bg-neutral-950 dark:bg-portfolio-base rounded-xl px-4 py-4 border border-portfolio-border">
@@ -351,6 +352,7 @@
 					</div>
 					<div class="flex items-start gap-3 bg-green-50 dark:bg-[#042010] border border-green-200 dark:border-[#083E20] rounded-xl px-4 py-3">
 						<div class="dot-ripple w-2 h-2 bg-portfolio-success shrink-0 mt-0.5"></div>
+						<!-- TODO(owner): confirm or remove precise stat: 43% drop-off claim. -->
 						<p class="text-xs font-semibold text-green-700 dark:text-portfolio-success leading-snug">Hypothesis confirmed — onboarding drop-off fell 43% and support tickets citing UI confusion dropped within 4 weeks of the SUI 3 rollout.</p>
 					</div>
 				</div>
@@ -361,6 +363,7 @@
 			<div class="bg-white dark:bg-portfolio-surface px-8 md:px-12 pb-10 border-t border-neutral-100 dark:border-portfolio-border pt-5">
 				<div class="flex items-start gap-3 bg-neutral-50 dark:bg-[#111111] border border-neutral-200 dark:border-[#222222] rounded-xl px-5 py-4">
 					<div class="w-2 h-2 rounded-full bg-neutral-300 dark:bg-neutral-700 shrink-0 mt-0.5"></div>
+					<!-- TODO(owner): confirm or remove precise stat: 8-week measurement window. -->
 					<p class="text-label text-neutral-500 dark:text-neutral-400 leading-snug">Onboarding drop-off measured across new free-tier installs in the 8 weeks post-SUI 3 rollout compared to the same period prior year.</p>
 				</div>
 			</div>

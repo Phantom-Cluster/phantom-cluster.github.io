@@ -4,7 +4,7 @@
 
 ## Case studies
 - [WPMU DEV plugin suite & SUI 3 design system](https://phantom-cluster.github.io/work/wpmu-dev-dashboard): UI-UX (Product Designer), May 2022 – Sep 2024. SUI 3 design system used across 6 plugins; +47% Pro conversions, Smush 1M → 2M+ installs.
-- [Ideajam Kanban SaaS redesign](https://phantom-cluster.github.io/work/ideajam-kanban-saas): UI/UX Designer, Aug 2021 – Jan 2022. White-label Kanban design system.
+- [Ideajam Kanban SaaS redesign](https://phantom-cluster.github.io/work/ideajam-kanban-saas): UI/UX Designer, Aug 2021 – Jan 2022. 4 → 2 steps to review (−50%); white-label Kanban design system.
 - [Eclectic travel app redesign](https://phantom-cluster.github.io/work/eclectic-app-design): Product Designer, Mar 2025 – Nov 2025. Rebuilt onboarding, tour player, transcripts and 3D map.
 - [Neve starter templates for Themeisle](https://phantom-cluster.github.io/work/themeisle-starter-templates): Starter Template Designer, Jul 2018 – May 2021. 50+ Neve starter templates designed (library is 110+ today).
 

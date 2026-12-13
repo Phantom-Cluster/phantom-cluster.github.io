@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { YEARS_LABEL } from "$lib/data/profile";
 	import { onMount } from 'svelte';
 	import { gsap } from 'gsap';
 	import { ScrollTrigger } from 'gsap/dist/ScrollTrigger';
@@ -152,7 +153,7 @@
 				<!-- Meta — aligns to bottom of heading -->
 				<p class="rosterc-meta text-sm font-mono tracking-wide text-neutral-400 leading-loose text-right shrink-0">
 					6 production teams<br/>
-					7+ years<br/>
+					{YEARS_LABEL}<br/>
 					Product, Design &amp; Frontend
 				</p>
 			</div>

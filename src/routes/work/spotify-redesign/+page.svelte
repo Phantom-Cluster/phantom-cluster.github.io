@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -90,7 +91,7 @@
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
 					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Spotify</p>
-					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						The Project<br/>
 						<span class="text-neutral-300">That Started</span><br/>
 						Everything.
@@ -100,7 +101,9 @@
 							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
+					<CaseStudyHeroImage placement="under" src="/images/projects/spotify/home.webp" alt="Spotify redesign concept home screen" />
 				</div>
+				<CaseStudyHeroImage placement="side" src="/images/projects/spotify/home.webp" alt="Spotify redesign concept home screen" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
 						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
@@ -130,11 +133,11 @@
 			<!-- 3-col impact ledger -->
 			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Behance Views</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Published</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">351</span>
+						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">On Behance</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">8 appreciations</span>
+					<span class="text-label text-neutral-400 font-mono block mt-1">Discovered by Themeisle</span>
 				</div>
 				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
 					<span class="text-label font-mono tracking-[0.1em] sm:tracking-[0.22em] break-words text-neutral-400 uppercase block mb-2">First Prototype</span>
@@ -158,7 +161,7 @@
 					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
 					<div class="border-l-2 border-neutral-200 pl-5">
 						<p class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase mb-2">Why Spotify</p>
-						<p class="text-sm text-neutral-500 leading-relaxed">I've loved Spotify since 2011. It wasn't available in my country then, so I used a VPN just to get in — and from the first session, I was hooked. Music was always there; now it had a home that understood it.</p>
+						<p class="text-sm text-neutral-500 leading-relaxed">I've loved Spotify since 2011 and was hooked from the first session. Music was always there; now it had a home that understood it.</p>
 					</div>
 				</div>
 				<div class="space-y-5 pt-1">
@@ -212,12 +215,12 @@
 					<div class="lg:col-span-4 sp-wrap" style="border-radius: 1.5rem;">
 						<div class="sp-spin"></div>
 						<div class="sp-inner bg-neutral-950 p-8 flex flex-col justify-between gap-8" style="border-radius: calc(1.5rem - 1px);">
-							<span class="text-label font-mono tracking-[0.22em] text-neutral-500 uppercase">Behance Discovery</span>
+							<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">Behance Discovery</span>
 							<div>
 								<div class="flex items-baseline gap-2 mb-2">
-									<span class="text-6xl font-black tracking-tight text-white leading-none">351</span>
+									<span class="text-4xl font-black tracking-tight text-white leading-none">Discovered</span>
 								</div>
-								<p class="text-sm text-neutral-500">Views · 8 Appreciations</p>
+								<p class="text-sm text-neutral-400">Published on Behance</p>
 								<p class="text-xs text-neutral-600 mt-3 leading-relaxed">A personal concept project published without expectation — discovered by the team that would become the first professional role.</p>
 							</div>
 						</div>
@@ -282,7 +285,7 @@
 							<h3 class="text-xl font-black text-white leading-snug">Queue buried. Context missing.<br/>Browsing breaks the session.</h3>
 							<p class="text-sm text-neutral-500 leading-relaxed">Spotify's core listening experience required constant context switching. Queue management was hidden multiple taps deep, the now-playing view showed no upcoming context, and opening Browse ejected the user from their session entirely.</p>
 							<div class="grid grid-cols-3 gap-3 mt-auto pt-4 border-t border-white/5">
-								{#each [{ n: '3+', label: 'Taps to queue' }, { n: '0', label: 'Session context' }, { n: '∞', label: 'Broken flows' }] as s}
+								{#each [{ n: '3+', label: 'Taps to queue' }, { n: '0', label: 'Session context' }, { n: 'Many', label: 'Broken flows' }] as s}
 									<div class="text-center">
 										<span class="text-2xl font-black text-white block leading-none mb-1">{s.n}</span>
 										<span class="text-label font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
@@ -476,7 +479,7 @@
 						{#each [
 							{ n: '3+', label: 'Taps to queue', sub: 'From now-playing view' },
 							{ n: '0%', label: 'Upcoming context', sub: 'Shown in now-playing' },
-							{ n: '100%', label: 'Session lost', sub: 'On any Browse visit' }
+							{ n: 'Always', label: 'Session lost', sub: 'On any Browse visit' }
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>

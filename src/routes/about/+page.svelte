@@ -520,9 +520,8 @@
 			"Redesigned the app with a Figma design system built for multiple regions and languages, working directly with the founder. Used AI tools and After Effects for faster graphics and motion work.",
 		"wpmu-dev":
 			"Designed SUI 3, the atomic design system used across 6 plugins, including a monochrome white-label mode. Redesigned Smush, Hummingbird and Snapshot: +47% Pro conversions, −37% bounce rate, and simpler backup restore.",
-		// TODO(owner): Ideajam step reduction unconfirmed (4 to 2 steps, −50% OR 5 to 3 clicks, −40%); no number stated until chosen.
 		ideajam:
-			"Redesigned the Kanban product using user feedback to remove bottlenecks. Built a white-label design system from scratch so enterprise clients could use their own brand.",
+			"Redesigned the Kanban product using user feedback to remove bottlenecks (4 to 2 steps, −50%). Built a white-label design system from scratch so enterprise clients could use their own brand.",
 		searchmetrics:
 			"Produced engaging data-driven animations demonstrating API capabilities. Designed marketing materials, brochures, and client awards to highlight core sales points and strengthen brand loyalty.",
 		// TODO(owner): "20+ niches" removed (unapproved claim); add back only if confirmed.

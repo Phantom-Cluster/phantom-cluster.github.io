@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -112,7 +113,7 @@
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
 					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">WordPress</p>
-					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						Admin<br/>
 						<span class="text-neutral-300">Redesigned&nbsp;&amp;</span><br/>
 						Extended.
@@ -122,7 +123,9 @@
 							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
+					<CaseStudyHeroImage placement="under" src="/images/projects/wordpress/dashboard.webp" alt="WordPress admin redesign dashboard" />
 				</div>
+				<CaseStudyHeroImage placement="side" src="/images/projects/wordpress/dashboard.webp" alt="WordPress admin redesign dashboard" />
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>

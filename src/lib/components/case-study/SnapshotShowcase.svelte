@@ -318,7 +318,9 @@
 					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">Post-launch proof</span>
 					<div class="grid grid-cols-2 gap-3">
 						{#each [
+							// TODO(owner): confirm or remove precise stat: backup success 99%.
 							{ stat: '99%',   label: 'Backup success',      sub: 'scheduled across all sites' },
+							// TODO(owner): confirm or remove precise stat: abandoned restores −67%.
 							{ stat: '−67%',  label: 'Abandoned restores',   sub: 'vs. all-or-nothing v4' },
 							{ stat: '+2',    label: 'Cloud destinations',   sub: 'Backblaze + OneDrive' },
 							{ stat: '3',     label: 'Restore scopes',       sub: 'DB · Files · Both' },
@@ -332,6 +334,7 @@
 					</div>
 					<div class="flex items-start gap-3 bg-green-50 border border-green-200 rounded-xl px-4 py-3">
 						<div class="dot-ripple w-2 h-2 bg-green-500 shrink-0 mt-0.5"></div>
+						<!-- TODO(owner): confirm or remove precise stat: 67% abandoned-restore claim. -->
 						<p class="text-xs font-semibold text-green-700 leading-snug">Hypothesis confirmed — selective restore reduced abandoned mid-restore sessions by 67%. Users on low-storage sites could target just the database, avoiding the file system entirely.</p>
 					</div>
 				</div>
@@ -342,6 +345,7 @@
 			<div class="bg-white px-8 md:px-12 pb-10 border-t border-neutral-100 pt-5">
 				<div class="flex items-start gap-3 bg-neutral-50 border border-neutral-200 rounded-xl px-5 py-4">
 					<div class="w-2 h-2 rounded-full bg-neutral-300 shrink-0 mt-0.5"></div>
+					<!-- TODO(owner): confirm or remove precise stat: 6-week measurement window. -->
 					<p class="text-label text-neutral-500 leading-snug">Restore abandonment measured across Snapshot beta users in the 6 weeks post-4.10.0-beta rollout. Abandoned restore = user-initiated restore that exited before completion without reaching a confirmed clean state.</p>
 				</div>
 			</div>

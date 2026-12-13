@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { YEARS_LABEL } from "$lib/data/profile";
 	import Chip from '$lib/components/Chip.svelte';
 
 	const companies = [
@@ -33,7 +34,7 @@
 			</h2>
 		</div>
 		<p class="text-sm text-neutral-500 leading-relaxed max-w-[26ch] md:text-right shrink-0">
-			6 production teams · 7+ years<br/>Product, Design &amp; Frontend
+			6 production teams · {YEARS_LABEL}<br/>Product, Design &amp; Frontend
 		</p>
 	</div>
 

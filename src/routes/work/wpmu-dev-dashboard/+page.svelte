@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { roleById } from '$lib/data/profile';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -83,7 +84,7 @@
 		<CaseStudyBento
 			narrative={{
 				heading: 'A <span class="text-shimmer-white">full redesign</span> of the optimization flow — built for clarity, speed, and confidence at scale.',
-				role: 'Product Designer',
+				role: roleById('wpmu-dev').title,
 				product: 'Smush, Hummingbird, Snapshot & SUI 3 Atomic Design',
 			}}
 			anchor={{
@@ -104,7 +105,7 @@
 				context: 'Post-Launch',
 			}}
 			metric2={{
-				number: '80',
+				number: '75',
 				unit: '%',
 				label: 'Performance',
 				description: 'Page rendering boost via Hummingbird.',
@@ -117,13 +118,16 @@
 		/>
 	</div>
 
+	<!-- TODO(owner): confirm or remove precise claims in the props below: "5× Lossy" Ultra tier, team size (3 developers, 1 PM, 1 PM assistant), and the "8 weeks after SUI 3" onboarding drop-off measurement window. -->
 	<CaseStudyTldr
 		problem="Users were leaving WPMU DEV's free plugins before seeing their value — and discounts weren't fixing it."
-		role="Lead Product Designer"
+		role={roleById('wpmu-dev').title}
 		team="Me + 3 developers, 1 PM, 1 PM assistant"
-		timeline="May 2022 – Sep 2024"
+		timeline={`${roleById('wpmu-dev').start} – ${roleById('wpmu-dev').end}`}
 		actions={[
+			// TODO(owner): confirm or remove precise stat: research duration (1.5 months).
 			'Ran 1.5 months of research across Smush and Hummingbird — reviews, support threads, surveys and usability sessions.',
+			// TODO(owner): confirm or remove precise stat: token count (80+).
 			'Designed SUI 3, one atomic design system (80+ tokens) shared by 6 plugins and the dashboard.',
 			'Redesigned onboarding so setup calculates the best possible result in the background and shows the problem and the fix together.',
 			'Made Smush (images) and Hummingbird (code) complement each other, with extra optimisation for sites hosted with WPMU DEV.'
@@ -131,11 +135,12 @@
 		decision="Instead of more discounts or more features, we invested in the core job: better compression. That meant a new Ultra tier (5× Lossy) and auto-rescan, so users had a real reason to stay on both plugins."
 		results={[
 			{ value: '+47%', label: 'Pro conversions' },
+			// TODO(owner): confirm or remove precise stat: onboarding drop-off −43% is NOT on the approved metrics list.
 			{ value: '−43%', label: 'Onboarding drop-off' },
 			{ value: '−37%', label: 'Bounce rate' },
 			{ value: '1M → 2M+', label: 'Smush installs' }
 		]}
-		attribution="I led the design; these results came from the whole product team shipping it. Onboarding drop-off is measured on new free-tier installs, 8 weeks after SUI 3 vs the same period a year earlier."
+		attribution="I designed it; these results came from the whole product team shipping it. Onboarding drop-off is measured on new free-tier installs, 8 weeks after SUI 3 vs the same period a year earlier."
 	/>
 
 	<!-- STAGE 3: LIGHT EDITORIAL — 4 chapters + 3 transitions -->
@@ -152,6 +157,7 @@
 			stats={[
 				{ label: 'Active Installs', value: '1M <span class="text-white text-glow-accent">→</span> 2M+', html: true },
 				{ label: 'Bounce Rate', value: '−37%', accent: true },
+				// TODO(owner): confirm or remove precise stat: 5× Ultra vs Lossy.
 				{ label: 'Ultra vs Lossy', value: '5×' }
 			]}
 		/>
@@ -165,6 +171,7 @@
 			nextDescriptor="Speed & performance optimization — Critical CSS, JS Defer, and Asset compression."
 			nextShadow="drop-shadow(0 12px 28px rgba(255,142,60,0.35)) drop-shadow(0 2px 6px rgba(0,0,0,0.10))"
 			stats={[
+				// TODO(owner): confirm or remove precise stat: page load 5s to <1s.
 				{ label: 'Page Load', value: '5s <span class="text-white text-glow-accent">→</span> &lt;1s', html: true },
 				{ label: 'Performance Gain', value: '+75%', accent: true },
 				{ label: 'Critical CSS', value: 'NEW' }
@@ -180,6 +187,7 @@
 			nextDescriptor="Backup & restore — Scheduled backups, selective restore, and cloud storage."
 			nextShadow="drop-shadow(0 12px 28px rgba(26,50,94,0.35)) drop-shadow(0 2px 6px rgba(0,0,0,0.10))"
 			stats={[
+				// TODO(owner): confirm or remove precise stat: backup success 99%.
 				{ label: 'Backup Success', value: '99%', accent: true },
 				{ label: 'Restore', value: '1-click' },
 				{ label: 'Selective', value: 'DB or Files' }

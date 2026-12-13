@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -177,7 +178,7 @@
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
 					<p class="ts-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Themeisle · Neve Theme</p>
-					<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block">Neve&nbsp;Theme</span></span>
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block text-neutral-300">Starter</span></span>
 						<span class="block overflow-hidden pb-[0.08em]"><span class="ts-hero-line block">Templates.</span></span>
@@ -187,7 +188,9 @@
 							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
+					<CaseStudyHeroImage placement="under" src="/videos/Themeisle/Neve%20Wine.webp" alt="Neve starter template: wine shop website" />
 				</div>
+				<CaseStudyHeroImage placement="side" src="/videos/Themeisle/Neve%20Wine.webp" alt="Neve starter template: wine shop website" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ts-hero-meta-item">
 						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
@@ -203,7 +206,7 @@
 					</div>
 					<div class="ts-hero-meta-item">
 						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Performance</span>
-						<span class="text-sm font-semibold text-neutral-800">PageSpeed 100% · 0.6s · 28KB</span>
+						<span class="text-sm font-semibold text-neutral-800">Lightweight, performance-first</span>
 					</div>
 					<div class="ts-hero-meta-item pt-5 border-t border-neutral-100">
 						<div class="flex items-center gap-2" style="color: #4EA361;">
@@ -220,6 +223,7 @@
 				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
 					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Neve Impact</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
+						<!-- TODO(owner): unapproved metric (200K+ installs); confirm or remove. Also supply ONE confirmed PageSpeed claim if wanted. -->
 						<span class="text-xl md:text-2xl font-black text-portfolio-success tracking-tight">200K+</span>
 					</div>
 					<span class="text-label text-neutral-400 font-mono block mt-1">active installations</span>
@@ -259,16 +263,19 @@
 		team="Me + 1 developer, the CTO and the product lead"
 		timeline="Jul 2018 – May 2021"
 		actions={[
+			// TODO(owner): unapproved metric (20+ niches); confirm or remove. Also supply ONE confirmed PageSpeed claim if wanted.
 			'Researched 20+ industry niches to learn what each audience expects from a site.',
 			'Designed 50+ responsive starter templates for Gutenberg and Elementor.',
 			'Presented each design to the CTO and product lead, then improved it from their feedback.',
 			'Tested every template against Lighthouse before delivery.'
 		]}
-		decision="Performance was a hard limit, not a nice-to-have. Every template had to stay fast (PageSpeed 100, about 0.6s load), even when that meant cutting heavy visual effects."
+		decision="Performance was a hard limit, not a nice-to-have. Every template had to stay fast, even when that meant cutting heavy visual effects."
 		results={[
 			{ value: '50+', label: 'Templates shipped' },
+			// TODO(owner): unapproved metric (20+ niches); confirm or remove. Also supply ONE confirmed PageSpeed claim if wanted.
 			{ value: '20+', label: 'Industry niches covered' },
 			{ value: '100', label: 'PageSpeed score' },
+			// TODO(owner): unapproved metric (200K+ Neve installs); confirm or remove. Also supply ONE confirmed PageSpeed claim if wanted.
 			{ value: '200K+', label: 'Neve active installs in that period' }
 		]}
 		attribution="I designed the templates; the developer built them, and the CTO and product lead reviewed each one. The install growth came from the whole Neve team."
@@ -684,7 +691,7 @@
 							{ decision: 'Starter templates', before: '~35 generic', after: '50+ niche-specific' },
 							{ decision: 'Niche coverage', before: 'None', after: '20+ industries' },
 							{ decision: 'Builder support', before: 'Elementor only', after: 'Gutenberg · Elementor · Brizy · WooCommerce' },
-							{ decision: 'Performance', before: 'Not validated', after: 'PageSpeed 100% · 0.6s load · 28KB' },
+							{ decision: 'Performance', before: 'Not validated', after: 'Lightweight, performance-first' },
 							{ decision: 'User setup time', before: 'Blank canvas', after: 'One-click import, same-day launch' },
 						] as row}
 							<div class="grid grid-cols-[1fr_160px_200px] border-b border-neutral-100 last:border-0 px-6 py-4 items-center">

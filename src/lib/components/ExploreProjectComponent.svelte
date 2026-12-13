@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-svelte';
 	import { cubicOut, cubicIn } from 'svelte/easing';
+	import { roleById, roleYears } from '$lib/data/profile';
 
 	interface Props { currentSlug?: string; }
 	let { currentSlug = '' }: Props = $props();
@@ -13,31 +14,33 @@
 			impact: '1M → 2M+ Smush installs. One design system across 6 plugins.',
 			desc: 'Redesigned the WPMU DEV dashboard and plugin suite, including Smush at 2M+ active installs — reducing churn and lifting Pro conversions with clearer information hierarchy.',
 			accent: '#2244CC', pills: ['1M → 2M+ installs', '−37% bounce', 'Atomic system'],
-			year: '2022–24', role: 'Product Designer', type: 'Work',
+			year: roleYears(roleById('wpmu-dev')), role: roleById('wpmu-dev').title, type: 'Work',
 		},
 		{
 			slug: 'ideajam-kanban-saas', title: 'Ideajam', sub: 'Kanban SaaS Redesign',
-			hookStat: '−40%', hookLabel: 'Task Steps',
-			impact: '11 steps → 3.5 avg. Zero-training enterprise UX.',
-			desc: 'Rebuilt a B2B Kanban SaaS from the ground up with a white-label system, collapsible sidebars, and a drag-and-drop model that eliminated onboarding friction entirely.',
-			accent: '#e0533c', pills: ['White-label system', 'B2B SaaS', 'Zero-training UX'],
-			year: '2021–22', role: 'UI/UX Designer', type: 'Work',
+			hookStat: '−50%', hookLabel: 'Steps to Review',
+			impact: '4 → 2 steps. A white-label design system built from scratch.',
+			desc: 'Redesigned a B2B Kanban SaaS around a clear idea flow, with a white-label design system so enterprise clients could use their own brand.',
+			accent: '#e0533c', pills: ['White-label system', 'B2B SaaS', 'Design system'],
+			year: roleYears(roleById('ideajam')), role: roleById('ideajam').title, type: 'Work',
 		},
 		{
-			slug: 'eclectic-app-design', title: 'Eclectic', sub: 'AI-Powered Travel App',
-			hookStat: '3×', hookLabel: 'Regional Markets',
-			impact: 'One codebase. Three markets. Eight languages.',
-			desc: 'Designed a mobile-first AI travel app with a generative asset pipeline and a DLS built for simultaneous deployment across Asia-Pacific, MENA, and Latin America.',
-			accent: '#14b8a6', pills: ['AI asset pipeline', 'Mobile-first DLS', 'Multi-locale'],
-			year: '2025', role: 'Product Designer', type: 'Work',
+			slug: 'eclectic-app-design', title: 'Eclectic', sub: 'Travel Tours App Redesign',
+			// TODO(owner): removed unapproved "3x Regional Markets" and market/language claims; add an approved Eclectic metric if available.
+			hookStat: '3D', hookLabel: 'Interactive Map',
+			impact: 'New onboarding, seek controls, transcripts and an interactive 3D map.',
+			desc: 'Full redesign of a travel tours app — rebuilt to drive purchase conversion, then deliver an experience compelling enough to bring users back.',
+			accent: '#14b8a6', pills: ['Onboarding rebuilt', 'Transcript', '3D map'],
+			year: roleYears(roleById('eclectic')), role: roleById('eclectic').title, type: 'Work',
 		},
 		{
-			slug: 'themeisle-starter-templates', title: 'Neve Templates', sub: 'WordPress Template Library',
-			hookStat: '110+', hookLabel: 'Templates Live',
-			impact: '~35 → 110+ templates. The library behind 200K installs.',
-			desc: 'Built the Neve starter template library from scratch — 50+ niche-specific layouts across Gutenberg, Elementor, Brizy and WooCommerce that became the core reason users chose the theme.',
-			accent: '#3b82f6', pills: ['50+ niches', '200K+ installs', 'Multi-builder'],
-			year: '2021–23', role: 'Product Designer', type: 'Work',
+			slug: 'themeisle-starter-templates', title: 'Neve Templates', sub: 'WordPress Starter Templates',
+			// TODO(owner): removed unapproved "~35 to 110+", "200K installs", "50+ niches" and builder-list claims.
+			hookStat: '50+', hookLabel: 'Starter Templates',
+			impact: '50+ starter templates designed; the library is 110+ today.',
+			desc: 'Designed 50+ niche-specific starter templates for the Neve WordPress theme, built for Gutenberg and Elementor.',
+			accent: '#3b82f6', pills: ['Starter templates', 'Gutenberg', 'Elementor'],
+			year: roleYears(roleById('themeisle')), role: roleById('themeisle').title, type: 'Work',
 		},
 		{
 			slug: 'effido-productivity-app', title: 'Effido', sub: 'Multi-Platform Productivity App',

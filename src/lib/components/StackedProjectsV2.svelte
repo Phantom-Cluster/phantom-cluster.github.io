@@ -20,9 +20,8 @@
 
 	const cardMeta = [
 		{
-			// TODO(owner): Ideajam metric unconfirmed (4 to 2 steps, -50% OR 5 to 3 clicks, -40%); no stat shown until chosen.
-			hookStat: null as string | null,
-			hookLabel: "",
+			hookStat: "−50%" as string | null,
+			hookLabel: "Steps to Review (4 → 2)",
 			fallbackHex: "#e0533c",
 			fallbackRgb: "224,83,60",
 			pills: ["White-label ready", "Design system from scratch"],

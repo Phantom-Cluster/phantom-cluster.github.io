@@ -43,8 +43,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
 	'/work/ideajam-kanban-saas': {
 		title: `Ideajam Kanban SaaS Redesign — Case Study | ${NAME}`,
 		description:
-			// TODO(owner): Ideajam step reduction (4 to 2 steps, −50% OR 5 to 3 clicks, −40%) is unconfirmed, so no number is stated here.
-			'Redesigned a Kanban SaaS around a clear 4-stage idea flow and a white-label design system.',
+			'Redesigned a Kanban SaaS around a clear idea flow and a white-label design system. 4 → 2 steps to review (−50%).',
 		type: 'article'
 	},
 	'/work/eclectic-app-design': {

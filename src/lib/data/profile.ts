@@ -94,6 +94,14 @@ export function roleDates(role: Role): string {
 	return `${role.start} – ${role.end ?? 'Present'}`;
 }
 
+/** "2021–22", or "2025" when start and end year match. */
+export function roleYears(role: Role): string {
+	const y1 = role.start.slice(-4);
+	const y2 = role.end?.slice(-4);
+	if (!y2) return `${y1}–present`;
+	return y1 === y2 ? y1 : `${y1}–${y2.slice(-2)}`;
+}
+
 /** Card label: "Ideajam" style short form, e.g. "UI/UX Designer · 2021–22". */
 export function roleCardLabel(role: Role): string {
 	const y1 = role.start.slice(-4);
@@ -120,10 +128,10 @@ export const METRICS = {
 	smushInstalls: 'Smush grew from 1M to 2M+ active installs',
 	proConversions: 'Pro conversions +47%',
 	bounceRate: 'Bounce rate −37%',
-	// TODO(owner): choose 75% or 80% for the WPMU performance gain.
-	wpmuPerformance: null as string | null,
-	// TODO(owner): choose "4 to 2 steps, −50%" or "5 to 3 clicks, −40%" for Ideajam.
-	ideajam: null as string | null
+	/** Chosen by the owner 2026-12-13 (over 80%). */
+	wpmuPerformance: 'WPMU performance gain +75%',
+	/** Chosen by the owner 2026-12-13 (over "5 to 3 clicks, −40%"). */
+	ideajam: 'Ideajam: 4 to 2 steps, −50%'
 } as const;
 
 export const SITE_SUMMARY = `${HEADLINE} with ${YEARS_LABEL} designing SaaS products and design systems, including WordPress products at WPMU DEV and Themeisle.`;

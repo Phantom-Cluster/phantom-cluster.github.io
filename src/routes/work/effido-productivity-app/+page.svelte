@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
 	import { gsap } from 'gsap';
@@ -108,7 +109,7 @@
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
 					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">EffiDo</p>
-					<h1 class="text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
 						Productivity<br/>
 						<span class="text-neutral-300">Without</span><br/>
 						The&nbsp;Noise.
@@ -118,7 +119,9 @@
 							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
 						{/each}
 					</div>
+					<CaseStudyHeroImage placement="under" src="/images/projects/effido/Main%20Dashboard.webp" alt="Effido productivity app main dashboard" />
 				</div>
+				<CaseStudyHeroImage placement="side" src="/images/projects/effido/Main%20Dashboard.webp" alt="Effido productivity app main dashboard" />
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
@@ -318,7 +321,7 @@
 						<h3 class="text-xl font-black text-white leading-snug">Pomodoro timer in one tab.<br/>Calendar in another.<br/>Task list in a third app.</h3>
 						<p class="text-sm text-neutral-500 leading-relaxed">Every productivity workflow required constant context switching. No single view showed what was due, what was in progress, and how much focused time was left. The cognitive load of managing tools was eating into the work itself.</p>
 						<div class="grid grid-cols-3 gap-3 mt-auto pt-4 border-t border-white/5">
-							{#each [{ n: '3+', label: 'Apps to juggle' }, { n: '0', label: 'Unified view' }, { n: '∞', label: 'Context switches' }] as s}
+							{#each [{ n: '3+', label: 'Apps to juggle' }, { n: '0', label: 'Unified view' }, { n: 'Constant', label: 'Context switches' }] as s}
 								<div class="text-center">
 									<span class="text-2xl font-black text-white block leading-none mb-1">{s.n}</span>
 									<span class="text-label font-mono text-neutral-600 uppercase tracking-widest">{s.label}</span>
@@ -381,7 +384,7 @@
 						<span class="text-label font-mono tracking-[0.3em] text-orange-400/60 uppercase">Pain Point</span>
 						<span class="px-2.5 py-1 rounded-full text-label font-black font-mono tracking-wider uppercase text-orange-300 border border-orange-500/40" style="background: rgba(234,88,12,0.18);">High</span>
 					</div>
-					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">∞</span>
+					<span class="text-[clamp(2rem,5vw,3.5rem)] font-black text-white tracking-tight leading-none block">Constant</span>
 					<p class="text-xs text-orange-200/60 leading-relaxed">No unified view of what's scheduled today alongside how many Pomodoro rounds remain — planning and execution lived in completely separate mental models.</p>
 					<span class="text-label font-mono tracking-[0.3em] text-orange-400/40 uppercase mt-auto pt-2 border-t border-orange-900/30">Split Mental Model</span>
 				</div>
@@ -589,7 +592,7 @@
 						{#each [
 							{ n: '3+', label: 'Apps to juggle', sub: 'Per focused work session' },
 							{ n: '0',  label: 'Unified view',   sub: 'No single surface existed' },
-							{ n: '∞',  label: 'Context switches', sub: 'Per session, every day' },
+							{ n: 'Constant',  label: 'Context switches', sub: 'Per session, every day' },
 						] as s}
 							<div class="border border-neutral-200 rounded-2xl p-5">
 								<span class="text-4xl font-black text-neutral-900 block leading-none mb-2">{s.n}</span>
