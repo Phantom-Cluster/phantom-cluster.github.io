@@ -8,9 +8,8 @@
 
 	const stats = [
 		{ value: '6',   label: 'Production Teams' },
-		{ value: '7+',  label: 'Years Experience' },
+		{ value: '8',   label: 'Years Experience' },
 		{ value: '2M+', label: 'Users Impacted' },
-		{ value: '98%', label: 'Client Retention' },
 	];
 </script>
 

@@ -84,7 +84,7 @@
 	{#if UMAMI_WEBSITE_ID}
 		<script defer src={UMAMI_SCRIPT_URL} data-website-id={UMAMI_WEBSITE_ID}></script>
 	{/if}
-	{@html `<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"Hitanshu Sahu","jobTitle":"Product Designer","url":"https://phantom-cluster.github.io/","image":DEFAULT_OG_IMAGE,"knowsAbout":["Product design","Design systems","SaaS UX","WordPress","Figma"],"worksFor":{"@type":"Organization","name":"SomeTechWork"},"sameAs":["https://www.linkedin.com/in/phantom-cluster/","https://behance.net/phantomcluster"],"address":{"@type":"PostalAddress","addressLocality":"Kanpur","addressCountry":"IN"}})}</script>`}
+	{@html `<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"Hitanshu Sahu","jobTitle":"Product Designer","url":"https://phantom-cluster.github.io/","image":DEFAULT_OG_IMAGE,"knowsAbout":["Product design","Design systems","SaaS UX","WordPress","Figma"],"sameAs":["https://www.linkedin.com/in/phantom-cluster/","https://www.behance.net/phantomcluster"],"address":{"@type":"PostalAddress","addressLocality":"Kanpur","addressCountry":"IN"}})}</script>`}
 </svelte:head>
 
 <Navbar />

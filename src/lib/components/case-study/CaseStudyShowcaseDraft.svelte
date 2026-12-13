@@ -270,6 +270,7 @@
 			<div class="bg-portfolio-surface px-8 md:px-12 py-8 border-b border-portfolio-border">
 				<span class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase block mb-5">Research signals · 200+ component audit · 6 plugin analysis</span>
 				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+					<!-- TODO(owner): 43% and 200+ below are unapproved stats; confirm or remove. -->
 					{#each [
 						{ severity: 'Critical', bg: 'bg-[#1A0A0A] border-[#3D0A0C]',     pill: 'text-[#FF3B30] bg-[#2D0D10] border-[#5A1C20]',         stat: '6×',     insight: 'plugins each with siloed UI patterns — different buttons, spacing, and feedback states', tag: 'Pattern silos' },
 						{ severity: 'Critical', bg: 'bg-[#1A0A0A] border-[#3D0A0C]',     pill: 'text-[#FF3B30] bg-[#2D0D10] border-[#5A1C20]',         stat: '43%',    insight: 'drop-off rate in the first 3 settings screens before the redesign shipped', tag: 'Onboarding drop-off' },
