@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import { gsap } from 'gsap';
 	import { roleById } from '$lib/data/profile';
-	import LetterGlitch from '$lib/components/ui/LetterGlitch.svelte';
+	import LightRays from '$lib/components/ui/LightRays.svelte';
 
 	interface Props {
 		title: string;
@@ -53,21 +53,26 @@
 
 <!-- bg-white here is intentional — prevents the GSAP dark-stage bleed from inverting hero text -->
 <section class="relative isolate overflow-hidden w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
-	<!-- Decorative Letter Glitch background: blurred and faded so the text stays readable -->
-	<div class="cs-hero-glitch absolute inset-0 -z-10 pointer-events-none" aria-hidden="true">
-		<LetterGlitch
+	<!-- Decorative Light Rays background: rays enter from the top-right and fade to white on the text side -->
+	<div class="cs-hero-rays absolute inset-0 -z-10 pointer-events-none" aria-hidden="true">
+		<LightRays
 			class="absolute inset-0"
 			lightMode
-			baseColor="#18181b"
-			glitchColors={['#136fa6', '#18181b']}
-			baseOpacity={0.32}
-			glitchAmount={0.45}
-			fontSize={15}
-			flow={0.7}
-			dpr={1.5}
+			raysOrigin="top-right"
+			raysColor="#136fa6"
+			raysSpeed={0.7}
+			lightSpread={0.8}
+			rayLength={3}
+			rayDensity={1.1}
+			raySharpness={0.65}
+			glow={0.8}
+			haze={0.15}
+			intensity={1.7}
+			opacity={1}
+			maxDevicePixelRatio={1.5}
 		/>
-		<div class="absolute inset-0 bg-gradient-to-b from-white/0 via-white/15 to-white"></div>
-		<div class="absolute inset-0 bg-white/55 md:bg-transparent md:bg-gradient-to-r md:from-white/60 md:via-white/15 md:to-transparent"></div>
+		<div class="absolute inset-0 bg-white/40 md:bg-transparent md:bg-gradient-to-r md:from-white md:via-white/45 md:to-transparent"></div>
+		<div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent to-white"></div>
 	</div>
 	<div class="max-w-7xl mx-auto w-full">
 
@@ -79,7 +84,7 @@
 					<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Dashboard &amp; Plugin Suite</span>
 				</div>
 			</div>
-			<span class="cs-hero-badge text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">{wpmuDates}</span>
+			<span class="cs-hero-badge text-label font-mono tracking-widest text-neutral-600 uppercase hidden sm:block">{wpmuDates}</span>
 		</div>
 
 		<!-- Main split: giant title left / meta right -->
