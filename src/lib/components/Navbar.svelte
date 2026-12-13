@@ -92,7 +92,13 @@
 	$effect(() => {
 		const k = $openNavDropdown;
 		if (k) {
-			ddClick(k);
+			if (window.innerWidth < 768) {
+				// The desktop dropdowns are hidden on phones: open the mobile menu with that section expanded.
+				isOpen = true;
+				mobileExpanded = k === 'explore' ? 'lab' : 'projects';
+			} else {
+				ddClick(k);
+			}
 			openNavDropdown.set(null);
 		}
 	});

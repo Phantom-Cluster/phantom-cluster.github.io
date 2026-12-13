@@ -1,9 +1,11 @@
 <script lang="ts">
+	import { openNavDropdown } from '$lib/stores/navDropdown';
+
 	const year = new Date().getFullYear();
 
 	const navLinks = [
 		{ label: 'Work',      href: '/#projects' },
-		{ label: 'Lab',       href: '/work/spotify-redesign' },
+		{ label: 'Lab',       href: '#', opensLab: true },
 		{ label: 'About',     href: '/about' },
 		{ label: 'WPMU DEV',  href: '/work/wpmu-dev-dashboard' },
 		{ label: 'Ideajam',   href: '/work/ideajam-kanban-saas' },
@@ -99,12 +101,27 @@
 			<!-- Nav links -->
 			<div class="flex flex-wrap gap-x-5 gap-y-2">
 				{#each navLinks as link}
-					<a
-						href={link.href}
-						class="text-[12px] font-medium text-[#1B1916]/35 hover:text-[#1B1916]/80 transition-colors duration-150"
-					>
-						{link.label}
-					</a>
+					{#if link.opensLab}
+						<!-- Opens the Lab menu in the navbar (the list of concepts), not a single concept page. -->
+						<button
+							type="button"
+							aria-haspopup="menu"
+							onclick={() => {
+								window.scrollTo({ top: 0, behavior: 'smooth' });
+								openNavDropdown.set('explore');
+							}}
+							class="text-[12px] font-medium text-[#1B1916]/35 hover:text-[#1B1916]/80 transition-colors duration-150"
+						>
+							{link.label}
+						</button>
+					{:else}
+						<a
+							href={link.href}
+							class="text-[12px] font-medium text-[#1B1916]/35 hover:text-[#1B1916]/80 transition-colors duration-150"
+						>
+							{link.label}
+						</a>
+					{/if}
 				{/each}
 			</div>
 
