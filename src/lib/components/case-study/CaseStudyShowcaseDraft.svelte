@@ -315,10 +315,12 @@
 					<span class="text-label font-mono tracking-[0.3em] text-neutral-400 uppercase">What we changed</span>
 					<div class="space-y-5">
 						{#each [
+							// TODO(owner): "80+ Figma Variables" is a precise unapproved stat; confirm or remove.
 							{ n: '01', action: 'Token architecture',           detail: '80+ Figma Variables covering color, spacing, radius, and type — a single source of truth propagated across all six plugins simultaneously.' },
 							{ n: '02', action: 'Atomic component library',     detail: 'Base atoms → molecules → organisms, all connected to tokens. Every component variant tested at all breakpoints before plugin redesigns began.' },
 							{ n: '03', action: 'Unified Figma Variables',      detail: 'Single library file. One variable change cascades to every plugin frame — no more per-plugin manual updates or style drift.' },
-							{ n: '04', action: 'Design-to-code handoff system',detail: 'Token names matched 1:1 to SvelteKit CSS custom properties. Zero translation layer between design and production implementation.' },
+							// TODO(owner): confirm this handoff claim (token names matching production CSS custom properties) before publishing.
+							{ n: '04', action: 'Design-to-code handoff system',detail: 'Design token names mirrored the CSS custom properties used in production, so developers could implement them without a translation step.' },
 						] as step}
 							<div class="flex gap-4">
 								<span class="text-[#6B7280] text-label font-black font-mono shrink-0 mt-0.5">{step.n}</span>

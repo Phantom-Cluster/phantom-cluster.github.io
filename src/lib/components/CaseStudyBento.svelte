@@ -116,14 +116,10 @@
 	let perf80El: HTMLElement;
 	let bounce37El: HTMLElement;
 	let conv47El: HTMLElement;
-	let isTouchDevice = $state(false);
 	let ctx: gsap.Context;
 	let rafId: number;
 
 	onMount(() => {
-		if (typeof window !== 'undefined') {
-			isTouchDevice = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
-		}
 		gsap.registerPlugin(ScrollTrigger);
 
 		rafId = requestAnimationFrame(() => {
@@ -286,7 +282,6 @@
 	}
 	/* Touch devices: video already visible at rest, no hover needed */
 	@media (hover: none) and (pointer: coarse) {
-		.touch-opacity { opacity: 0.85 !important; }
 	}
 
 	/* Ghost "before" state — barely there, thin crossed-out */
@@ -317,11 +312,11 @@
 						</h3>
 						<div class="flex flex-row flex-wrap gap-x-8 gap-y-3 border-t border-white/[0.07] pt-4 mt-4 shrink-0">
 							<div class="shrink-0">
-								<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-0.5">Role</span>
+								<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase block mb-0.5">Role</span>
 								<span class="text-[13px] font-semibold text-neutral-200 leading-snug">{narrative.role}</span>
 							</div>
 							<div class="min-w-0">
-								<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-0.5">Product</span>
+								<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase block mb-0.5">Product</span>
 								<span class="text-[13px] font-medium text-neutral-300 leading-snug break-words">{narrative.product}</span>
 							</div>
 						</div>
@@ -332,30 +327,26 @@
 			<!-- ── 2. Video Anchor (2×2 top-right) ──────────────────────────── -->
 			<div class="col-span-1 md:col-span-2 lg:col-span-2 md:row-span-2 lg:row-span-2 lg:col-start-3 lg:row-start-1 csb-wrap">
 				<div class="csb-spin"></div>
-				<div class="csb-inner bg-portfolio-base cursor-crosshair group">
+				<div class="csb-inner bg-portfolio-base group">
 					<video src={anchor.videoSrc} autoplay loop muted playsinline
+					       aria-label="{anchor.brandName} product UI walkthrough"
 					       class="absolute inset-0 w-full h-full object-cover object-left-top z-0
-					              transform-gpu will-change-transform transition-all duration-1000
-					              scale-100 opacity-60 group-hover:scale-[1.03] group-hover:opacity-100
-					              {isTouchDevice ? 'touch-opacity' : ''}">
+					              transform-gpu will-change-transform transition-transform duration-1000
+					              scale-100 group-hover:scale-[1.03]">
 					</video>
-					<!-- Dark veil: dissolves on hover -->
-					<div class="absolute inset-0 bg-gradient-to-t from-portfolio-base via-portfolio-base/90 to-portfolio-base/40 z-10 transition-opacity duration-700 group-hover:opacity-0"></div>
-					<!-- Logo + hint: sinks away on hover -->
-					<div class="absolute inset-0 flex flex-col items-center justify-center z-20 transition-all duration-700 ease-out group-hover:opacity-0 group-hover:translate-y-8 pointer-events-none">
-						<div class="w-20 h-20 rounded-full border border-white/[0.1] flex items-center justify-center mb-6 bg-[#0a0a0a] shadow-2xl p-4">
+					<!-- Brand caption: small, never covers the UI -->
+					<div class="absolute left-4 bottom-4 z-20 flex items-center gap-3 rounded-full bg-black/60 backdrop-blur-md border border-white/[0.1] pl-2 pr-4 py-2 pointer-events-none">
+						<span class="w-8 h-8 rounded-full border border-white/[0.1] bg-[#0a0a0a] flex items-center justify-center p-1.5 shrink-0">
 							<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 							{@html anchor.logoSvg}
-						</div>
-						<span class="text-white font-bold text-2xl tracking-tight mb-1">{anchor.brandName}</span>
-						<span class="text-label font-mono tracking-[0.2em] text-neutral-400 uppercase mb-8">{anchor.brandSub}</span>
-						<div class="flex items-center gap-3 text-white/80 text-label font-mono uppercase tracking-widest bg-white/[0.08] px-5 py-2.5 rounded-full backdrop-blur-md border border-white/[0.1]">
-							<span class="w-2 h-2 rounded-full bg-portfolio-accent-vivid animate-pulse shrink-0"></span>
-							{isTouchDevice ? 'Tap to view UI' : 'Hover to view UI'}
-						</div>
+						</span>
+						<span class="flex flex-col leading-tight">
+							<span class="text-white font-bold text-sm tracking-tight">{anchor.brandName}</span>
+							<span class="text-label font-mono tracking-[0.15em] text-neutral-300 uppercase">{anchor.brandSub}</span>
+						</span>
 					</div>
 					<!-- Edge vignette -->
-					<div class="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.9)] z-30 pointer-events-none transition-opacity duration-700 group-hover:opacity-20"></div>
+					<div class="absolute inset-0 shadow-[inset_0_0_50px_rgba(0,0,0,0.55)] z-10 pointer-events-none"></div>
 				</div>
 			</div>
 
@@ -367,7 +358,7 @@
 					<!-- Ambient bloom behind the hero number -->
 					<div class="absolute right-[18%] top-1/2 -translate-y-1/2 w-56 h-56 rounded-full bg-white/[0.028] blur-3xl pointer-events-none"></div>
 					<div class="relative z-20 flex flex-col">
-						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase mb-4 block">{adoption.label}</span>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase mb-4 block">{adoption.label}</span>
 						<div class="flex items-baseline leading-none mb-4" style="gap: 0;">
 							<!-- Before: ghost state, barely visible -->
 							<span class="stat-from text-[clamp(2.2rem,5.5vw,3.4rem)] font-black tracking-tighter">{adoption.from}</span>
@@ -394,7 +385,7 @@
 						      class="text-[clamp(2rem,5vw,2.75rem)] font-black text-portfolio-success tracking-tighter block mb-1 will-change-transform"
 						      style="display:block;">{metric1.stat}</span>
 						<h4 class="text-base font-semibold text-white leading-tight tracking-tight mb-2">{metric1.label}</h4>
-						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase">{metric1.context}</span>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase">{metric1.context}</span>
 					</div>
 				</div>
 			</div>
@@ -411,7 +402,7 @@
 							<span class="pct-sign text-portfolio-success font-black text-[clamp(1.8rem,4vw,2.5rem)] will-change-transform"
 							      style="display:inline-block;">{metric2.unit}</span>
 						</div>
-						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-1.5">{metric2.label}</span>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase block mb-1.5">{metric2.label}</span>
 						<p class="text-label text-neutral-400 leading-relaxed">{metric2.description}</p>
 					</div>
 				</div>
@@ -425,7 +416,7 @@
 				            cursor-pointer group
 				            shadow-[0_1px_0_0_rgba(255,255,255,0.04)_inset]">
 					<div class="flex flex-col relative z-20 pointer-events-none">
-						<span class="text-label font-mono tracking-[0.18em] text-neutral-500 uppercase block mb-3">{conversion.label}</span>
+						<span class="text-label font-mono tracking-[0.18em] text-neutral-400 uppercase block mb-3">{conversion.label}</span>
 						<p class="text-base text-neutral-400 max-w-xs leading-relaxed">{conversion.description}</p>
 					</div>
 					<!-- Sweep chip -->

@@ -1,15 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { gsap } from 'gsap';
+	import { roleById } from '$lib/data/profile';
 
 	interface Props {
 		title: string;
 		description: string;
 		role: string;
 		tags: string[];
+		/** Real product image shown in the first screen (beside the title on lg, under it below). */
+		image?: { src: string; alt: string };
 	}
 
-	let { title, description, role, tags }: Props = $props();
+	let { title, description, role, tags, image }: Props = $props();
+
+	const wpmu = roleById('wpmu-dev');
+	const wpmuDates = `${wpmu.start} — ${wpmu.end}`;
 
 	let ctx: gsap.Context;
 
@@ -56,7 +62,7 @@
 					<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Dashboard &amp; Plugin Suite</span>
 				</div>
 			</div>
-			<span class="cs-hero-badge text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">May 2022 — Sep 2024</span>
+			<span class="cs-hero-badge text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">{wpmuDates}</span>
 		</div>
 
 		<!-- Main split: giant title left / meta right -->
@@ -65,7 +71,7 @@
 			<!-- Display title -->
 			<div class="flex-1 min-w-0">
 				<p class="cs-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">WPMU DEV</p>
-				<h1 class="text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+				<h1 class="text-[clamp(2.8rem,7vw,6rem)] {image ? 'lg:text-[clamp(3rem,5vw,4.75rem)]' : ''} font-black tracking-tight leading-[1.10] text-neutral-900">
 					<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]">
 						<span class="cs-hero-line-inner block">Plugin Suite</span>
 					</span>
@@ -77,6 +83,12 @@
 					</span>
 				</h1>
 
+				{#if image}
+					<figure class="cs-hero-image lg:hidden mt-8 overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-50 shadow-sm">
+						<img src={image.src} alt={image.alt} loading="lazy" decoding="async" class="w-full max-h-[34vh] object-cover object-top" />
+					</figure>
+				{/if}
+
 				<!-- Product chips -->
 				<div class="cs-hero-chips flex flex-wrap gap-2 mt-8">
 					{#each ['Smush', 'Hummingbird', 'Snapshot', 'SmartCrawl', 'Beehive', 'Dashboard'] as product}
@@ -84,6 +96,12 @@
 					{/each}
 				</div>
 			</div>
+
+			{#if image}
+				<figure class="cs-hero-image hidden lg:block shrink-0 w-[34%] mt-14 overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-50 shadow-sm">
+					<img src={image.src} alt={image.alt} loading="eager" fetchpriority="high" decoding="async" class="w-full max-h-[56vh] object-cover object-top" />
+				</figure>
+			{/if}
 
 			<!-- Right meta column — visible md+ -->
 			<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">

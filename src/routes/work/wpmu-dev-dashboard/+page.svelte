@@ -74,6 +74,7 @@
 			description={project.description}
 			role={project.role}
 			tags={project.tags}
+			image={{ src: '/images/projects/wpmu-sui3-thumb.jpg', alt: 'WPMU DEV SUI 3 design system and plugin dashboard UI' }}
 		/>
 	</div>
 
