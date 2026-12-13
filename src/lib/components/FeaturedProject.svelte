@@ -1,5 +1,6 @@
 <script lang="ts">
-	import TubesBackground from "$lib/components/TubesBackground.svelte";
+	// Real product screenshot (SUI 3 design system / plugin dashboard).
+	const screenshot = "/images/projects/wpmu-sui3-thumb.jpg";
 </script>
 
 <!-- Massive rounded visual card -->
@@ -7,18 +8,20 @@
 		<div
 			class="relative w-full rounded-[2.5rem] overflow-hidden min-h-[480px] md:h-[60vh] flex flex-col justify-between border border-white/5 bg-neutral-950 shadow-2xl shadow-black/90"
 		>
-			<!-- Visual WebGL Tubes canvas locked inside the card borders -->
+			<!-- Real product screenshot locked inside the card borders -->
 			<div class="absolute inset-0 z-0">
-				<TubesBackground
-					class="w-full h-full"
-					enableClickInteraction={true}
-					forceDark={true}
+				<img
+					src={screenshot}
+					alt="WPMU DEV SUI 3 design system and plugin dashboard UI"
+					class="w-full h-full object-cover object-top opacity-90"
+					loading="lazy"
+					decoding="async"
 				/>
 			</div>
 
 			<!-- Dark overlay gradient to ensure high readability of visual layers -->
 			<div
-				class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/70 pointer-events-none z-1"
+				class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/10 to-black/80 pointer-events-none z-1"
 			></div>
 
 			<!-- TOP ROW: Clock & Case Study Badge -->
@@ -65,11 +68,11 @@
 				>
 					<div class="flex flex-col text-left">
 						<span class="text-xs font-bold text-white leading-none"
-							>Trusted by 2M+ Users</span
+							>Smush: 1M → 2M+ active installs</span
 						>
 						<span
 							class="text-label text-neutral-400 mt-1 uppercase tracking-wider"
-							>Monochrome Design System</span
+							>SUI 3 · used across 6 plugins</span
 						>
 					</div>
 				</div>
@@ -81,7 +84,7 @@
 					<p
 						class="text-sm text-neutral-300 max-w-[32ch] leading-snug md:text-right font-medium drop-shadow-md"
 					>
-						Led SUI 3, an atomic design system in Figma, and
+						Designed SUI 3, an atomic design system in Figma, and
 						shipped white-label monochrome dashboards.
 					</p>
 					<a

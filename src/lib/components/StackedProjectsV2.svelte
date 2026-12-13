@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { projects } from "$lib/data/projects";
+	import { roleById, roleCardLabel } from "$lib/data/profile";
 	import { ArrowRight } from "lucide-svelte";
 	import { onMount, onDestroy } from "svelte";
 	import { browser } from "$app/environment";
@@ -19,34 +20,33 @@
 
 	const cardMeta = [
 		{
-			hookStat: "−40%",
-			hookLabel: "Task Steps Reduced",
+			// TODO(owner): Ideajam metric unconfirmed (4 to 2 steps, -50% OR 5 to 3 clicks, -40%); no stat shown until chosen.
+			hookStat: null as string | null,
+			hookLabel: "",
 			fallbackHex: "#e0533c",
 			fallbackRgb: "224,83,60",
-			pills: ["White-label ready", "5→3 click flow", "Zero onboarding"],
-			year: "2024",
-			role: "UI/UX Designer",
-			// Actual project screenshot — replaces generic Unsplash placeholder
-			image: "/videos/ideajam/ideation%20%20card%20and%20idea%20page.webp",
+			pills: ["White-label ready", "Design system from scratch"],
+			label: roleCardLabel(roleById("ideajam")),
+			image: "/images/projects/ideajam-card.webp",
 		},
 		{
-			hookStat: "3×",
-			hookLabel: "Regional Markets",
+			// TODO(owner): removed unapproved "3x Regional Markets" stat; add an approved Eclectic metric if available.
+			hookStat: null as string | null,
+			hookLabel: "",
 			fallbackHex: "#14b8a6",
 			fallbackRgb: "20,184,166",
 			pills: ["AI asset pipeline", "Mobile-first DLS", "Rapid publish"],
-			year: "2024",
-			role: "Product Designer",
-			image: "/videos/Eclectic/New%20UI%20.webp",
+			label: roleCardLabel(roleById("eclectic")),
+			image: "/images/projects/eclectic-card.webp",
 		},
 		{
 			hookStat: "50+",
-			hookLabel: "Sites Shipped",
+			hookLabel: "Neve Starter Templates",
 			fallbackHex: "#3b82f6",
 			fallbackRgb: "59,130,246",
-			pills: ["200K+ active installs", "Dual block system", "4-day delivery"],
-			year: "2023",
-			role: "WordPress Specialist",
+			// TODO(owner): removed unapproved "200K+ active installs" and "4-day delivery" pills.
+			pills: ["Dual block system", "Library is 110+ today"],
+			label: roleCardLabel(roleById("themeisle")),
 			image: null,
 		},
 	];
@@ -448,7 +448,7 @@
 									<span
 										class="text-label font-mono tracking-[0.3em] text-neutral-500 uppercase"
 									>
-										{m.role} · {m.year}
+										{m.label}
 									</span>
 								</div>
 
@@ -458,9 +458,10 @@
 									{project.title}
 								</h3>
 
-								<!-- Mobile Stat Metric (hidden on desktop) -->
+								{#if m.hookStat}
+								<!-- Stat lives beside the copy, never on top of the screenshot -->
 								<div
-									class="md:hidden flex items-baseline gap-2 mb-4"
+									class="flex items-baseline gap-2 mb-4"
 								>
 									<span
 										class="text-3xl font-black tracking-tight text-white"
@@ -471,6 +472,7 @@
 										>{m.hookLabel}</span
 									>
 								</div>
+								{/if}
 
 								<p
 									class="text-sm text-neutral-400 leading-relaxed max-w-[40ch]"
@@ -530,41 +532,6 @@
 								loading="lazy"
 							/>
 
-							<!-- Bottom gradient — darker accent wash for stat legibility -->
-							<div
-								class="absolute inset-0 pointer-events-none z-10"
-								style="background: linear-gradient(to top, rgba({a.rgb},1.0) 0%, rgba({a.rgb},0.88) 30%, rgba({a.rgb},0.45) 55%, rgba({a.rgb},0.12) 72%, transparent 85%);"
-							></div>
-
-							<!-- Additional dark base at the very bottom so stat text is always crisp -->
-							<div
-								class="absolute bottom-0 left-0 right-0 h-48 pointer-events-none z-10"
-								style="background: linear-gradient(to top, rgba(0,0,0,0.45) 0%, transparent 100%);"
-							></div>
-
-							<!-- Subtle dot grid texture (no network request) -->
-							<div
-								class="absolute inset-0 pointer-events-none z-20 opacity-20"
-								style="background-image: radial-gradient(circle, rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 20px 20px;"
-							></div>
-
-							<!-- Stat overlay at bottom — GPU: filter drop-shadow for glow -->
-							<div
-								class="absolute bottom-0 left-0 right-0 p-8 z-30"
-							>
-								<p
-									class="text-[clamp(3.5rem,9vw,5.5rem)] font-black tracking-tighter leading-none text-white"
-									style="filter: drop-shadow(0 4px 28px rgba({a.rgb},0.6)) drop-shadow(0 0 48px rgba({a.rgb},0.35));"
-								>
-									{m.hookStat}
-								</p>
-								<p
-									class="text-label font-mono tracking-[0.28em] uppercase mt-2"
-									style="color: rgba(255,255,255,0.65);"
-								>
-									{m.hookLabel}
-								</p>
-							</div>
 						</div>
 					</div>
 				</div>

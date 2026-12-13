@@ -5,7 +5,6 @@
 	// import NavbarDraft from '$lib/components/NavbarDraft.svelte'; // archived — static editorial bar draft
 	// import Footer from '$lib/components/Footer.svelte'; // archived — original minimal footer
 	import FooterDraft from '$lib/components/FooterDraft.svelte';
-	import UpdateNoticeBar from '$lib/components/UpdateNoticeBar.svelte';
 	import { page } from '$app/state';
 	import { seoFor, canonicalFor, DEFAULT_OG_IMAGE } from '$lib/data/seo';
 	import { UMAMI_WEBSITE_ID, UMAMI_SCRIPT_URL } from '$lib/data/analytics';
@@ -85,10 +84,9 @@
 	{#if UMAMI_WEBSITE_ID}
 		<script defer src={UMAMI_SCRIPT_URL} data-website-id={UMAMI_WEBSITE_ID}></script>
 	{/if}
-	{@html `<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"Hitanshu Sahu","jobTitle":"Senior Product Designer","url":"https://phantom-cluster.github.io/","image":DEFAULT_OG_IMAGE,"knowsAbout":["Product design","Design systems","SaaS UX","WordPress","Figma"],"worksFor":{"@type":"Organization","name":"SomeTechWork"},"sameAs":["https://www.linkedin.com/in/phantom-cluster/","https://behance.net/phantomcluster"],"address":{"@type":"PostalAddress","addressLocality":"Kanpur","addressCountry":"IN"}})}</script>`}
+	{@html `<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"Hitanshu Sahu","jobTitle":"Product Designer","url":"https://phantom-cluster.github.io/","image":DEFAULT_OG_IMAGE,"knowsAbout":["Product design","Design systems","SaaS UX","WordPress","Figma"],"worksFor":{"@type":"Organization","name":"SomeTechWork"},"sameAs":["https://www.linkedin.com/in/phantom-cluster/","https://behance.net/phantomcluster"],"address":{"@type":"PostalAddress","addressLocality":"Kanpur","addressCountry":"IN"}})}</script>`}
 </svelte:head>
 
-<UpdateNoticeBar />
 <Navbar />
 <div class="min-h-screen flex flex-col bg-background text-foreground font-sans selection:bg-primary selection:text-primary-foreground">
 	<main class="grow {['/', '/work/wpmu-dev-dashboard', '/work/ideajam-kanban-saas', '/work/eclectic-app-design', '/work/themeisle-starter-templates', '/work/wordpress-redesign', '/work/effido-productivity-app', '/work/alt-news-concept', '/work/discord-redesign'].includes(page.url.pathname) ? '' : 'pt-20'}">

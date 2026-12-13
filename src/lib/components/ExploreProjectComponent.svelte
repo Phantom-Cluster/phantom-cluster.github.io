@@ -11,7 +11,7 @@
 			slug: 'wpmu-dev-dashboard', title: 'WPMU DEV', sub: 'Dashboard & Plugin System',
 			hookStat: '+47%', hookLabel: 'Pro Conversions',
 			impact: '1M → 2M+ Smush installs. One design system across 6 plugins.',
-			desc: 'Redesigned the WPMU DEV dashboard and plugin suite used on 2M+ sites — reducing churn and lifting Pro conversions with clearer information hierarchy.',
+			desc: 'Redesigned the WPMU DEV dashboard and plugin suite, including Smush at 2M+ active installs — reducing churn and lifting Pro conversions with clearer information hierarchy.',
 			accent: '#2244CC', pills: ['1M → 2M+ installs', '−37% bounce', 'Atomic system'],
 			year: '2022–24', role: 'Product Designer', type: 'Work',
 		},

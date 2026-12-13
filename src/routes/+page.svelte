@@ -9,6 +9,8 @@
 	import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 	import { ArrowRight } from "lucide-svelte";
 	import { openNavDropdown } from "$lib/stores/navDropdown";
+	import NowCard from "$lib/components/NowCard.svelte";
+	import { HEADLINE, SUBTITLE, YEARS_EXPERIENCE, YEARS_LABEL } from "$lib/data/profile";
 	import portrait from "$lib/assets/portrait.webp";
 	import cubeImg from "$lib/assets/4 Cube Abstract Glass Spectrum.png";
 	import gemImg from "$lib/assets/Gem Shape.png";
@@ -181,22 +183,29 @@
 
 			// ── Metrics count-up — expo.out with decimal precision for premium feel ──
 			const countUps = [
-				{ el: metric1El, target: 7,  decimals: 0, suffix: '+',  finalText: '7+'   },
+				{ el: metric1El, target: YEARS_EXPERIENCE,  decimals: 0, suffix: '',  finalText: String(YEARS_EXPERIENCE)   },
 				{ el: metric2El, target: 2,  decimals: 1, suffix: 'M+', finalText: '2M+'  },
 				{ el: metric3El, target: 50, decimals: 0, suffix: '+',  finalText: '50+'  },
 			];
 			countUps.forEach(({ el, target, decimals, suffix, finalText }, i) => {
 				if (!el) return;
+				// The final value stays in the HTML; only count up once the card enters view.
 				const proxy = { val: 0 };
-				el.textContent = (0).toFixed(decimals) + suffix;
-				gsap.to(proxy, {
-					val: target,
-					duration: 2.4,
-					delay: i * 0.2,
-					ease: 'expo.out',
-					onUpdate() { el.textContent = proxy.val.toFixed(decimals) + suffix; },
-					onComplete() { el.textContent = finalText; },
-					scrollTrigger: { trigger: '.metrics-card', start: 'top 80%', once: true },
+				ScrollTrigger.create({
+					trigger: '.metrics-card',
+					start: 'top 80%',
+					once: true,
+					onEnter: () => {
+						el.textContent = (0).toFixed(decimals) + suffix;
+						gsap.to(proxy, {
+							val: target,
+							duration: 2.4,
+							delay: i * 0.2,
+							ease: 'expo.out',
+							onUpdate() { el.textContent = proxy.val.toFixed(decimals) + suffix; },
+							onComplete() { el.textContent = finalText; },
+						});
+					},
 				});
 			});
 
@@ -205,18 +214,6 @@
 			gsap.set('.bridging-sub', { opacity: 0, y: 18 });
 			gsap.to('.bridging-sub', { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out',
 				scrollTrigger: { trigger: '.bridging-section', start: 'top 72%', once: true } });
-
-			// ── Concepts & Explorations ───────────────────────────────────────
-			gsap.set('.concepts-chip', { opacity: 0, y: 16 });
-			gsap.to('.concepts-chip', { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out',
-				scrollTrigger: { trigger: '.concepts-section', start: 'top 85%', once: true } });
-			curtain('.concepts-line-inner', '.concepts-section', 'top 80%');
-			gsap.set('.concepts-sub', { opacity: 0, y: 16 });
-			gsap.to('.concepts-sub', { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out',
-				scrollTrigger: { trigger: '.concepts-section', start: 'top 74%', once: true } });
-			gsap.set('.concept-card', { opacity: 0, y: 28 });
-			gsap.to('.concept-card', { opacity: 1, y: 0, duration: 0.55, stagger: 0.08, ease: 'power3.out',
-				scrollTrigger: { trigger: '.concepts-section', start: 'top 78%', once: true } });
 
 			// ── Capabilities ──────────────────────────────────────────────────
 			gsap.set('.caps-chip', { opacity: 0, y: 16 });
@@ -328,7 +325,7 @@
 						class="text-neutral-300 font-normal tracking-tight mt-4 sm:mt-6 overflow-hidden"
 						style="font-size: clamp(1.1rem, 1.8vw + 0.6rem, 2.25rem);"
 					>
-						<span class="hero-sub-inner block">Senior Product Designer.</span>
+						<span class="hero-sub-inner block">{HEADLINE}.</span>
 					</h2>
 
 					<div class="hero-available flex items-center justify-center lg:justify-start gap-2 mt-4 sm:mt-5">
@@ -336,17 +333,17 @@
 							<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
 							<span class="relative inline-flex rounded-full h-2 w-2 bg-green-400"></span>
 						</span>
-						<span class="text-label sm:text-label font-mono tracking-widest text-green-400/80 uppercase">Open to full-time Senior Product Designer roles</span>
+						<span class="text-label sm:text-label font-mono tracking-widest text-green-400/80 uppercase">Open to full-time {HEADLINE} roles</span>
 					</div>
 
 					<p
 						bind:this={heroBio}
 						class="w-full text-neutral-400 mt-4 sm:mt-5 text-base sm:text-lg font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0"
 					>
-						Senior Product Designer for SaaS products and design
-						systems. 7 years shipping at WPMU DEV and Themeisle —
-						including SUI 3, the design system behind 6 WordPress
-						plugins used on 2M+ sites.
+						{SUBTITLE.charAt(0).toUpperCase() + SUBTITLE.slice(1)}.
+						{YEARS_LABEL} shipping at WPMU DEV and Themeisle —
+						including SUI 3, the design system used across 6 WPMU DEV
+						plugins.
 					</p>
 
 					<div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 mt-6 sm:mt-8 w-full sm:w-auto">
@@ -412,7 +409,7 @@
 				</Chip>
 
 				<Chip theme="dark" spin="glow" class="w-auto max-w-full" innerClass="px-3.5 py-1.5 sm:px-4 sm:py-2 lg:px-5 lg:py-2.5">
-					<span class="text-label sm:text-label lg:text-label font-mono uppercase tracking-wider text-neutral-400 group-hover:text-white transition-colors duration-200">7+ Years Designing SaaS & WordPress Products</span>
+					<span class="text-label sm:text-label lg:text-label font-mono uppercase tracking-wider text-neutral-400 group-hover:text-white transition-colors duration-200">{YEARS_LABEL} Designing SaaS & WordPress Products</span>
 				</Chip>
 			</div>
 		</div>
@@ -455,7 +452,7 @@
 					<span class="studio-line block overflow-hidden"><span class="studio-line-inner block"><span class="shimmer-light">that developers can actually ship.</span></span></span>
 				</h2>
 				<p class="text-lg text-neutral-600 leading-relaxed">
-					I design with the build in mind. For 7 years I've worked
+					I design with the build in mind. For {YEARS_LABEL} I've worked
 					inside product teams like WPMU DEV and Themeisle, turning
 					technical limits into clear, accessible design systems.
 				</p>
@@ -533,7 +530,7 @@
 						bind:this={metric1El}
 						class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white tracking-tighter leading-none mb-1 tabular-nums"
 					>
-						7+
+						{YEARS_EXPERIENCE}
 					</h3>
 					<p
 						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-neutral-400 uppercase"
@@ -552,7 +549,7 @@
 					<p
 						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-neutral-400 uppercase"
 					>
-						Active Plugin Users
+						Smush Active Installs
 					</p>
 				</div>
 
@@ -566,7 +563,7 @@
 					<p
 						class="text-xs lg:text-base font-medium tracking-wider lg:tracking-widest text-neutral-400 uppercase"
 					>
-						Starter Templates Completed
+						Neve Starter Templates Designed
 					</p>
 				</div>
 			</div>
@@ -617,8 +614,8 @@
 		</h2>
 
 		<p class="bridging-sub mt-8 text-lg md:text-xl text-neutral-500 font-medium max-w-xl mx-auto leading-relaxed relative z-10">
-			7 years turning designs into shipped products — with
-			6 real teams, from startups to plugins on 2M+ sites.
+			{YEARS_LABEL} turning designs into shipped products with
+			real product teams.
 		</p>
 	</div>
 
@@ -646,32 +643,9 @@
 		</div>
 	</div>
 
-	<!-- ── Stat cards ─────────────────────────────────────────────────────── -->
-	<div class="max-w-[1320px] mx-auto px-5 sm:px-6 lg:px-10 mt-12 sm:mt-16">
-		<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-			{#each [
-				{ value: '2M+', label: 'Users Impacted'    },
-				{ value: '+47%', label: 'Conversion Uplift' },
-				{ value: '50+', label: 'Templates Shipped' },
-				{ value: '−37%', label: 'Bounce Rate Drop' },
-			] as stat}
-				<div class="bg-[#111] rounded-2xl px-4 py-5 sm:px-6 sm:py-7 lg:px-8 lg:py-8 flex flex-col gap-3 sm:gap-5 min-w-0 overflow-hidden">
-					<span class="text-[1.75rem] sm:text-[2.25rem] lg:text-[2.75rem] font-black tracking-tighter text-white leading-none tabular-nums truncate">{stat.value}</span>
-					<span class="text-label font-mono tracking-[0.08em] sm:tracking-[0.18em] text-white/50 uppercase leading-snug">{stat.label}</span>
-				</div>
-			{/each}
-		</div>
-	</div>
-
-	<!-- ── Footer meta bar ───────────────────────────────────────────────── -->
-	<div class="max-w-[1320px] mx-auto px-6 lg:px-10 mt-10 mb-6">
-		<div class="border-t border-black/[0.08] pt-7 flex flex-wrap items-center justify-center md:justify-between gap-4 md:gap-0 text-center md:text-left">
-			<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">6 Production Teams</span>
-			<span class="hidden md:block w-px h-4 bg-black/15"></span>
-			<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">7+ Years Embedded</span>
-			<span class="hidden md:block w-px h-4 bg-black/15"></span>
-			<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase">Product, Design &amp; Frontend</span>
-		</div>
+	<!-- ── Now (current independent product) ─────────────────────────────── -->
+	<div class="w-full max-w-[1320px] mx-auto px-6 relative z-30 mt-14">
+		<NowCard />
 	</div>
 
 	<!-- ── Case Study Highlight ──────────────────────────────────────────── -->
@@ -700,108 +674,6 @@
 
 <!-- (02) FEATURED PROJECTS SECTION -->
 <StackedProjectsV2 />
-
-<!-- (03) CONCEPTS & EXPLORATIONS -->
-<section class="concepts-section bg-[#0a0a0b] py-16 sm:py-20 lg:py-28 px-6 border-t border-white/5">
-	<div class="max-w-[1320px] mx-auto">
-
-		<!-- Header -->
-		<div class="mb-16">
-			<Chip theme="dark" spin="always" class="concepts-chip mb-6" innerClass="px-6 py-2">
-				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">Concepts That Got Me Hired</span>
-			</Chip>
-			<h2 class="font-black tracking-tight text-white leading-[0.95] mt-6" style="font-size: clamp(2.25rem, 4vw + 1rem, 4rem);">
-				<span class="concepts-line block overflow-hidden"><span class="concepts-line-inner block">Concepts that</span></span>
-				<span class="concepts-line block overflow-hidden"><span class="concepts-line-inner block"><span class="shimmer-dark">got me hired.</span></span></span>
-			</h2>
-			<p class="concepts-sub text-sm text-neutral-500 max-w-[48ch] leading-relaxed mt-5">
-				Self-initiated concepts — three of them opened the doors to Themeisle and WPMU DEV.
-			</p>
-		</div>
-
-		<!-- Grid -->
-		<div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/5 border border-white/5 rounded-3xl overflow-hidden">
-
-			<!-- Card 2 — Effido -->
-			<div role="link" tabindex="0" onclick={() => window.location.href='/work/effido-productivity-app'} onkeydown={(e) => e.key === 'Enter' && (window.location.href='/work/effido-productivity-app')} class="concept-card group relative flex flex-col p-8 bg-[#0a0a0b] hover:bg-[#0a1a14] transition-colors duration-300 min-h-[300px] cursor-pointer overflow-hidden">
-				<div class="absolute top-0 left-0 w-[3px] h-full bg-[#10b981] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-				<div class="absolute -top-8 -right-8 w-44 h-44 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(16,185,129,0.35) 0%, transparent 70%); filter: blur(28px);" aria-hidden="true"></div>
-				<div class="flex flex-col gap-3 flex-1 relative z-10">
-					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#10b981]/15 border border-[#10b981]/25 text-label font-mono tracking-widest text-[#34d399] uppercase">Concept</span>
-						<span class="text-label font-mono text-neutral-600">2021</span>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight group-hover:text-[#34d399] transition-colors duration-200">Effido<br/>Productivity App</h3>
-					<p class="text-xs text-neutral-500 leading-relaxed mt-1">A 3-layer focus-first task model — Now / Today / Later — built around cognitive load reduction. Helped land my role at WPMU DEV.</p>
-				</div>
-				<div class="mt-6 flex flex-col gap-3 relative z-10">
-					<div class="flex flex-wrap gap-1.5">
-						{#each ['Mobile App', 'Productivity', 'Focus UX'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-label font-mono text-neutral-500 border border-white/5">{tag}</span>
-						{/each}
-					</div>
-					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-label font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/114922057/Effido-(Productivity-App)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-label font-mono text-[#10b981]/60 hover:text-[#34d399] transition-colors">Behance ↗</a>
-					</div>
-				</div>
-			</div>
-
-			<!-- Card 5 — Spotify -->
-			<div role="link" tabindex="0" onclick={() => window.location.href='/work/spotify-redesign'} onkeydown={(e) => e.key === 'Enter' && (window.location.href='/work/spotify-redesign')} class="concept-card group relative flex flex-col p-8 bg-[#0a0a0b] hover:bg-[#071a0d] transition-colors duration-300 min-h-[300px] cursor-pointer overflow-hidden">
-				<div class="absolute top-0 left-0 w-[3px] h-full bg-[#1DB954] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-				<div class="absolute -top-8 -right-8 w-44 h-44 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(29,185,84,0.35) 0%, transparent 70%); filter: blur(28px);" aria-hidden="true"></div>
-				<div class="flex flex-col gap-3 flex-1 relative z-10">
-					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#1DB954]/15 border border-[#1DB954]/25 text-label font-mono tracking-widest text-[#1DB954] uppercase">Concept</span>
-						<span class="text-label font-mono text-neutral-600">2018</span>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight group-hover:text-[#1DB954] transition-colors duration-200">Spotify<br/>Redesign Concept</h3>
-					<p class="text-xs text-neutral-500 leading-relaxed mt-1">Reimagined the core listening interface — now-playing hierarchy, queue management, and session-contextual playlist browsing. Led to my role at Themeisle.</p>
-				</div>
-				<div class="mt-6 flex flex-col gap-3 relative z-10">
-					<div class="flex flex-wrap gap-1.5">
-						{#each ['Music App', 'Interaction Design', 'UI Design'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-label font-mono text-neutral-500 border border-white/5">{tag}</span>
-						{/each}
-					</div>
-					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-label font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/79737225/Spotify-Re-Design-Concept" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-label font-mono text-[#1DB954]/60 hover:text-[#1DB954] transition-colors">Behance ↗</a>
-					</div>
-				</div>
-			</div>
-
-			<!-- Card 6 — Discord (odd last card → full width) -->
-			<div role="link" tabindex="0" onclick={() => window.location.href='/work/discord-redesign'} onkeydown={(e) => e.key === 'Enter' && (window.location.href='/work/discord-redesign')} class="concept-card group relative flex flex-col md:flex-row md:items-center md:gap-16 p-8 bg-[#0a0a0b] hover:bg-[#0e0d1f] transition-colors duration-300 min-h-[300px] cursor-pointer overflow-hidden md:col-span-2">
-				<div class="absolute top-0 left-0 w-[3px] h-full bg-[#5865f2] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-				<div class="absolute -top-8 -right-8 w-64 h-64 rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background: radial-gradient(circle, rgba(88,101,242,0.35) 0%, transparent 70%); filter: blur(40px);" aria-hidden="true"></div>
-				<div class="flex flex-col gap-3 flex-1 relative z-10">
-					<div class="flex items-center gap-2">
-						<span class="px-2 py-0.5 rounded-full bg-[#5865f2]/15 border border-[#5865f2]/25 text-label font-mono tracking-widest text-[#818cf8] uppercase">Concept</span>
-						<span class="text-label font-mono text-neutral-600">2021</span>
-					</div>
-					<h3 class="text-2xl md:text-4xl font-black tracking-tight text-white leading-tight group-hover:text-[#818cf8] transition-colors duration-200">Discord Redesign<br/>&amp; New Features</h3>
-					<p class="text-xs md:text-sm text-neutral-500 leading-relaxed mt-1 max-w-[52ch]">Cross-server activity feed, interest-based Stage discovery, and notification triage for power users in 10+ servers. Helped land my role at WPMU DEV.</p>
-				</div>
-				<div class="mt-6 md:mt-0 flex flex-col gap-3 relative z-10 md:shrink-0">
-					<div class="flex flex-wrap gap-1.5">
-						{#each ['Social Platform', 'Cross-server UX', 'Product Design'] as tag}
-							<span class="px-2 py-0.5 rounded-full bg-white/5 text-label font-mono text-neutral-500 border border-white/5">{tag}</span>
-						{/each}
-					</div>
-					<div class="flex items-center gap-4">
-						<span class="flex items-center gap-1 text-label font-mono text-neutral-500 group-hover:text-white transition-colors">View case <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
-						<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" onclick={(e) => e.stopPropagation()} class="flex items-center gap-1 text-label font-mono text-[#5865f2]/60 hover:text-[#818cf8] transition-colors">Behance ↗</a>
-					</div>
-				</div>
-			</div>
-
-		</div>
-	</div>
-</section>
-
-<Testimonials />
 
 <!-- (04) CAPABILITIES SECTION (Dark Section) -->
 <section
@@ -839,7 +711,7 @@
 				>
 					<div class="md:col-span-3 flex items-start md:items-center">
 						<span
-							class="text-sm font-mono text-neutral-600 group-hover:text-primary transition-colors duration-300"
+							class="text-sm font-mono text-neutral-400 group-hover:text-primary transition-colors duration-300"
 							>{cap.id}</span
 						>
 					</div>
@@ -852,7 +724,7 @@
 					</div>
 					<div class="md:col-span-5 flex items-start md:items-center">
 						<p
-							class="text-neutral-500 leading-relaxed group-hover:text-neutral-400 transition-colors duration-300"
+							class="text-neutral-400 leading-relaxed group-hover:text-neutral-300 transition-colors duration-300"
 						>
 							{cap.desc}
 						</p>
@@ -901,7 +773,7 @@
 			<p
 				class="contact-desc text-xl md:text-2xl text-neutral-300 leading-relaxed max-w-4xl"
 			>
-				Open to full-time Senior Product Designer roles — India or
+				Open to full-time Product Designer roles — India or
 				remote. Also available for select freelance projects.
 			</p>
 
@@ -919,7 +791,7 @@
 					<!-- @ts-ignore -->
 					<ion-icon
 						name="mail-outline"
-						class="w-6 h-6 mr-4 text-neutral-600 group-hover:text-primary transition-colors"
+						class="w-6 h-6 mr-4 text-neutral-400 group-hover:text-primary transition-colors"
 						aria-hidden="true"
 						style="font-size: 24px; color: inherit;"
 					></ion-icon>
@@ -934,7 +806,7 @@
 					<!-- @ts-ignore -->
 					<ion-icon
 						name="logo-linkedin"
-						class="w-6 h-6 mr-4 text-neutral-600 group-hover:text-primary transition-colors"
+						class="w-6 h-6 mr-4 text-neutral-400 group-hover:text-primary transition-colors"
 						aria-hidden="true"
 						style="font-size: 24px; color: inherit;"
 					></ion-icon>

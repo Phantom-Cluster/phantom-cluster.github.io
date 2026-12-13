@@ -92,7 +92,7 @@
 			<!-- Identity -->
 			<div class="flex flex-col gap-0.5">
 				<span class="text-sm font-bold tracking-tight text-[#1B1916]/80">Hitanshu Sahu</span>
-				<span class="text-label font-mono tracking-[0.12em] text-[#1B1916]/30 uppercase">Senior Product Designer</span>
+				<span class="text-label font-mono tracking-[0.12em] text-[#1B1916]/30 uppercase">Product Designer</span>
 				<span class="text-label font-mono text-[#1B1916]/20 mt-2">&copy; {year}</span>
 			</div>
 

@@ -22,7 +22,7 @@
 	<h1 class="text-[56px] md:text-7xl font-semibold tracking-[-0.04em] mb-8 text-foreground contact-element">Hiring? Let's talk.</h1>
 	
 	<p class="text-[28px] text-muted-foreground leading-[1.14] font-medium tracking-[0.01em] mb-16 contact-element">
-		I'm open to full-time Senior Product Designer roles — in India or remote. I'm also available for select freelance projects. Based in Kanpur, India.
+		I'm open to full-time Product Designer roles — in India or remote. I'm also available for select freelance projects. Based in Kanpur, India.
 	</p>
 
 	<div class="flex flex-col sm:flex-row gap-6 contact-element items-start sm:items-center">

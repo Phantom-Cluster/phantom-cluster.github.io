@@ -126,12 +126,13 @@
 		{ title: 'Neve Templates', sub: 'WordPress', slug: 'themeisle-starter-templates', dot: '#3b82f6' },
 	];
 
+	// TODO(owner): concept years are unverified; Discord must use one year everywhere (not yet chosen).
 	const conceptProjects = [
-		{ title: 'Spotify Redesign', year: '2018', slug: 'spotify-redesign' },
-		{ title: 'Effido Productivity', year: '2021', slug: 'effido-productivity-app' },
-		{ title: 'WordPress Admin', year: '2020', slug: 'wordpress-redesign' },
-		{ title: 'Discord Redesign', year: '2020', slug: 'discord-redesign' },
-		{ title: 'Alt News Concept', year: '2020', slug: 'alt-news-concept' },
+		{ title: 'Spotify Redesign', year: '2018', slug: 'spotify-redesign', thumb: '/images/lab-thumbs/spotify.webp' },
+		{ title: 'Effido Productivity', year: '2021', slug: 'effido-productivity-app', thumb: '/images/lab-thumbs/effido.webp' },
+		{ title: 'WordPress Admin', year: '2020', slug: 'wordpress-redesign', thumb: '/images/lab-thumbs/wordpress.webp' },
+		{ title: 'Discord Redesign', year: '2020', slug: 'discord-redesign', thumb: '/images/lab-thumbs/discord.webp' },
+		{ title: 'Alt News Concept', year: '2020', slug: 'alt-news-concept', thumb: '/images/lab-thumbs/alt-news.webp' },
 	];
 
 	// ── Dropdown state ───────────────────────────────────────────────────────
@@ -205,7 +206,7 @@
 					HITANSHU SAHU
 				</span>
 				<span class="text-label sm:text-[8.5px] font-mono tracking-[0.22em] uppercase mt-[3px] {currentTheme === 'dark' ? 'text-white/30' : 'text-black/35'}">
-					Senior Product Designer
+					Product Designer
 				</span>
 			</a>
 
@@ -305,6 +306,7 @@
 						</div>
 						{#each conceptProjects as p}
 							<a href="/work/{p.slug}" role="menuitem" class="nav-dd-item explore-item {currentTheme === 'dark' ? 'nav-dd-item-dark' : 'nav-dd-item-light'}" onclick={() => ddClose('explore')}>
+								<img src={p.thumb} alt="" width="48" height="32" loading="lazy" decoding="async" class="w-12 h-8 rounded object-cover object-top shrink-0 border border-white/10" />
 								<span class="dd-title flex-1">{p.title}</span>
 								<span class="dd-year">{p.year}</span>
 							</a>
@@ -391,7 +393,7 @@
 				class="flex flex-col leading-none"
 			>
 				<span class="text-white font-black tracking-[-0.04em] text-xl">HITANSHU SAHU</span>
-				<span class="text-label font-mono tracking-[0.2em] text-white/30 uppercase mt-0.5">Senior Product Designer</span>
+				<span class="text-label font-mono tracking-[0.2em] text-white/30 uppercase mt-0.5">Product Designer</span>
 			</a>
 
 			<button
@@ -463,7 +465,8 @@
 							onclick={() => { isOpen = false; mobileExpanded = null; }}
 							class="flex items-center justify-between py-3 border-b border-white/5 last:border-0 group"
 						>
-							<span class="text-base font-bold text-white/90 group-hover:text-white transition-colors">{p.title}</span>
+							<img src={p.thumb} alt="" width="48" height="32" loading="lazy" decoding="async" class="w-12 h-8 rounded object-cover object-top shrink-0 border border-white/10 mr-3" />
+							<span class="flex-1 text-base font-bold text-white/90 group-hover:text-white transition-colors">{p.title}</span>
 							<span class="text-label font-mono text-neutral-500 uppercase tracking-widest">{p.year}</span>
 						</a>
 					{/each}
