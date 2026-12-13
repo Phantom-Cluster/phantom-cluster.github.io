@@ -4,6 +4,7 @@
 	import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 	import { ExternalLink } from "lucide-svelte";
 	import ExploreProjectComponent from '$lib/components/ExploreProjectComponent.svelte';
+	import { YEARS_EXPERIENCE, YEARS_LABEL, ROLES, CURRENT_FOCUS, COMMUNITY } from "$lib/data/profile";
 	import Chip from '$lib/components/Chip.svelte';
 	import profilePic from "$lib/assets/portrait.webp";
 	import starImg from "$lib/assets/Cylindrical Half Star.png";
@@ -54,7 +55,6 @@
 		tl?.repeat(0); // finish the current loop iteration, then stop cleanly
 	}
 
-	const experienceYears = new Date().getFullYear() - 2018;
 
 	let ctx: gsap.Context;
 	let initTimeout: ReturnType<typeof setTimeout>;
@@ -511,44 +511,31 @@
 	});
 
 
-	const experiences = [
-		{
-			company: "SomeTechWork",
-			role: "Product Designer & Frontend Designer",
-			date: "Dec 2025 — Present",
-			description: "Developing product blueprints and translating client requirements into clear, user-centered UI/UX designs. Implementing front-end pages in WordPress using Elementor and Gutenberg, ensuring WCAG-aligned accessibility and cross-device responsiveness."
-		},
-		{
-			company: "Eclectic",
-			role: "Product Designer & Social Media Designer",
-			date: "Mar 2025 — Present",
-			description: "Leading the app redesign with a Figma design system built for multiple regions and languages. Using AI tools and After Effects for faster graphics and motion work."
-		},
-		{
-			company: "WPMU DEV",
-			role: "Product Designer",
-			date: "May 2022 — Sep 2024",
-			description: "Led SUI 3, the atomic design system shared by 6 plugins, including a monochrome white-label mode. Redesigned Smush, Hummingbird and Snapshot: +47% Pro conversions, −37% bounce rate, and simpler backup restore."
-		},
-		{
-			company: "Ideajam",
-			role: "UI/UX Designer",
-			date: "Aug 2021 — Jan 2022",
-			description: "Led the Kanban redesign using user feedback to remove bottlenecks (5→3 clicks, −40% steps). Built a white-label design system from scratch so enterprise clients could use their own brand."
-		},
-		{
-			company: "Searchmetrics",
-			role: "SaaS Video & Brand Designer",
-			date: "May 2021 — Jan 2022",
-			description: "Produced engaging data-driven animations demonstrating API capabilities. Designed marketing materials, brochures, and client awards to highlight core sales points and strengthen brand loyalty."
-		},
-		{
-			company: "Themeisle",
-			role: "Starter Template Designer",
-			date: "Jul 2018 — May 2021",
-			description: "Designed 50+ fast starter templates for the Neve theme across 20+ niches, using research on each industry's type, colour and layout expectations."
-		}
-	];
+	// Titles and dates come from profile.ts (single source of truth); only the copy lives here.
+	const descriptions: Record<string, string> = {
+		independent: CURRENT_FOCUS,
+		sometechwork:
+			"Developed product blueprints and translated client requirements into clear, user-centered UI/UX designs. Built front-end pages in WordPress using Elementor and Gutenberg, with WCAG-aligned accessibility.",
+		eclectic:
+			"Redesigned the app with a Figma design system built for multiple regions and languages, working directly with the founder. Used AI tools and After Effects for faster graphics and motion work.",
+		"wpmu-dev":
+			"Designed SUI 3, the atomic design system used across 6 plugins, including a monochrome white-label mode. Redesigned Smush, Hummingbird and Snapshot: +47% Pro conversions, −37% bounce rate, and simpler backup restore.",
+		// TODO(owner): Ideajam step reduction unconfirmed (4 to 2 steps, −50% OR 5 to 3 clicks, −40%); no number stated until chosen.
+		ideajam:
+			"Redesigned the Kanban product using user feedback to remove bottlenecks. Built a white-label design system from scratch so enterprise clients could use their own brand.",
+		searchmetrics:
+			"Produced engaging data-driven animations demonstrating API capabilities. Designed marketing materials, brochures, and client awards to highlight core sales points and strengthen brand loyalty.",
+		// TODO(owner): "20+ niches" removed (unapproved claim); add back only if confirmed.
+		themeisle:
+			"Designed 50+ fast starter templates for the Neve theme (the library is 110+ today), using research on each industry's type, colour and layout expectations.",
+	};
+
+	const experiences = ROLES.map((role) => ({
+		company: role.company,
+		role: role.title,
+		date: `${role.start} — ${role.end ?? "Present"}`,
+		description: descriptions[role.id] ?? "",
+	}));
 
 	let timelineContainer = $state<HTMLElement | null>(null);
 	let innerHeight = $state(0);
@@ -598,7 +585,7 @@
 			>
 				<span
 					class="text-xs font-semibold tracking-tight text-neutral-800"
-					>{experienceYears}+ years of experience</span
+					>{YEARS_LABEL} of experience</span
 				>
 			</div>
 		</div>
@@ -680,7 +667,7 @@
 					I Build<br />Systems.
 				</h2>
 				<p class="text-neutral-400 text-base leading-relaxed">
-					Product designer with 7 years inside SaaS
+					Product designer with {YEARS_LABEL} inside SaaS
 					product teams — not consulting from the outside, but shipping
 					inside WPMU DEV, Themeisle, Eclectic, and Ideajam.
 				</p>
@@ -773,7 +760,7 @@
 						<div class="flex flex-col md:flex-row md:justify-between md:items-baseline gap-2 mb-4">
 							<div>
 								<h3 class="text-2xl font-semibold text-white transition-colors duration-500 {activeIndex >= i ? 'text-white' : 'text-neutral-400'}">{exp.role}</h3>
-								<p class="text-lg text-neutral-500 font-medium mt-1">{exp.company}</p>
+								<p class="text-lg text-neutral-400 font-medium mt-1">{exp.company}</p>
 							</div>
 							<span class="text-sm font-mono tracking-widest uppercase shrink-0 transition-colors duration-500 {activeIndex >= i ? 'text-[#D1D5DB]' : 'text-neutral-600'}">
 								{exp.date}
@@ -787,6 +774,19 @@
 				{/each}
 			</div>
 		</div>
+		</div>
+	</section>
+
+	<!-- Community -->
+	<section data-theme="dark" aria-labelledby="community-heading" class="w-full py-20 px-6 border-t border-neutral-900 bg-[#0a0a0e]">
+		<div class="max-w-7xl mx-auto">
+			<p class="text-label font-mono tracking-widest text-neutral-400 uppercase mb-4">Beyond the day job</p>
+			<h2 id="community-heading" class="text-4xl md:text-5xl font-bold tracking-tight text-white mb-10">Community</h2>
+			<ul class="grid grid-cols-1 md:grid-cols-3 gap-4">
+				{#each COMMUNITY as item}
+					<li class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-lg text-neutral-200 leading-snug">{item}</li>
+				{/each}
+			</ul>
 		</div>
 	</section>
 
@@ -1067,7 +1067,69 @@
 		id="credentials-bento"
 		class="py-32 px-6 border-t border-white/5 bg-[#0a0a0c]"
 	>
-		<div class="max-w-5xl mx-auto w-full mb-24">
+		<!-- How I Work — Premium Process Section -->
+		<div class="max-w-7xl mx-auto mt-24 px-6">
+
+			<!-- Editorial header -->
+			<div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12 pb-12 border-b border-white/6">
+				<div>
+					<p class="how-work-label text-label font-mono tracking-[0.3em] text-neutral-400 uppercase mb-5">Process</p>
+					<h2 class="how-work-title font-black tracking-tight text-white leading-none" style="font-size: clamp(2rem, 4.5vw, 3.25rem);">
+						How I Work
+					</h2>
+				</div>
+				<p class="how-work-sub text-sm text-neutral-400 leading-relaxed max-w-xs">
+					Five focused phases. No wasted motion.<br/>Every decision traces back to the problem.
+				</p>
+			</div>
+
+			<!-- 5-step grid — gap-px dividers -->
+			<div class="how-work-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/5 rounded-2xl overflow-hidden">
+				{#each [
+					{ num: "01", title: "Discover", type: "Research",  desc: "User interviews, heuristic audits, competitive mapping. Understand the real problem before touching Figma.",               color: "#7C8FD9" },
+					{ num: "02", title: "Define",   type: "Strategy",  desc: "Problem framing, success metrics, technical constraints. Scope is set here — ambiguity is the enemy of good design.",     color: "#5FA8D8" },
+					{ num: "03", title: "Design",   type: "Execution", desc: "Tokens first, atoms second, screens last. Everything is a system — nothing is a one-off.",                               color: "#9B80D6" },
+					{ num: "04", title: "Ship",     type: "Delivery",  desc: "Production Figma or working Svelte components. Engineering receives zero-ambiguity specs, every time.",                   color: "#3DB48C" },
+					{ num: "05", title: "Iterate",  type: "Growth",    desc: "Real user data drives every revision. Keep what earns its place in the critical path. Cut what doesn't.",               color: "#CFA055" },
+				] as step}
+					<div
+						class="how-work-step group relative cursor-default overflow-hidden bg-[#0c0c10] transition-colors duration-500 hover:bg-[#111118]"
+						style="display: grid; grid-template-rows: auto 1fr auto; min-height: 380px; padding: 2.25rem 2rem 2rem;"
+					>
+						<!-- accent bar -->
+						<div class="how-work-bar absolute inset-x-0 top-0 h-[2px] origin-left scale-x-0" style="background: {step.color};"></div>
+
+						<!-- ghost watermark — bottom-right, barely visible -->
+						<div class="absolute bottom-0 right-0 pointer-events-none select-none overflow-hidden" aria-hidden="true">
+							<span class="how-work-num font-mono font-black leading-[0.82] block" style="font-size: clamp(6.5rem, 8vw, 9rem); color: {step.color}; opacity: 0.06; transform: translateY(20%);">{step.num}</span>
+						</div>
+
+						<!-- Row 1: counter + phase badge -->
+						<div class="flex items-center justify-between relative z-10">
+							<span class="text-label font-mono text-neutral-600 tracking-[0.25em]">{step.num}&nbsp;/&nbsp;05</span>
+							<span
+								class="text-label font-mono tracking-[0.12em] uppercase px-2.5 py-1 rounded-full"
+								style="color: {step.color}; background: {step.color}18; border: 1px solid {step.color}35;"
+							>{step.type}</span>
+						</div>
+
+						<!-- Row 2 (1fr): title zone — title anchors to the bottom of this row so it aligns across all cards -->
+						<div class="relative z-10 flex flex-col justify-end pb-5">
+							<div class="how-work-rule w-5 h-px origin-left scale-x-0 mb-4" style="background: {step.color};"></div>
+							<h3 class="font-black text-white tracking-tight leading-tight" style="font-size: clamp(1.5rem, 2vw, 1.9rem);">{step.title}</h3>
+						</div>
+
+						<!-- Row 3: description — fixed height via line-clamp keeps row consistent -->
+						<div class="relative z-10">
+							<p class="text-sm text-neutral-400 leading-relaxed line-clamp-4">{step.desc}</p>
+						</div>
+					</div>
+				{/each}
+			</div>
+		</div>
+
+
+		<div class="max-w-5xl mx-auto w-full mt-32">
 			<h3
 				class="creds-heading text-sm font-mono text-neutral-400 tracking-widest uppercase mb-12 text-center md:text-left"
 			>
@@ -1162,67 +1224,6 @@
 					</div>
 				</div>
 
-			</div>
-		</div>
-
-		<!-- How I Work — Premium Process Section -->
-		<div class="max-w-7xl mx-auto mt-24 px-6">
-
-			<!-- Editorial header -->
-			<div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12 pb-12 border-b border-white/6">
-				<div>
-					<p class="how-work-label text-label font-mono tracking-[0.3em] text-neutral-500 uppercase mb-5">Process</p>
-					<h2 class="how-work-title font-black tracking-tight text-white leading-none" style="font-size: clamp(2rem, 4.5vw, 3.25rem);">
-						How I Work
-					</h2>
-				</div>
-				<p class="how-work-sub text-sm text-neutral-500 leading-relaxed max-w-xs">
-					Five focused phases. No wasted motion.<br/>Every decision traces back to the problem.
-				</p>
-			</div>
-
-			<!-- 5-step grid — gap-px dividers -->
-			<div class="how-work-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/5 rounded-2xl overflow-hidden">
-				{#each [
-					{ num: "01", title: "Discover", type: "Research",  desc: "User interviews, heuristic audits, competitive mapping. Understand the real problem before touching Figma.",               color: "#7C8FD9" },
-					{ num: "02", title: "Define",   type: "Strategy",  desc: "Problem framing, success metrics, technical constraints. Scope is set here — ambiguity is the enemy of good design.",     color: "#5FA8D8" },
-					{ num: "03", title: "Design",   type: "Execution", desc: "Tokens first, atoms second, screens last. Everything is a system — nothing is a one-off.",                               color: "#9B80D6" },
-					{ num: "04", title: "Ship",     type: "Delivery",  desc: "Production Figma or working Svelte components. Engineering receives zero-ambiguity specs, every time.",                   color: "#3DB48C" },
-					{ num: "05", title: "Iterate",  type: "Growth",    desc: "Real user data drives every revision. Keep what earns its place in the critical path. Cut what doesn't.",               color: "#CFA055" },
-				] as step}
-					<div
-						class="how-work-step group relative cursor-default overflow-hidden bg-[#0c0c10] transition-colors duration-500 hover:bg-[#111118]"
-						style="display: grid; grid-template-rows: auto 1fr auto; min-height: 380px; padding: 2.25rem 2rem 2rem;"
-					>
-						<!-- accent bar -->
-						<div class="how-work-bar absolute inset-x-0 top-0 h-[2px] origin-left scale-x-0" style="background: {step.color};"></div>
-
-						<!-- ghost watermark — bottom-right, barely visible -->
-						<div class="absolute bottom-0 right-0 pointer-events-none select-none overflow-hidden" aria-hidden="true">
-							<span class="how-work-num font-mono font-black leading-[0.82] block" style="font-size: clamp(6.5rem, 8vw, 9rem); color: {step.color}; opacity: 0.06; transform: translateY(20%);">{step.num}</span>
-						</div>
-
-						<!-- Row 1: counter + phase badge -->
-						<div class="flex items-center justify-between relative z-10">
-							<span class="text-label font-mono text-neutral-600 tracking-[0.25em]">{step.num}&nbsp;/&nbsp;05</span>
-							<span
-								class="text-label font-mono tracking-[0.12em] uppercase px-2.5 py-1 rounded-full"
-								style="color: {step.color}; background: {step.color}18; border: 1px solid {step.color}35;"
-							>{step.type}</span>
-						</div>
-
-						<!-- Row 2 (1fr): title zone — title anchors to the bottom of this row so it aligns across all cards -->
-						<div class="relative z-10 flex flex-col justify-end pb-5">
-							<div class="how-work-rule w-5 h-px origin-left scale-x-0 mb-4" style="background: {step.color};"></div>
-							<h3 class="font-black text-white tracking-tight leading-tight" style="font-size: clamp(1.5rem, 2vw, 1.9rem);">{step.title}</h3>
-						</div>
-
-						<!-- Row 3: description — fixed height via line-clamp keeps row consistent -->
-						<div class="relative z-10">
-							<p class="text-sm text-neutral-400 leading-relaxed line-clamp-4">{step.desc}</p>
-						</div>
-					</div>
-				{/each}
 			</div>
 		</div>
 
