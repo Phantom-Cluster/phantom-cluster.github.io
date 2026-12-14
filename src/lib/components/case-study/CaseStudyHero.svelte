@@ -25,15 +25,15 @@
 	const LIGHT: Record<string, string> = {
 		'text-neutral-900': 'text-neutral-900', 'text-neutral-800': 'text-neutral-800',
 		'text-neutral-600': 'text-neutral-700', 'text-neutral-500': 'text-neutral-600',
-		'text-neutral-400': 'text-neutral-500', 'text-neutral-300': 'text-neutral-400',
+		'text-neutral-400': 'text-neutral-600', 'text-neutral-300': 'text-neutral-400',
 		'border-neutral-200': 'border-neutral-200', 'border-neutral-100': 'border-neutral-100',
 		'bg-neutral-50': 'bg-neutral-50', 'bg-neutral-100': 'bg-neutral-100', 'bg-neutral-200': 'bg-neutral-200',
-		'bg-white': 'bg-white', dim: 'text-neutral-500'
+		'bg-white': 'bg-white', dim: 'text-neutral-600'
 	};
 	const DARK: Record<string, string> = {
 		'text-neutral-900': 'text-white', 'text-neutral-800': 'text-neutral-100',
 		'text-neutral-600': 'text-neutral-300', 'text-neutral-500': 'text-neutral-300',
-		'text-neutral-400': 'text-neutral-400', 'text-neutral-300': 'text-neutral-500',
+		'text-neutral-400': 'text-neutral-300', 'text-neutral-300': 'text-neutral-500',
 		'border-neutral-200': 'border-white/15', 'border-neutral-100': 'border-white/10',
 		'bg-neutral-50': 'bg-white/5', 'bg-neutral-100': 'bg-white/10', 'bg-neutral-200': 'bg-white/20',
 		'bg-white': 'bg-portfolio-base', dim: 'text-neutral-400'
@@ -96,7 +96,8 @@
 				speed={0.3}
 				scale={1.1}
 				direction={200}
-				color={dark ? '#a9dcf8' : '#136fa6'}
+				color={dark ? '#8a8f98' : '#9ca3af'}
+				opacity={dark ? 0.5 : 0.55}
 				backgroundColor={dark ? '#0E0D0C' : '#ffffff'}
 				fade="edges"
 				fadeSize={0.5}
@@ -105,8 +106,8 @@
 	</div>
 	<div class="absolute inset-0 -z-10 pointer-events-none" aria-hidden="true">
 		<div class="absolute inset-0 {dark
-			? 'bg-portfolio-base/55 md:bg-transparent md:bg-gradient-to-r md:from-portfolio-base md:via-portfolio-base/55 md:to-transparent'
-			: 'bg-white/55 md:bg-transparent md:bg-gradient-to-r md:from-white md:via-white/55 md:to-transparent'}"></div>
+			? 'bg-portfolio-base/55 md:bg-transparent md:bg-gradient-to-r md:from-portfolio-base md:via-portfolio-base/70 md:to-transparent'
+			: 'bg-white/55 md:bg-transparent md:bg-gradient-to-r md:from-white md:via-white/70 md:to-transparent'}"></div>
 		<div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent {dark ? 'to-portfolio-base' : 'to-white'}"></div>
 	</div>
 <div class="max-w-7xl mx-auto w-full">
@@ -241,15 +242,15 @@
 <style>
 	/* Blur softens the glyphs so they read as texture, never as competing text; mask clears the text side. */
 	.cs-hero-pattern {
-		filter: blur(1px);
+		filter: blur(3px);
 		transform: scale(1.03);
 		-webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 85%);
 		mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 85%);
 	}
 	@media (min-width: 768px) {
 		.cs-hero-pattern {
-			-webkit-mask-image: linear-gradient(to right, transparent 5%, rgba(0, 0, 0, 0.6) 40%, #000 75%);
-			mask-image: linear-gradient(to right, transparent 5%, rgba(0, 0, 0, 0.6) 40%, #000 75%);
+			-webkit-mask-image: linear-gradient(to right, transparent 5%, rgba(0, 0, 0, 0.5) 40%, rgba(0, 0, 0, 0.8) 75%);
+			mask-image: linear-gradient(to right, transparent 5%, rgba(0, 0, 0, 0.5) 40%, rgba(0, 0, 0, 0.8) 75%);
 		}
 	}
 </style>
