@@ -110,7 +110,12 @@
 			: 'bg-white/55 md:bg-transparent md:bg-gradient-to-r md:from-white md:via-white/70 md:to-transparent'}"></div>
 		<div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent {dark ? 'to-portfolio-base' : 'to-white'}"></div>
 	</div>
-<div class="max-w-7xl mx-auto w-full">
+<!-- TEST ONLY: A/B toggle, remove once a version is chosen -->
+	<div class="fixed bottom-4 left-4 z-50 flex items-center gap-1 rounded-full bg-neutral-900 p-1 text-xs font-mono text-white shadow-lg" role="group" aria-label="Hero version (test)">
+		<button type="button" class="rounded-full px-3 py-2 min-h-[44px] {dark ? 'text-neutral-300' : 'bg-white text-neutral-900'}" aria-pressed={!dark} onclick={() => (forced = 'light')}>A · Light</button>
+		<button type="button" class="rounded-full px-3 py-2 min-h-[44px] {dark ? 'bg-white text-neutral-900' : 'text-neutral-300'}" aria-pressed={dark} onclick={() => (forced = 'dark')}>B · Dark</button>
+	</div>
+	<div class="max-w-7xl mx-auto w-full">
 
 		<!-- Top meta strip -->
 		<div class="flex items-center justify-between border-b {k('border-neutral-200')} pb-5 mb-12">
