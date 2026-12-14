@@ -1,4 +1,5 @@
 <script lang="ts">
+	import HeroPattern from '$lib/components/case-study/HeroPattern.svelte';
 	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
@@ -94,32 +95,33 @@
 <div bind:this={pageWrapperEl} class="min-h-screen bg-white text-neutral-900" style="background-color: #ffffff;">
 
 	<!-- HERO -->
-	<section data-theme="light" class="w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-20 min-h-screen flex flex-col justify-center">
+	<section data-theme="dark" class="relative isolate overflow-hidden w-full bg-portfolio-base px-6 pt-[160px] md:pt-[180px] pb-20 min-h-screen flex flex-col justify-center">
+		<HeroPattern />
 		<div class="max-w-7xl mx-auto w-full">
 
-			<div class="flex items-center justify-between border-b border-neutral-200 pb-5 mb-12 cs-hero-element">
-				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
-					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
-					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — Discord New Features &amp; Changes</span>
+			<div class="flex items-center justify-between border-b border-white/15 pb-5 mb-12 cs-hero-element">
+				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-white/20">
+					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(255,255,255,0.8)_360deg)]"></div>
+					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-portfolio-base px-6 py-2 relative z-10">
+						<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">Concept — Discord New Features &amp; Changes</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
 					<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#5865F2]/40 bg-[#5865F2]/5 text-label font-mono tracking-widest text-[#818cf8] uppercase hover:border-[#5865F2]/70 hover:bg-[#5865F2]/10 transition-colors">Behance ↗</a>
-					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2020</span>
+					<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">2020</span>
 				</div>
 			</div>
 
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Discord</p>
-					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-300 mb-5">Discord</p>
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-white">
 						Built for<br/>
-						<span class="text-neutral-300">the</span>&nbsp;Community.
+						<span class="text-neutral-400">the</span>&nbsp;Community.
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-white/5 border border-white/15 text-label font-mono tracking-widest text-neutral-300 uppercase">{tag}</span>
 						{/each}
 					</div>
 					<CaseStudyHeroImage placement="under" src="/images/projects/discord/Server%20Preview%20.webp" alt="Discord redesign concept server view" />
@@ -128,22 +130,22 @@
 
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
-						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Role</span>
+						<span class="text-sm font-semibold text-neutral-100">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
-						<span class="text-sm font-semibold text-neutral-800">Desktop App</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Platform</span>
+						<span class="text-sm font-semibold text-neutral-100">Desktop App</span>
 					</div>
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
-						<span class="text-sm font-semibold text-neutral-800">Figma</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Tools</span>
+						<span class="text-sm font-semibold text-neutral-100">Figma</span>
 					</div>
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
-						<span class="text-sm font-semibold text-neutral-800">Concept / New Features</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Type</span>
+						<span class="text-sm font-semibold text-neutral-100">Concept / New Features</span>
 					</div>
-					<div class="pt-5 border-t border-neutral-100">
+					<div class="pt-5 border-t border-white/10">
 						<a href="https://www.behance.net/gallery/109150543/Discord-Re-Design-(New-Features-Changes)" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-[#5865F2] hover:underline">
 							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
@@ -152,33 +154,33 @@
 				</div>
 			</div>
 
-			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
-				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Screens Designed</span>
+			<div class="grid grid-cols-3 border-t border-b border-white/15 mt-12 cs-hero-element">
+				<div class="py-7 pr-4 md:pr-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Screens Designed</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">3</span>
-						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Key Flows</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">3</span>
+						<span class="text-xs md:text-sm font-semibold text-neutral-300 leading-none">Key Flows</span>
 					</div>
 				</div>
-				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">New Features</span>
+				<div class="py-7 px-3 md:px-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">New Features</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">6+</span>
-						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Additions</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">6+</span>
+						<span class="text-xs md:text-sm font-semibold text-neutral-300 leading-none">Additions</span>
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Year</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Year</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">2020</span>
-						<span class="text-xs md:text-sm font-semibold text-neutral-400 leading-none">Concept</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">2020</span>
+						<span class="text-xs md:text-sm font-semibold text-neutral-300 leading-none">Concept</span>
 					</div>
 				</div>
 			</div>
 
 			<div class="grid grid-cols-1 md:grid-cols-3 gap-10 pt-10 cs-hero-element">
 				<div class="md:col-span-2">
-					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
+					<p class="text-xl md:text-2xl text-neutral-300 leading-relaxed">{project.description}</p>
 				</div>
 			</div>
 

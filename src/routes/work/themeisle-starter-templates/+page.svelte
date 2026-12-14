@@ -1,4 +1,5 @@
 <script lang="ts">
+	import HeroPattern from '$lib/components/case-study/HeroPattern.svelte';
 	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
@@ -162,30 +163,31 @@
 <div bind:this={pageWrapperEl} class="min-h-screen bg-white text-neutral-900">
 
 	<!-- ── HERO ──────────────────────────────────────────────────────────────── -->
-	<section data-theme="light" class="w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+	<section data-theme="dark" class="relative isolate overflow-hidden w-full bg-portfolio-base px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+		<HeroPattern />
 		<div class="max-w-7xl mx-auto w-full">
 
-			<div class="ts-hero-badge flex items-center justify-between border-b border-neutral-200 pb-5 mb-12">
-				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
-					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
-					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Client Work — WordPress Starter Templates</span>
+			<div class="ts-hero-badge flex items-center justify-between border-b border-white/15 pb-5 mb-12">
+				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-white/20">
+					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(255,255,255,0.8)_360deg)]"></div>
+					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-portfolio-base px-6 py-2 relative z-10">
+						<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">Client Work — WordPress Starter Templates</span>
 					</div>
 				</div>
-				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Jul 2018 — May 2021</span>
+				<span class="text-label font-mono tracking-widest text-neutral-300 uppercase hidden sm:block">Jul 2018 — May 2021</span>
 			</div>
 
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
-					<p class="ts-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Themeisle · Neve Theme</p>
-					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+					<p class="ts-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-300 mb-5">Themeisle · Neve Theme</p>
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-white">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block">Neve&nbsp;Theme</span></span>
-						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block text-neutral-300">Starter</span></span>
+						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ts-hero-line block text-neutral-400">Starter</span></span>
 						<span class="block overflow-hidden pb-[0.08em]"><span class="ts-hero-line block">Templates.</span></span>
 					</h1>
 					<div class="ts-hero-chips flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-white/5 border border-white/15 text-label font-mono tracking-widest text-neutral-300 uppercase">{tag}</span>
 						{/each}
 					</div>
 					<CaseStudyHeroImage placement="under" src="/videos/Themeisle/Neve%20Wine.webp" alt="Neve starter template: wine shop website" />
@@ -193,22 +195,22 @@
 				<CaseStudyHeroImage placement="side" src="/videos/Themeisle/Neve%20Wine.webp" alt="Neve starter template: wine shop website" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ts-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
-						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Role</span>
+						<span class="text-sm font-semibold text-neutral-100">{project.role}</span>
 					</div>
 					<div class="ts-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
-						<span class="text-sm font-semibold text-neutral-800">WordPress / Neve Theme</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Platform</span>
+						<span class="text-sm font-semibold text-neutral-100">WordPress / Neve Theme</span>
 					</div>
 					<div class="ts-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Templates</span>
-						<span class="text-sm font-semibold text-neutral-800">50+ Across 20+ Niches</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Templates</span>
+						<span class="text-sm font-semibold text-neutral-100">50+ Across 20+ Niches</span>
 					</div>
 					<div class="ts-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Performance</span>
-						<span class="text-sm font-semibold text-neutral-800">Lightweight, performance-first</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Performance</span>
+						<span class="text-sm font-semibold text-neutral-100">Lightweight, performance-first</span>
 					</div>
-					<div class="ts-hero-meta-item pt-5 border-t border-neutral-100">
+					<div class="ts-hero-meta-item pt-5 border-t border-white/10">
 						<div class="flex items-center gap-2" style="color: #4EA361;">
 							<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 							<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -219,38 +221,38 @@
 				</div>
 			</div>
 
-			<div class="ts-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
-				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Neve Impact</span>
+			<div class="ts-hero-ledger grid grid-cols-3 border-t border-b border-white/15 mt-12">
+				<div class="py-7 pr-4 md:pr-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Neve Impact</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
 						<!-- TODO(owner): unapproved metric (200K+ installs); confirm or remove. Also supply ONE confirmed PageSpeed claim if wanted. -->
 						<span class="text-xl md:text-2xl font-black text-portfolio-success tracking-tight">200K+</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">active installations</span>
+					<span class="text-label text-neutral-300 font-mono block mt-1">active installations</span>
 				</div>
-				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Scope</span>
+				<div class="py-7 px-3 md:px-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Scope</span>
 					<div class="flex flex-col gap-0.5">
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">50+ Templates</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">20+ Niches</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">4-day Delivery</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">50+ Templates</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">20+ Niches</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">4-day Delivery</span>
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Quality</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Quality</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">100</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">100</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">PageSpeed · 0.6s · 28KB</span>
+					<span class="text-label text-neutral-300 font-mono block mt-1">PageSpeed · 0.6s · 28KB</span>
 				</div>
 			</div>
 
 			<div class="grid grid-cols-1 md:grid-cols-3 gap-10 pt-10">
 				<div class="ts-hero-desc md:col-span-2">
-					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
+					<p class="text-xl md:text-2xl text-neutral-300 leading-relaxed">{project.description}</p>
 				</div>
 				<div class="ts-hero-note flex flex-col gap-4 pt-1">
-					<p class="text-sm text-neutral-400 leading-relaxed">Each template was built to a specific niche brief — not resized or recolored from a master layout, but designed from scratch for that industry's visual language and conversion goals.</p>
+					<p class="text-sm text-neutral-300 leading-relaxed">Each template was built to a specific niche brief — not resized or recolored from a master layout, but designed from scratch for that industry's visual language and conversion goals.</p>
 				</div>
 			</div>
 

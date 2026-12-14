@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { roleById } from '$lib/data/profile';
+	import HeroPattern from '$lib/components/case-study/HeroPattern.svelte';
 	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
@@ -213,30 +214,31 @@
 	<!-- ═══════════════════════════════════════════════
 	     STAGE 1: LIGHT HERO
 	     ═══════════════════════════════════════════════ -->
-	<section data-theme="light" class="w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-16 flex flex-col justify-center">
+	<section data-theme="dark" class="relative isolate overflow-hidden w-full bg-portfolio-base px-6 pt-[160px] md:pt-[180px] pb-16 flex flex-col justify-center">
+		<HeroPattern />
 		<div class="max-w-7xl mx-auto w-full">
 
-			<div class="ec-hero-badge flex items-center justify-between border-b border-neutral-200 pb-5 mb-12">
-				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
-					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
-					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Consumer App Redesign</span>
+			<div class="ec-hero-badge flex items-center justify-between border-b border-white/15 pb-5 mb-12">
+				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-white/20">
+					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(255,255,255,0.8)_360deg)]"></div>
+					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-portfolio-base px-6 py-2 relative z-10">
+						<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">Case Study — Consumer App Redesign</span>
 					</div>
 				</div>
-				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">{eclecticDates}</span>
+				<span class="text-label font-mono tracking-widest text-neutral-300 uppercase hidden sm:block">{eclecticDates}</span>
 			</div>
 
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
-					<p class="ec-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Eclectic</p>
-					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+					<p class="ec-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-300 mb-5">Eclectic</p>
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-white">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block">Built&nbsp;to</span></span>
-						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block text-neutral-300">Convert.</span></span>
+						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ec-hero-line block text-neutral-400">Convert.</span></span>
 						<span class="block overflow-hidden pb-[0.08em]"><span class="ec-hero-line block">Then&nbsp;Keep.</span></span>
 					</h1>
 					<div class="ec-hero-chips flex flex-wrap gap-2 mt-8">
 						{#each ['Mobile App', 'Consumer Product', 'Travel Guides', 'Multi-region'] as product}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
+							<span class="px-3 py-1 rounded-full bg-white/5 border border-white/15 text-label font-mono tracking-widest text-neutral-300 uppercase">{product}</span>
 						{/each}
 					</div>
 					<CaseStudyHeroImage placement="under" src="/images/projects/eclectic-card.webp" alt="Eclectic app tour player with map and live transcript" />
@@ -244,22 +246,22 @@
 				<CaseStudyHeroImage placement="side" src="/images/projects/eclectic-card.webp" alt="Eclectic app tour player with map and live transcript" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ec-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
-						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Role</span>
+						<span class="text-sm font-semibold text-neutral-100">{project.role}</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
-						<span class="text-sm font-semibold text-neutral-800">Mobile · iOS &amp; Android</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Platform</span>
+						<span class="text-sm font-semibold text-neutral-100">Mobile · iOS &amp; Android</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
-						<span class="text-sm font-semibold text-neutral-800">Figma · Protopie</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Tools</span>
+						<span class="text-sm font-semibold text-neutral-100">Figma · Protopie</span>
 					</div>
 					<div class="ec-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Scope</span>
-						<span class="text-sm font-semibold text-neutral-800">Onboarding · Player · Map · Profile</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Scope</span>
+						<span class="text-sm font-semibold text-neutral-100">Onboarding · Player · Map · Profile</span>
 					</div>
-					<div class="ec-hero-meta-item pt-5 border-t border-neutral-100">
+					<div class="ec-hero-meta-item pt-5 border-t border-white/10">
 						<div class="flex items-center gap-2 text-portfolio-accent">
 							<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 							<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -271,40 +273,40 @@
 			</div>
 
 			<!-- 3-col impact ledger -->
-			<div class="ec-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
+			<div class="ec-hero-ledger grid grid-cols-3 border-t border-b border-white/15 mt-12">
 				<!-- TODO(owner): replaced unapproved "1 to 3x Regional Markets" stat with the goal; add an approved Eclectic metric if available. -->
-				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Goal</span>
+				<div class="py-7 pr-4 md:pr-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Goal</span>
 					<div class="flex flex-col gap-0.5">
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Convert buyers</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Bring users back</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Convert buyers</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Bring users back</span>
 					</div>
 				</div>
-				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Rebuilt</span>
+				<div class="py-7 px-3 md:px-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Rebuilt</span>
 					<div class="flex flex-col gap-0.5">
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Onboarding</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Player Controls</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Profile &amp; History</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Onboarding</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Player Controls</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Profile &amp; History</span>
 					</div>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Net-new</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Net-new</span>
 					<div class="flex flex-col gap-0.5">
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Transcript</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">3D Live Map</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">−10s / +15s Seek</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Transcript</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">3D Live Map</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">−10s / +15s Seek</span>
 					</div>
 				</div>
 			</div>
 
 			<div class="grid grid-cols-1 md:grid-cols-3 gap-10 pt-10">
 				<div class="ec-hero-desc md:col-span-2">
-					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
+					<p class="text-xl md:text-2xl text-neutral-300 leading-relaxed">{project.description}</p>
 				</div>
 				<div class="ec-hero-tags flex flex-wrap gap-2 content-start pt-1">
 					{#each project.tags as tag}
-						<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono tracking-wider uppercase bg-neutral-100 border border-neutral-200 text-neutral-600">{tag}</span>
+						<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono tracking-wider uppercase bg-white/10 border border-white/15 text-neutral-300">{tag}</span>
 					{/each}
 				</div>
 			</div>

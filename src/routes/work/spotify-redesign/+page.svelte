@@ -1,4 +1,5 @@
 <script lang="ts">
+	import HeroPattern from '$lib/components/case-study/HeroPattern.svelte';
 	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
@@ -70,35 +71,36 @@
 <div bind:this={pageWrapperEl} class="min-h-screen bg-white text-neutral-900" style="background-color: #ffffff;">
 
 	<!-- ── HERO ──────────────────────────────────────────────────────────────── -->
-	<section data-theme="light" class="w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+	<section data-theme="dark" class="relative isolate overflow-hidden w-full bg-portfolio-base px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+		<HeroPattern />
 		<div class="max-w-7xl mx-auto w-full">
 
 			<!-- Meta strip -->
-			<div class="flex items-center justify-between border-b border-neutral-200 pb-5 mb-12 cs-hero-element">
-				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
-					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
-					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Concept — Music App Interaction Design</span>
+			<div class="flex items-center justify-between border-b border-white/15 pb-5 mb-12 cs-hero-element">
+				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-white/20">
+					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(255,255,255,0.8)_360deg)]"></div>
+					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-portfolio-base px-6 py-2 relative z-10">
+						<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">Concept — Music App Interaction Design</span>
 					</div>
 				</div>
 				<div class="hidden sm:flex items-center gap-4">
 					<a href={BEHANCE_URL} target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#1DB954]/40 bg-[#1DB954]/5 text-label font-mono tracking-widest text-[#1DB954] uppercase hover:border-[#1DB954]/70 hover:bg-[#1DB954]/10 transition-colors">Behance ↗</a>
-					<span class="text-label font-mono tracking-widest text-neutral-400 uppercase">2018</span>
+					<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">2018</span>
 				</div>
 			</div>
 
 			<!-- Title + sidebar -->
 			<div class="flex items-start gap-10 cs-hero-element">
 				<div class="flex-1 min-w-0">
-					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Spotify</p>
-					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-neutral-900">
+					<p class="text-label font-mono tracking-[0.35em] uppercase text-neutral-300 mb-5">Spotify</p>
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(3rem,8vw,7.5rem)] font-black tracking-tight leading-[0.9] text-white">
 						The Project<br/>
-						<span class="text-neutral-300">That Started</span><br/>
+						<span class="text-neutral-400">That Started</span><br/>
 						Everything.
 					</h1>
 					<div class="flex flex-wrap gap-2 mt-8">
 						{#each project.tags as tag}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{tag}</span>
+							<span class="px-3 py-1 rounded-full bg-white/5 border border-white/15 text-label font-mono tracking-widest text-neutral-300 uppercase">{tag}</span>
 						{/each}
 					</div>
 					<CaseStudyHeroImage placement="under" src="/images/projects/spotify/home.webp" alt="Spotify redesign concept home screen" />
@@ -106,22 +108,22 @@
 				<CaseStudyHeroImage placement="side" src="/images/projects/spotify/home.webp" alt="Spotify redesign concept home screen" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
-						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Role</span>
+						<span class="text-sm font-semibold text-neutral-100">{project.role}</span>
 					</div>
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Year</span>
-						<span class="text-sm font-semibold text-neutral-800">2018</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Year</span>
+						<span class="text-sm font-semibold text-neutral-100">2018</span>
 					</div>
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Tools</span>
-						<span class="text-sm font-semibold text-neutral-800">Adobe Photoshop · InVision Studio</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Tools</span>
+						<span class="text-sm font-semibold text-neutral-100">Adobe Photoshop · InVision Studio</span>
 					</div>
 					<div>
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Type</span>
-						<span class="text-sm font-semibold text-neutral-800">Concept / Personal</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Type</span>
+						<span class="text-sm font-semibold text-neutral-100">Concept / Personal</span>
 					</div>
-					<div class="pt-5 border-t border-neutral-100">
+					<div class="pt-5 border-t border-white/10">
 						<a href={BEHANCE_URL} target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-portfolio-accent hover:underline">
 							<span class="text-label font-mono tracking-widest uppercase">View on Behance</span>
 							<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
@@ -131,42 +133,42 @@
 			</div>
 
 			<!-- 3-col impact ledger -->
-			<div class="grid grid-cols-3 border-t border-b border-neutral-200 mt-12 cs-hero-element">
-				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Published</span>
+			<div class="grid grid-cols-3 border-t border-b border-white/15 mt-12 cs-hero-element">
+				<div class="py-7 pr-4 md:pr-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Published</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">On Behance</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">On Behance</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">Discovered by Themeisle</span>
+					<span class="text-label text-neutral-300 font-mono block mt-1">Discovered by Themeisle</span>
 				</div>
-				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.1em] sm:tracking-[0.22em] break-words text-neutral-400 uppercase block mb-2">First Prototype</span>
+				<div class="py-7 px-3 md:px-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.1em] sm:tracking-[0.22em] break-words text-neutral-300 uppercase block mb-2">First Prototype</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">InVision</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">InVision</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">Before the first job</span>
+					<span class="text-label text-neutral-300 font-mono block mt-1">Before the first job</span>
 				</div>
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">What It Opened</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">What It Opened</span>
 					<div class="flex items-baseline gap-1 leading-none flex-wrap">
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">Themeisle</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">Themeisle</span>
 					</div>
-					<span class="text-label text-neutral-400 font-mono block mt-1">First professional role</span>
+					<span class="text-label text-neutral-300 font-mono block mt-1">First professional role</span>
 				</div>
 			</div>
 
 			<!-- Description + origin story -->
 			<div class="grid grid-cols-1 md:grid-cols-2 gap-10 pt-10 cs-hero-element">
 				<div class="space-y-6">
-					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
-					<div class="border-l-2 border-neutral-200 pl-5">
-						<p class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase mb-2">Why Spotify</p>
-						<p class="text-sm text-neutral-500 leading-relaxed">I've loved Spotify since 2011 and was hooked from the first session. Music was always there; now it had a home that understood it.</p>
+					<p class="text-xl md:text-2xl text-neutral-300 leading-relaxed">{project.description}</p>
+					<div class="border-l-2 border-white/15 pl-5">
+						<p class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase mb-2">Why Spotify</p>
+						<p class="text-sm text-neutral-300 leading-relaxed">I've loved Spotify since 2011 and was hooked from the first session. Music was always there; now it had a home that understood it.</p>
 					</div>
 				</div>
 				<div class="space-y-5 pt-1">
-					<p class="text-sm text-neutral-400 leading-relaxed">Years of daily use meant I knew every friction point by instinct — the buried queue, the way Browse broke your session, the now-playing screen that told you nothing about what was coming. Not because I audited it. Because I lived in it.</p>
-					<p class="text-sm text-neutral-400 leading-relaxed">This redesign didn't start with a brief. It started with the same app I'd been using since before I had a job in design — and a list of things I'd always wished it did differently. InVision Studio was new, I had free time, and Spotify felt like the right problem to solve for myself.</p>
+					<p class="text-sm text-neutral-300 leading-relaxed">Years of daily use meant I knew every friction point by instinct — the buried queue, the way Browse broke your session, the now-playing screen that told you nothing about what was coming. Not because I audited it. Because I lived in it.</p>
+					<p class="text-sm text-neutral-300 leading-relaxed">This redesign didn't start with a brief. It started with the same app I'd been using since before I had a job in design — and a list of things I'd always wished it did differently. InVision Studio was new, I had free time, and Spotify felt like the right problem to solve for myself.</p>
 				</div>
 			</div>
 

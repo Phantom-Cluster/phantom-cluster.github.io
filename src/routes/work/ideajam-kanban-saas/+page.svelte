@@ -1,4 +1,5 @@
 <script lang="ts">
+	import HeroPattern from '$lib/components/case-study/HeroPattern.svelte';
 	import CaseStudyHeroImage from '$lib/components/case-study/CaseStudyHeroImage.svelte';
 	import type { PageData } from './$types';
 	import { onMount, onDestroy } from 'svelte';
@@ -373,32 +374,33 @@
 	<!-- ═══════════════════════════════════════════════
 	     STAGE 1: LIGHT HERO
 	     ═══════════════════════════════════════════════ -->
-	<section data-theme="light" class="w-full bg-white px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+	<section data-theme="dark" class="relative isolate overflow-hidden w-full bg-portfolio-base px-6 pt-[160px] md:pt-[180px] pb-28 min-h-screen flex flex-col justify-center">
+		<HeroPattern />
 		<div class="max-w-7xl mx-auto w-full">
 
 			<!-- Top meta strip -->
-			<div class="ij-hero-badge flex items-center justify-between border-b border-neutral-200 pb-5 mb-12">
-				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-neutral-200">
-					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(0,0,0,0.75)_360deg)]"></div>
-					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-white px-6 py-2 relative z-10">
-						<span class="text-label font-mono tracking-widest text-neutral-500 uppercase">Case Study — Kanban SaaS Redesign</span>
+			<div class="ij-hero-badge flex items-center justify-between border-b border-white/15 pb-5 mb-12">
+				<div class="relative inline-flex overflow-hidden rounded-full p-[1.5px] shadow-sm bg-white/20">
+					<div class="absolute inset-[-1000%] animate-[spin_3s_linear_infinite] bg-[conic-gradient(transparent_270deg,rgba(255,255,255,0.8)_360deg)]"></div>
+					<div class="inline-flex h-full w-full items-center justify-center rounded-full bg-portfolio-base px-6 py-2 relative z-10">
+						<span class="text-label font-mono tracking-widest text-neutral-300 uppercase">Case Study — Kanban SaaS Redesign</span>
 					</div>
 				</div>
-				<span class="text-label font-mono tracking-widest text-neutral-400 uppercase hidden sm:block">Aug 2021 — Jan 2022</span>
+				<span class="text-label font-mono tracking-widest text-neutral-300 uppercase hidden sm:block">Aug 2021 — Jan 2022</span>
 			</div>
 
 			<!-- Main split: title left / meta right -->
 			<div class="flex items-start gap-10">
 				<div class="flex-1 min-w-0">
-					<p class="ij-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-400 mb-5">Ideajam</p>
-					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-neutral-900">
+					<p class="ij-hero-eyebrow text-label font-mono tracking-[0.35em] uppercase text-neutral-300 mb-5">Ideajam</p>
+					<h1 class="lg:text-[clamp(3rem,5vw,4.75rem)] text-[clamp(2.8rem,7vw,6rem)] font-black tracking-tight leading-[1.10] text-white">
 						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block">Kanban&nbsp;SaaS</span></span>
-						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block text-neutral-300">&amp;&nbsp;White&#8209;label</span></span>
+						<span class="block overflow-hidden pb-[0.08em] mb-[-0.2em]"><span class="ij-hero-line block text-neutral-400">&amp;&nbsp;White&#8209;label</span></span>
 						<span class="block overflow-hidden pb-[0.08em]"><span class="ij-hero-line block">Redesign.</span></span>
 					</h1>
 					<div class="ij-hero-chips flex flex-wrap gap-2 mt-8">
 						{#each ['Kanban Board', 'Task Management', 'Design System', 'White-label'] as product}
-							<span class="px-3 py-1 rounded-full bg-neutral-50 border border-neutral-200 text-label font-mono tracking-widest text-neutral-500 uppercase">{product}</span>
+							<span class="px-3 py-1 rounded-full bg-white/5 border border-white/15 text-label font-mono tracking-widest text-neutral-300 uppercase">{product}</span>
 						{/each}
 					</div>
 					<CaseStudyHeroImage placement="under" src="/images/projects/ideajam-card.webp" alt="Ideajam idea canvas screen from the Kanban SaaS redesign" />
@@ -406,22 +408,22 @@
 				<CaseStudyHeroImage placement="side" src="/images/projects/ideajam-card.webp" alt="Ideajam idea canvas screen from the Kanban SaaS redesign" />
 				<div class="shrink-0 w-56 hidden md:flex flex-col gap-6 pt-14">
 					<div class="ij-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Role</span>
-						<span class="text-sm font-semibold text-neutral-800">{project.role}</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Role</span>
+						<span class="text-sm font-semibold text-neutral-100">{project.role}</span>
 					</div>
 					<div class="ij-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Platform</span>
-						<span class="text-sm font-semibold text-neutral-800">SaaS / B2B</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Platform</span>
+						<span class="text-sm font-semibold text-neutral-100">SaaS / B2B</span>
 					</div>
 					<div class="ij-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Scope</span>
-						<span class="text-sm font-semibold text-neutral-800">Full Redesign + System</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Scope</span>
+						<span class="text-sm font-semibold text-neutral-100">Full Redesign + System</span>
 					</div>
 					<div class="ij-hero-meta-item">
-						<span class="text-label font-mono tracking-[0.25em] text-neutral-400 uppercase block mb-1.5">Design System</span>
-						<span class="text-sm font-semibold text-neutral-800">Built from Scratch</span>
+						<span class="text-label font-mono tracking-[0.25em] text-neutral-300 uppercase block mb-1.5">Design System</span>
+						<span class="text-sm font-semibold text-neutral-100">Built from Scratch</span>
 					</div>
-					<div class="ij-hero-meta-item pt-5 border-t border-neutral-100">
+					<div class="ij-hero-meta-item pt-5 border-t border-white/10">
 						<div class="flex items-center gap-2 text-portfolio-accent">
 							<span class="text-label font-mono tracking-widest uppercase">Scroll to explore</span>
 							<svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -433,31 +435,31 @@
 			</div>
 
 			<!-- 3-col key impact ledger -->
-			<div class="ij-hero-ledger grid grid-cols-3 border-t border-b border-neutral-200 mt-12">
+			<div class="ij-hero-ledger grid grid-cols-3 border-t border-b border-white/15 mt-12">
 				<!-- Flow Reduced — before/after -->
-				<div class="py-7 pr-4 md:pr-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Flow Reduced</span>
+				<div class="py-7 pr-4 md:pr-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Flow Reduced</span>
 					<div class="flex items-baseline gap-1.5 leading-none flex-wrap">
-						<span class="text-lg md:text-xl font-black text-neutral-300 tracking-tight line-through decoration-portfolio-error">4 Steps</span>
+						<span class="text-lg md:text-xl font-black text-neutral-400 tracking-tight line-through decoration-portfolio-error">4 Steps</span>
 						<span class="text-portfolio-accent font-black text-sm md:text-base leading-none">→</span>
-						<span class="text-xl md:text-2xl font-black text-neutral-900 tracking-tight">2 Steps</span>
+						<span class="text-xl md:text-2xl font-black text-white tracking-tight">2 Steps</span>
 					</div>
 				</div>
 				<!-- System Built — list -->
-				<div class="py-7 px-3 md:px-8 border-r border-neutral-200">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">System Built</span>
+				<div class="py-7 px-3 md:px-8 border-r border-white/15">
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">System Built</span>
 					<div class="flex flex-col gap-0.5">
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Design Tokens</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">Component Library</span>
-						<span class="text-sm md:text-base font-black text-neutral-900 tracking-tight">White-label Kit</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Design Tokens</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">Component Library</span>
+						<span class="text-sm md:text-base font-black text-white tracking-tight">White-label Kit</span>
 					</div>
 				</div>
 				<!-- Enterprise Fit — big zero -->
 				<div class="py-7 pl-3 md:pl-8">
-					<span class="text-label font-mono tracking-[0.22em] text-neutral-400 uppercase block mb-2">Enterprise Fit</span>
+					<span class="text-label font-mono tracking-[0.22em] text-neutral-300 uppercase block mb-2">Enterprise Fit</span>
 					<div class="flex items-baseline gap-1.5 leading-none">
-						<span class="text-3xl md:text-4xl font-black text-neutral-900 tracking-tight">0</span>
-						<span class="text-sm font-semibold text-neutral-400 leading-tight">Modification<br/>Requests</span>
+						<span class="text-3xl md:text-4xl font-black text-white tracking-tight">0</span>
+						<span class="text-sm font-semibold text-neutral-300 leading-tight">Modification<br/>Requests</span>
 					</div>
 				</div>
 			</div>
@@ -465,11 +467,11 @@
 			<!-- Description + tags -->
 			<div class="grid grid-cols-1 md:grid-cols-3 gap-10 pt-10">
 				<div class="ij-hero-desc md:col-span-2">
-					<p class="text-xl md:text-2xl text-neutral-500 leading-relaxed">{project.description}</p>
+					<p class="text-xl md:text-2xl text-neutral-300 leading-relaxed">{project.description}</p>
 				</div>
 				<div class="ij-hero-tags flex flex-wrap gap-2 content-start pt-1">
 					{#each project.tags as tag}
-						<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono tracking-wider uppercase bg-neutral-100 border border-neutral-200 text-neutral-600">{tag}</span>
+						<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono tracking-wider uppercase bg-white/10 border border-white/15 text-neutral-300">{tag}</span>
 					{/each}
 				</div>
 			</div>
